@@ -1,0 +1,61 @@
+import { expect, test } from '@playwright/test';
+
+test('the filename tester explains the rule and links unmatched names to the issue form', async ({ page }, testInfo) => {
+    await page.goto('/#studio');
+    const path = page.getByLabel('Nombre o ruta');
+    const status = page.locator('#lookup-status');
+    await expect(status).toContainText('Extensión: .tar.gz');
+    await page.locator('#studio').screenshot({ path: testInfo.outputPath('studio.png') });
+    await path.fill('PACKAGE.JSON');
+    await expect(status).toContainText('Nombre exacto: package.json');
+    await path.fill('/private/parent/missing.zzz');
+    await expect(status).toContainText('Sin coincidencia específica');
+    const link = page.locator('#lookup-request');
+    const url = new URL(await link.getAttribute('href'));
+    expect(url.searchParams.get('template')).toBe('icon-request.yml');
+    expect(url.searchParams.get('title')).toBe('[Icono]: missing.zzz');
+    await page.locator('#lookup-type').selectOption('folder');
+    await path.fill('.devcontainer');
+    await page.getByLabel('Mostrar carpeta abierta').check();
+    await expect(page.locator('#lookup-image')).toHaveAttribute('src', 'icons/folders/devcontainer-open.svg');
+    await page.getByRole('button', { name: 'Ver detalle' }).click();
+    await expect(page.locator('#detail-id')).toHaveText('devcontainer_dir_open');
+    await page.keyboard.press('Escape');
+    await path.fill('');
+    await expect(link).toBeHidden();
+    await expect(status).toContainText('Introduce un nombre');
+});
+
+test('the sample explorer switches projects and updates closed and open folder art', async ({ page }) => {
+    await page.goto('/#studio');
+    await expect(page.locator('#sample-tree')).toContainText('App.tsx');
+    await page.getByLabel('Proyecto', { exact: true }).selectOption('infra');
+    const folder = page.locator('#sample-tree summary').filter({ hasText: '.devcontainer' });
+    await expect(folder.locator('img')).toHaveAttribute('src', 'icons/folders/devcontainer-open.svg');
+    await folder.focus();
+    await page.keyboard.press('Enter');
+    await expect(folder.locator('img')).toHaveAttribute('src', 'icons/folders/devcontainer.svg');
+    await expect(page.locator('#sample-tree').getByText('devcontainer.json', { exact: true })).toBeHidden();
+    await folder.click();
+    await expect(page.locator('#sample-tree').getByText('devcontainer.json', { exact: true })).toBeVisible();
+    await page.getByLabel('Proyecto', { exact: true }).selectOption('python');
+    await expect(page.locator('#sample-tree').getByText('uv.lock')).toBeVisible();
+});
+
+test('news links open a specific icon and work as standalone URLs', async ({ page }) => {
+    await page.goto('/#news');
+    const news = page.locator('#news-list');
+    await expect(news.getByText('Nuevos iconos')).toBeVisible();
+    await expect(news.getByText('Rediseñados en v0.4.0')).toBeVisible();
+    await news.getByRole('link', { name: 'Biome' }).click();
+    await expect(page.getByRole('dialog')).toBeVisible();
+    await expect(page.locator('#detail-id')).toHaveText('biome');
+    await expect(page).toHaveURL(/#icon-file%2Fbiome$/);
+    await page.goBack();
+    await expect(page.getByRole('dialog')).toBeHidden();
+    await news.getByRole('link', { name: 'Biome' }).click();
+    await page.reload();
+    await expect(page.locator('#detail-id')).toHaveText('biome');
+    await page.keyboard.press('Escape');
+    await expect(page.getByRole('dialog')).toBeHidden();
+});
