@@ -6,12 +6,59 @@ import { test } from 'node:test';
 import { buildGallery, buildGalleryData } from './build-gallery.mjs';
 import { createGalleryServer } from './serve-gallery.mjs';
 import { projectRoot } from './validate-theme.mjs';
-import { filterEntries, normalize, paramsFromState, stateFromParams } from '../gallery/model.mjs';
+import { createIconResolver, filterEntries, normalize, paramsFromState, stateFromParams } from '../gallery/model.mjs';
+import { iconFragment, news } from '../gallery/studio.mjs';
 
 const catalog = JSON.parse(readFileSync(resolve(projectRoot, 'catalog/icons.json'), 'utf8'));
 const manifest = JSON.parse(readFileSync(resolve(projectRoot, 'package.json'), 'utf8'));
 const data = buildGalleryData(catalog, manifest);
 const theme = JSON.parse(readFileSync(resolve(projectRoot, 'themes/icon-theme.json')));
+const resolveIcon = createIconResolver(data.entries);
+
+test('lookup honors exact names, direct parents, compound extensions and generic file fallback', () => {
+    assert.equal(resolveIcon('PACKAGE.JSON').id, 'node2');
+    assert.equal(resolveIcon('folder/package.json').rule, 'name');
+    assert.equal(resolveIcon('C:\\.kube\\CONFIG').id, theme.fileNames['.kube/config']);
+    assert.notEqual(resolveIcon('somewhere/config').id, theme.fileNames['.kube/config']);
+    assert.equal(resolveIcon('backup.TAR.GZ').alias, 'tar.gz');
+    assert.equal(resolveIcon('.draft.PDF').id, 'pdf');
+    assert.equal(resolveIcon('fuzz.unknown').id, theme.file);
+    assert.equal(resolveIcon('fuzz.unknown').rule, 'default');
+    assert.equal(resolveIcon(' '), null);
+});
+
+test('all aliases in the generated theme resolve to the same file or folder definitions', () => {
+    for (const [name, id] of Object.entries(theme.fileNames)) {
+        assert.equal(resolveIcon(name).id, id, name);
+    }
+    for (const [extension, id] of Object.entries(theme.fileExtensions)) {
+        assert.equal(resolveIcon(`test-theme-association.${extension}`).id, id, extension);
+    }
+    for (const [name, id] of Object.entries(theme.folderNamesExpanded)) {
+        assert.equal(resolveIcon(name, { type: 'folder', open: true }).id, id, name);
+    }
+    assert.equal(resolveIcon('path/unknown/', { type: 'folder', open: true }).id, theme.folderExpanded);
+});
+
+test('development tool pack maps exact configuration names without overriding generic extensions', () => {
+    for (const [name, id] of [['biome.jsonc', 'biome'], ['.ruff.toml', 'ruff'], ['uv.lock', 'uv'],
+        ['Justfile', 'just'], ['.devcontainer/devcontainer.json', 'devcontainer'], ['.github/renovate.json', 'renovate']]) {
+        assert.equal(resolveIcon(name).id, id);
+    }
+    assert.equal(resolveIcon('settings.json').id, theme.fileExtensions.json);
+    assert.equal(resolveIcon('.devcontainer', { type: 'folder', open: true }).id, 'devcontainer_dir_open');
+    assert.equal(filterEntries(data.entries, { query: 'dev-tools' }).length, 7);
+});
+
+test('every News item links to an existing catalog entry', () => {
+    for (const group of news) {
+        for (const key of group.added ?? group.updated) {
+            const entry = data.entries.find(item => item.key === key);
+            assert.ok(entry, key);
+            assert.equal(decodeURIComponent(iconFragment(entry)), `#icon-${key}`);
+        }
+    }
+});
 
 function fixture(t) {
     const root = mkdtempSync(join(tmpdir(), 'jerry-gallery-'));
@@ -76,7 +123,7 @@ test('static build is self-contained, current and repeatable', t => {
             assert.deepEqual(readFileSync(join(first.output, path)), readFileSync(join(projectRoot, path)));
         }
     }
-    for (const filename of ['index.html', 'styles.css', 'app.mjs', 'model.mjs', 'assets/logo.png', 'LICENSE.txt', 'ICON_NOTICES.txt']) {
+    for (const filename of ['index.html', 'styles.css', 'app.mjs', 'model.mjs', 'studio.mjs', 'assets/logo.png', 'LICENSE.txt', 'ICON_NOTICES.txt']) {
         assert.ok(existsSync(join(first.output, filename)));
     }
     writeFileSync(join(first.output, 'stale.txt'), 'stale generated file');
