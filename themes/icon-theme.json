@@ -42,6 +42,9 @@
     "bin_open": {
       "iconPath": "../icons/folders/bin-open.svg"
     },
+    "biome": {
+      "iconPath": "../icons/files/biome.svg"
+    },
     "bun": {
       "iconPath": "../icons/files/bun.svg"
     },
@@ -119,6 +122,15 @@
     },
     "debug_open": {
       "iconPath": "../icons/folders/debug-open.svg"
+    },
+    "devcontainer": {
+      "iconPath": "../icons/files/devcontainer.svg"
+    },
+    "devcontainer_dir": {
+      "iconPath": "../icons/folders/devcontainer.svg"
+    },
+    "devcontainer_dir_open": {
+      "iconPath": "../icons/folders/devcontainer-open.svg"
     },
     "docker": {
       "iconPath": "../icons/files/docker.svg"
@@ -264,6 +276,9 @@
     "jupyter": {
       "iconPath": "../icons/files/jupyter.svg"
     },
+    "just": {
+      "iconPath": "../icons/files/just.svg"
+    },
     "kotlin": {
       "iconPath": "../icons/files/kotlin.svg"
     },
@@ -390,6 +405,9 @@
     "readme": {
       "iconPath": "../icons/files/readme.svg"
     },
+    "renovate": {
+      "iconPath": "../icons/files/renovate.svg"
+    },
     "repository": {
       "iconPath": "../icons/folders/repository.svg"
     },
@@ -410,6 +428,9 @@
     },
     "ruby": {
       "iconPath": "../icons/files/ruby.svg"
+    },
+    "ruff": {
+      "iconPath": "../icons/files/ruff.svg"
     },
     "rust": {
       "iconPath": "../icons/files/rust.svg"
@@ -527,6 +548,9 @@
     },
     "utils_open": {
       "iconPath": "../icons/folders/utils-open.svg"
+    },
+    "uv": {
+      "iconPath": "../icons/files/uv.svg"
     },
     "vid": {
       "iconPath": "../icons/files/mp4.svg"
@@ -707,6 +731,9 @@
   },
   "fileNames": {
     ".angular-cli.json": "angular",
+    ".biome.json": "biome",
+    ".biome.jsonc": "biome",
+    ".devcontainer.json": "devcontainer",
     ".dockerignore": "docker",
     ".env": "env",
     ".env.development": "env",
@@ -716,11 +743,17 @@
     ".gitattributes": "git",
     ".gitignore": "git",
     ".gitmodules": "git",
+    ".justfile": "just",
     ".kube/config": "kubernetes",
     ".npmrc": "npm",
     ".nuxtignore": "nuxt",
     ".prettierignore": "prettier",
     ".prettierrc": "prettier",
+    ".renovaterc": "renovate",
+    ".renovaterc.json": "renovate",
+    ".renovaterc.json5": "renovate",
+    ".renovaterc.jsonc": "renovate",
+    ".ruff.toml": "ruff",
     ".terraform.lock.hcl": "terraform",
     ".vscode-test.js": "vscode",
     ".vscode-test.mjs": "vscode",
@@ -728,11 +761,14 @@
     "angular.json": "angular",
     "astro.config.js": "astro",
     "astro.config.mjs": "astro",
+    "biome.json": "biome",
+    "biome.jsonc": "biome",
     "bun.lock": "bun",
     "bun.lockb": "bun",
     "changelog": "changelog",
     "changelog.md": "changelog",
     "changelog.txt": "changelog",
+    "devcontainer.json": "devcontainer",
     "docker-compose.yaml": "docker",
     "docker-compose.yml": "docker",
     "dockerfile": "docker",
@@ -743,6 +779,7 @@
     "favicon.svg": "favicon",
     "go.mod": "go",
     "go.sum": "go",
+    "justfile": "just",
     "k8s.yaml": "kubernetes",
     "k8s.yml": "kubernetes",
     "kubeconfig": "kubernetes",
@@ -774,6 +811,9 @@
     "readme": "readme",
     "readme.md": "readme",
     "readme.txt": "readme",
+    "renovate.json": "renovate",
+    "renovate.json5": "renovate",
+    "renovate.jsonc": "renovate",
     "robots.txt": "robot",
     "route.js": "router",
     "route.ts": "router",
@@ -783,11 +823,14 @@
     "routes.ts": "router",
     "routing.js": "router",
     "routing.ts": "router",
+    "ruff.toml": "ruff",
     "schema.prisma": "prisma",
     "tailwind.config.js": "tailwind",
     "tailwind.config.ts": "tailwind",
     "tsconfig.json": "tsconfig",
     "urls.py": "router",
+    "uv.lock": "uv",
+    "uv.toml": "uv",
     "vite.config.js": "vite",
     "vite.config.mjs": "vite",
     "vite.config.ts": "vite",
@@ -800,6 +843,7 @@
     "yarn.lock": "yarn"
   },
   "folderNames": {
+    ".devcontainer": "devcontainer_dir",
     ".env": "env_folder",
     ".git": "git_folder",
     ".idea": "idea",
@@ -884,6 +928,7 @@
     "views": "pages"
   },
   "folderNamesExpanded": {
+    ".devcontainer": "devcontainer_dir_open",
     ".env": "env_folder_open",
     ".git": "git_folder_open",
     ".idea": "idea_open",

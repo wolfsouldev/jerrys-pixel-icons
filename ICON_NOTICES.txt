@@ -40,6 +40,10 @@ Technology names identify supported files. Visual references:
   Playwright: https://playwright.dev/
   Terraform:  https://developer.hashicorp.com/terraform
 
+The Development Tools pack (Biome, Ruff, uv, Just, Dev Containers and Renovate)
+uses original 16x16 illustrations, including the Dev Containers folder pair.
+These drawings are distributed under the project's MIT license (see LICENSE).
+
 Names and trademarks remain with their respective owners. These custom icons
 are not official brand assets and do not imply endorsement or affiliation.
 Copyright licenses do not grant trademark rights.

@@ -877,6 +877,95 @@
       "names": [
         ".terraform.lock.hcl"
       ]
+    },
+    {
+      "id": "biome",
+      "label": "Biome",
+      "names": [
+        "biome.json",
+        "biome.jsonc",
+        ".biome.json",
+        ".biome.jsonc"
+      ],
+      "tags": [
+        "dev-tools",
+        "frontend",
+        "lint",
+        "formatter"
+      ]
+    },
+    {
+      "id": "ruff",
+      "label": "Ruff",
+      "names": [
+        "ruff.toml",
+        ".ruff.toml"
+      ],
+      "tags": [
+        "dev-tools",
+        "python",
+        "lint",
+        "formatter"
+      ]
+    },
+    {
+      "id": "uv",
+      "label": "uv",
+      "names": [
+        "uv.lock",
+        "uv.toml"
+      ],
+      "tags": [
+        "dev-tools",
+        "python",
+        "dependencias",
+        "lockfile"
+      ]
+    },
+    {
+      "id": "just",
+      "label": "Just",
+      "names": [
+        "justfile",
+        ".justfile"
+      ],
+      "tags": [
+        "dev-tools",
+        "tareas",
+        "task runner"
+      ]
+    },
+    {
+      "id": "devcontainer",
+      "label": "Dev Containers",
+      "names": [
+        "devcontainer.json",
+        ".devcontainer.json"
+      ],
+      "tags": [
+        "dev-tools",
+        "docker",
+        "contenedores",
+        "vscode"
+      ]
+    },
+    {
+      "id": "renovate",
+      "label": "Renovate",
+      "names": [
+        "renovate.json",
+        "renovate.jsonc",
+        "renovate.json5",
+        ".renovaterc",
+        ".renovaterc.json",
+        ".renovaterc.jsonc",
+        ".renovaterc.json5"
+      ],
+      "tags": [
+        "dev-tools",
+        "automatización",
+        "dependencias"
+      ]
     }
   ],
   "folders": [
@@ -1273,6 +1362,20 @@
         "clients"
       ],
       "label": "Usuarios"
+    },
+    {
+      "id": "devcontainer_dir",
+      "icon": "devcontainer",
+      "label": "Dev Containers",
+      "names": [
+        ".devcontainer"
+      ],
+      "tags": [
+        "dev-tools",
+        "docker",
+        "contenedores",
+        "vscode"
+      ]
     }
   ]
 }
