@@ -46,3 +46,45 @@ export function paramsFromState(state) {
     }
     return params;
 }
+
+// These indexes are derived from the same catalog as the exported VS Code theme.
+export function createIconResolver(entries) {
+    const names = { file: new Map(), folder: new Map() };
+    const extensions = new Map();
+    const defaults = {};
+    for (const entry of entries) {
+        if (entry.isDefault) { defaults[entry.type] = entry; }
+        for (const name of entry.names) { names[entry.type].set(name.toLowerCase(), entry); }
+        for (const extension of entry.extensions) { extensions.set(extension.toLowerCase(), entry); }
+    }
+
+    return (input, { type = 'file', open = false } = {}) => {
+        const parts = input.trim().replaceAll('\\', '/').replace(/\/+$/, '').split('/');
+        const name = parts.at(-1);
+        if (!name || name === '.' || name === '..' || !Object.hasOwn(names, type)) { return null; }
+        const basename = name.toLowerCase();
+        const parent = parts.at(-2)?.toLowerCase();
+        const match = (lookup, key) => {
+            const qualified = parent && `${parent}/${key}`;
+            if (qualified && lookup.has(qualified)) { return [lookup.get(qualified), qualified]; }
+            return [lookup.get(key), key];
+        };
+
+        let [entry, alias] = match(names[type], basename);
+        let rule = 'name';
+        if (!entry && type === 'file' && name.length <= 255) {
+            rule = 'extension';
+            const segments = basename.split('.');
+            for (let index = 1; index < segments.length && !entry; index++) {
+                [entry, alias] = match(extensions, segments.slice(index).join('.'));
+            }
+        }
+        if (!entry) {
+            entry = defaults[type];
+            rule = 'default';
+            alias = null;
+        }
+        const expanded = type === 'folder' && open;
+        return { entry, name, rule, alias, icon: expanded ? entry.openIcon : entry.icon, id: expanded ? entry.openId : entry.id };
+    };
+}
