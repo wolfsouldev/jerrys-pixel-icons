@@ -44,13 +44,18 @@ desde el pie de la galería y también incluido en el paquete VSIX.
   icono genérico si el catálogo no contiene una asociación específica. No
   simula iconos que aporten otras extensiones de VS Code. Si pulsas **Solicitar
   un icono**, GitHub recibe solo el nombre final para sugerir el título.
-- **Explorador de muestra** con tres proyectos ficticios, carpetas plegables e
-  iconos a 16 px; usa las mismas reglas que el probador.
+- **Explorador de muestra** con proyectos ficticios de frontend, Python,
+  NestJS e infraestructura. Tiene carpetas plegables e iconos a 16 px; usa las
+  mismas reglas que el probador.
 - **Novedades** agrupa iconos nuevos y rediseñados. Los enlaces abren el detalle
   del icono y se pueden compartir. Para añadir otra tanda, edita `news` en
   `gallery/studio.mjs` con claves en el formato `file/id` o `folder/id`.
 - Busca **`dev-tools`** para encontrar Biome, Ruff, uv, Just, Dev Containers
   (archivo y carpeta) y Renovate.
+- En **Paquete → NestJS** puedes ver las 16 variantes por rol. Se reconocen
+  por sufijos como `.controller.ts` y `.service.js`, no por el contenido ni
+  las dependencias del proyecto. Los archivos TS, JS y Python sin esos
+  sufijos conservan sus asociaciones existentes.
 
 ## Datos y construcción
 

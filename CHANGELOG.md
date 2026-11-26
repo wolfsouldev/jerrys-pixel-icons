@@ -8,6 +8,8 @@ Check [Keep a Changelog](http://keepachangelog.com/) for recommendations on how 
 
 ### Added
 
+- NestJS pixel-art icon colors for 16 file roles, Nest CLI config names, and a
+  NestJS sample project and pack filter in the gallery.
 - Gallery filename and folder lookup with matching-rule explanations and a link
   to request missing associations.
 - Interactive 16 px sample explorer for frontend, Python and infrastructure,
