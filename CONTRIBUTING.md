@@ -217,6 +217,18 @@ protección de la rama; añadir el YAML por sí solo no activa esa protección.
 Para solicitar un icono sin aportar código, usa la plantilla **Solicitar un icono**
 en las issues e incluye nombres reales y referencias visuales.
 
+### Comparar cambios de dibujo en un PR
+
+Abre la ejecución **Icon artwork preview** del PR y descarga el artefacto
+**icon-artwork-before-after**. Descomprime y abre `index.html`: solo incluye
+SVG modificados, nuevos o eliminados, con muestras de 16 y 64 px. No modifica
+el PR ni publica nada. El artefacto dura siete días.
+
+Para comparar dos commits locales, usa
+`node scripts/icon-review.mjs BASE HEAD` (sustituye `BASE` y `HEAD` por los
+commits o referencias correspondientes). Abre `dist/icon-review/index.html`.
+La comparación usa los SVG de Git, no los cambios sin guardar en un commit.
+
 Referencias: [asociaciones de temas de iconos de VS Code](https://code.visualstudio.com/api/extension-guides/file-icon-theme#file-association),
 [instalación de pnpm en Actions](https://github.com/pnpm/action-setup) y
 [artefactos de GitHub Actions](https://github.com/actions/upload-artifact).

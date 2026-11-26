@@ -39,6 +39,18 @@ desde el pie de la galería y también incluido en el paquete VSIX.
 - Búsqueda, tipo, orden y estado de las carpetas conservados en la URL.
 - Tecla `/` para enfocar el buscador, `Escape` para borrar la búsqueda o cerrar el
   diálogo, navegación por teclado y mensajes de carga, error y resultados vacíos.
+- **¿Qué icono me toca?** prueba un nombre o ruta: prioriza nombres exactos y
+  extensiones compuestas. Distingue reglas de archivo y carpeta, y muestra el
+  icono genérico si el catálogo no contiene una asociación específica. No
+  simula iconos que aporten otras extensiones de VS Code. Si pulsas **Solicitar
+  un icono**, GitHub recibe solo el nombre final para sugerir el título.
+- **Explorador de muestra** con tres proyectos ficticios, carpetas plegables e
+  iconos a 16 px; usa las mismas reglas que el probador.
+- **Novedades** agrupa iconos nuevos y rediseñados. Los enlaces abren el detalle
+  del icono y se pueden compartir. Para añadir otra tanda, edita `news` en
+  `gallery/studio.mjs` con claves en el formato `file/id` o `folder/id`.
+- Busca **`dev-tools`** para encontrar Biome, Ruff, uv, Just, Dev Containers
+  (archivo y carpeta) y Renovate.
 
 ## Datos y construcción
 
