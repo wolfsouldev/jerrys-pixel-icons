@@ -4,6 +4,8 @@ import { fileURLToPath } from 'node:url';
 import { buildTheme } from './generate-theme.mjs';
 import { projectRoot, validateTheme } from './validate-theme.mjs';
 
+export const gallerySources = ['index.html', 'styles.css', 'app.mjs', 'model.mjs', 'studio.mjs'];
+
 export function buildGalleryData(catalog, manifest) {
     const theme = buildTheme(catalog);
     const entries = [];
@@ -53,7 +55,7 @@ export function buildGallery(root = projectRoot) {
         mkdirSync(dirname(target), { recursive: true });
         copyFileSync(resolve(root, source), target);
     }
-    for (const filename of ['index.html', 'styles.css', 'app.mjs', 'model.mjs']) {
+    for (const filename of gallerySources) {
         copy(`gallery/${filename}`, filename);
     }
     copy('assets/logo.png', 'assets/logo.png');

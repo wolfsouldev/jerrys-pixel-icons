@@ -19,6 +19,7 @@
     </a>
     <nav aria-label="Navegación principal">
       <a class="nav-link" href="#collection">La colección</a>
+      <a class="nav-link" href="#studio">Laboratorio</a>
       <a class="nav-link request-link" href="https://github.com/wolfsouldev/jerrys-pixel-icons/issues/new?template=icon-request.yml" target="_blank" rel="noopener noreferrer">Pedir un icono ↗</a>
       <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Cambiar a modo oscuro"><span aria-hidden="true">◐</span> <span id="theme-label">Oscuro</span></button>
       <a class="github-link" href="https://github.com/wolfsouldev/jerrys-pixel-icons" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
@@ -39,6 +40,46 @@
         <div id="hero-icons" class="hero-icons"></div>
         <div class="preview-footer"><span><span class="mini-pixel" aria-hidden="true"></span> ARTESANÍA DIGITAL</span><span id="asset-count">PIXEL A PIXEL</span></div>
       </div>
+    </section>
+
+    <section id="studio" class="studio wrap" aria-labelledby="studio-title" hidden>
+      <div class="studio-heading">
+        <h2 id="studio-title">Pruébalos en contexto<span class="heading-dot">.</span></h2>
+        <a href="#news">Ver novedades ↓</a>
+      </div>
+      <div class="studio-grid">
+        <section class="studio-panel" aria-labelledby="lookup-title">
+          <h3 id="lookup-title">¿Qué icono me toca?</h3>
+          <p class="studio-intro">Escribe un nombre o ruta para ver qué regla aplica el tema.</p>
+          <form id="lookup">
+            <div class="studio-inputs">
+              <label for="lookup-path">Nombre o ruta<input id="lookup-path" value="backup.tar.gz" autocomplete="off" spellcheck="false" maxlength="512"></label>
+              <div class="studio-field"><label for="lookup-type">Tipo</label><select id="lookup-type"><option value="file">Archivo</option><option value="folder">Carpeta</option></select></div>
+            </div>
+            <label id="lookup-open-label" class="studio-checkbox" hidden><input id="lookup-open" type="checkbox"> Mostrar carpeta abierta</label>
+            <div class="lookup-output">
+              <div id="lookup-result" class="lookup-result" hidden>
+                <img id="lookup-image" width="32" height="32" alt="">
+                <strong id="lookup-name"></strong>
+                <button id="lookup-detail" class="text-button" type="button">Ver detalle</button>
+              </div>
+              <p id="lookup-status" role="status"></p>
+              <a id="lookup-request" class="lookup-request" target="_blank" rel="noopener noreferrer" hidden>Solicitar un icono ↗</a>
+            </div>
+          </form>
+        </section>
+        <section class="studio-panel studio-explorer" aria-labelledby="sample-title">
+          <h3 id="sample-title">Explorador de muestra</h3>
+          <p class="studio-intro">Abre una carpeta y mira cómo se ven juntos a 16 px.</p>
+          <div class="sample-picker"><label for="sample-project">Proyecto</label><select id="sample-project"><option value="frontend">Frontend</option><option value="python">Python</option><option value="infra">Infraestructura</option></select></div>
+          <div id="sample-tree" class="sample-tree" aria-label="Archivos del proyecto de muestra"></div>
+        </section>
+      </div>
+    </section>
+
+    <section id="news" class="news wrap" aria-labelledby="news-title" hidden>
+      <h2 id="news-title">Novedades<span class="heading-dot">.</span></h2>
+      <div id="news-list" class="news-list"></div>
     </section>
 
     <section id="collection" class="collection wrap" aria-labelledby="collection-title">

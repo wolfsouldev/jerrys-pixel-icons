@@ -97,13 +97,15 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible {
   position:fixed;
   left:16px;
   top:-100px;
+  clip-path:inset(50%);
   background:var(--ink);
   color:var(--bg);
   padding:12px;
   z-index:10
 }
 .skip-link:focus {
-  top:10px
+  top:10px;
+  clip-path:none
 }
 .site-header {
   height:104px;
@@ -1179,4 +1181,51 @@ dialog::backdrop {
   .card-associations {
     font-size:9px
   }
+}
+
+/* The sample uses an editor-style rail and native folder disclosure. */
+.studio, .news { margin-block: 30px 48px; }
+.studio-heading { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px 20px; margin-bottom: 14px; }
+.studio-heading a { color: var(--accent); font-weight: 650; }
+.studio h2, .news h2 { margin: 0; font-size: clamp(26px, 4vw, 38px); letter-spacing: -.045em; }
+.studio-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.studio-panel { min-width: 0; padding: clamp(16px, 3vw, 26px); border: 1px solid var(--line); border-radius: 12px; background: var(--surface); }
+.studio-panel h3, .news h3 { margin: 0; font-size: 19px; letter-spacing: -.02em; }
+.studio-intro { margin: 4px 0 15px; color: var(--muted); }
+.studio-inputs { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 10px; }
+.studio-inputs label, .studio-field, .sample-picker { display: grid; gap: 4px; font-weight: 650; }
+.studio input:not([type=checkbox]), .studio select { min-width: 0; max-width: 100%; min-height: 44px; padding: 8px 10px; border: 1px solid var(--line); border-radius: 7px; background: var(--bg); color: var(--ink); }
+.studio #lookup-path, .sample-name { font-family: ui-monospace, Consolas, monospace; }
+.studio-checkbox:not([hidden]) { display: flex; align-items: center; gap: 8px; min-height: 44px; }
+.studio-checkbox input { accent-color: var(--accent); }
+.lookup-output { margin-top: 14px; padding: 12px; border-left: 3px solid var(--accent); background: var(--accent-soft); border-radius: 0 8px 8px 0; overflow-wrap: anywhere; }
+.lookup-result:not([hidden]) { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+.lookup-result img, .sample-row img, .news-icon img { image-rendering: pixelated; flex: none; }
+.lookup-result button { margin-left: auto; min-height: 44px; }
+#lookup-status { margin: 0; }
+.lookup-request { display: inline-flex; align-items: center; min-height: 44px; color: var(--accent); font-weight: 650; }
+.lookup-request[hidden] { display: none; }
+.sample-picker { grid-template-columns: auto minmax(0, 1fr); align-items: center; gap: 10px; }
+.sample-tree { margin-top: 12px; padding: 8px 12px; background: var(--preview); border: 1px solid var(--line); border-radius: 7px; }
+.sample-tree ul, .news-icons { list-style: none; margin: 0; padding: 0; }
+.sample-list .sample-list { border-left: 1px solid var(--line); margin-left: 7px; padding-left: 10px; }
+.sample-row { display: flex; align-items: center; min-height: 26px; gap: 7px; }
+summary.sample-row { cursor: pointer; }
+summary.sample-row::-webkit-details-marker { display: none; }
+summary.sample-row:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.sample-chevron { width: 11px; flex: none; text-align: center; color: var(--accent); }
+summary .sample-chevron::before { content: '›'; }
+details[open] > summary .sample-chevron::before { content: '⌄'; }
+.sample-name { min-width: 0; overflow-wrap: anywhere; }
+.news-list { display: grid; grid-template-columns: 1.3fr 1fr; gap: 14px; margin-top: 14px; }
+.news-group { min-width: 0; border-top: 1px solid var(--line); padding-block: 12px 0; }
+.news-kind { margin: 0 0 3px; color: var(--accent); font-weight: 650; }
+.news-icons { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+.news-icon { display: flex; align-items: center; gap: 8px; min-height: 44px; padding: 5px 8px; background: var(--surface); border: 1px solid var(--line); border-radius: 6px; text-decoration: none; }
+.news-icon:hover { border-color: var(--accent); text-decoration: underline; }
+@media (max-width: 700px) {
+  .studio-grid, .news-list { grid-template-columns: 1fr; }
+}
+@media (pointer: coarse) {
+  summary.sample-row { min-height: 44px; }
 }

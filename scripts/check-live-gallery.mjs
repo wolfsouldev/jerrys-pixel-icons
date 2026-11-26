@@ -4,7 +4,7 @@ import { resolve } from 'node:path';
 import { setTimeout as sleep } from 'node:timers/promises';
 import { parseArgs } from 'node:util';
 import { fileURLToPath } from 'node:url';
-import { buildGalleryData } from './build-gallery.mjs';
+import { buildGalleryData, gallerySources } from './build-gallery.mjs';
 import { projectRoot } from './validate-theme.mjs';
 
 export function normalizeGalleryUrl(value) {
@@ -24,7 +24,7 @@ export function expectedGalleryFiles(root = projectRoot) {
     const manifest = JSON.parse(readFileSync(resolve(root, 'package.json'), 'utf8'));
     const data = buildGalleryData(catalog, manifest);
     const files = new Map();
-    for (const file of ['index.html', 'styles.css', 'app.mjs', 'model.mjs']) {
+    for (const file of gallerySources) {
         files.set(file, readFileSync(resolve(root, 'gallery', file)));
     }
     files.set('data.json', Buffer.from(`${JSON.stringify(data, null, 2)}\n`));

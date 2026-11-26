@@ -1,4 +1,5 @@
 import { filterEntries, paramsFromState, stateFromParams } from './model.mjs';
+import { iconFragment, mountStudio } from './studio.mjs';
 
 const $ = selector => document.querySelector(selector);
 const state = stateFromParams(new URLSearchParams(location.search));
@@ -6,6 +7,7 @@ const dialog = $('#icon-dialog');
 let entries = [];
 let selected;
 let selectedOpen = false;
+let isLinkedDetail = false;
 
 function applyTheme(theme) {
     document.documentElement.dataset.theme = theme;
@@ -90,9 +92,10 @@ function updateDetailImage() {
     }
 }
 
-function openDetail(entry) {
+function openDetail(entry, open = state.open, linked = false) {
     selected = entry;
-    selectedOpen = state.open;
+    selectedOpen = open;
+    isLinkedDetail = linked;
     $('#icon-title').textContent = entry.label;
     $('#detail-type').textContent = entry.type === 'folder' ? 'CARPETA · DOS ESTADOS, UN MISMO CARÁCTER' : 'ARCHIVO · UN PEQUEÑO GRAN DETALLE';
     $('#detail-id').textContent = entry.id;
@@ -102,8 +105,22 @@ function openDetail(entry) {
     showChips('#detail-extensions', entry.extensions, '.');
     showChips('#detail-names', entry.names);
     updateDetailImage();
-    dialog.showModal();
+    if (!dialog.open) { dialog.showModal(); }
 }
+
+function openLinkedIcon() {
+    const entry = entries.find(item => iconFragment(item) === location.hash);
+    if (entry) { openDetail(entry, false, true); }
+    else if (dialog.open && isLinkedDetail) { dialog.close(); }
+}
+
+window.addEventListener('hashchange', openLinkedIcon);
+dialog.addEventListener('close', () => {
+    isLinkedDetail = false;
+    if (location.hash.startsWith('#icon-')) {
+        history.replaceState(null, '', '#news');
+    }
+});
 
 $('#controls').addEventListener('submit', event => event.preventDefault());
 $('#search').value = state.query;
@@ -172,12 +189,18 @@ async function load() {
             button.append(image); button.addEventListener('click', () => openDetail(entry));
             $('#hero-icons').append(button);
         }
+        mountStudio(entries, openDetail);
         $('#search-fields').disabled = false;
         render();
+        openLinkedIcon();
+        if (location.hash === '#studio' || location.hash === '#news') {
+            document.getElementById(location.hash.slice(1)).scrollIntoView({ behavior: 'instant' });
+        }
     } catch {
         $('#load-error').hidden = false;
         $('#results-count').textContent = 'La colección no está disponible.';
         $('#search-fields').disabled = true;
+        $('#studio').hidden = $('#news').hidden = true;
     }
 }
 $('#retry').addEventListener('click', load);
