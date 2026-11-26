@@ -6,6 +6,16 @@ Check [Keep a Changelog](http://keepachangelog.com/) for recommendations on how 
 
 ## [Unreleased]
 
+### Added
+
+- Gallery filename and folder lookup with matching-rule explanations and a link
+  to request missing associations.
+- Interactive 16 px sample explorer for frontend, Python and infrastructure,
+  and a gallery news section linking to individual icons.
+- Development Tools pack: Biome, Ruff, uv, Just, Dev Containers and Renovate,
+  including closed and open `.devcontainer` folder icons.
+- Downloadable before/after artwork sheets on pull requests that change SVGs.
+
 ### Changed
 
 - Use a live Visual Studio Marketplace version badge in the README.
