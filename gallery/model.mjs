@@ -1,9 +1,14 @@
 export const normalize = value => String(value).normalize('NFD').replace(/\p{Diacritic}/gu, '').toLowerCase();
 
-export function filterEntries(entries, { query = '', type = 'all', sort = 'name' } = {}) {
+const packs = ['nestjs', 'dev-tools', 'extra-pack-1'];
+
+export function filterEntries(entries, { query = '', type = 'all', sort = 'name', pack = 'all' } = {}) {
     const words = normalize(query).trim().split(/\s+/).filter(Boolean);
     const selected = entries.filter(entry => {
         if (type !== 'all' && entry.type !== type) {
+            return false;
+        }
+        if (pack !== 'all' && !entry.tags.includes(pack)) {
             return false;
         }
         const text = normalize([entry.label, entry.id, ...entry.tags, ...entry.names,
@@ -25,6 +30,7 @@ export function stateFromParams(params) {
     return {
         query: params.get('q') ?? '',
         type: ['file', 'folder'].includes(params.get('type')) ? params.get('type') : 'all',
+        pack: packs.includes(params.get('pack')) ? params.get('pack') : 'all',
         open: params.get('folders') === 'open',
         sort: params.get('sort') === 'associations' ? 'associations' : 'name',
     };
@@ -37,6 +43,9 @@ export function paramsFromState(state) {
     }
     if (state.type !== 'all') {
         params.set('type', state.type);
+    }
+    if (packs.includes(state.pack)) {
+        params.set('pack', state.pack);
     }
     if (state.open) {
         params.set('folders', 'open');

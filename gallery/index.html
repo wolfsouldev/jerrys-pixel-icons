@@ -71,7 +71,7 @@
         <section class="studio-panel studio-explorer" aria-labelledby="sample-title">
           <h3 id="sample-title">Explorador de muestra</h3>
           <p class="studio-intro">Abre una carpeta y mira cómo se ven juntos a 16 px.</p>
-          <div class="sample-picker"><label for="sample-project">Proyecto</label><select id="sample-project"><option value="frontend">Frontend</option><option value="python">Python</option><option value="infra">Infraestructura</option></select></div>
+          <div class="sample-picker"><label for="sample-project">Proyecto</label><select id="sample-project"><option value="frontend">Frontend</option><option value="python">Python</option><option value="nestjs">NestJS</option><option value="infra">Infraestructura</option></select></div>
           <div id="sample-tree" class="sample-tree" aria-label="Archivos del proyecto de muestra"></div>
         </section>
       </div>
@@ -90,7 +90,11 @@
           <div class="search-box"><span class="search-glyph" aria-hidden="true"></span><label class="sr-only" for="search">Buscar por tecnología, extensión o carpeta</label><input id="search" type="search" placeholder="Busca JavaScript, .py, components…" autocomplete="off" maxlength="200" spellcheck="false"><button id="clear-search" class="clear-search" type="button" aria-label="Borrar búsqueda" hidden>×</button><kbd class="shortcut" aria-hidden="true">/</kbd></div>
           <div class="filter-row">
             <div class="type-filters" role="group" aria-label="Tipo de icono"><button class="filter active" type="button" data-type="all" aria-pressed="true">Todos <span id="count-all">—</span></button><button class="filter" type="button" data-type="file" aria-pressed="false">Archivos <span id="count-file">—</span></button><button class="filter" type="button" data-type="folder" aria-pressed="false">Carpetas <span id="count-folder">—</span></button></div>
-            <div class="view-controls"><label class="folder-toggle"><input id="open-folders" type="checkbox"><span class="switch" aria-hidden="true"></span>Carpetas abiertas</label><label class="sr-only" for="sort">Ordenar iconos</label><select id="sort"><option value="name">Nombre A–Z</option><option value="associations">Más asociaciones</option></select></div>
+            <div class="view-controls">
+              <div class="pack-filter"><label for="icon-pack">Paquete</label><select id="icon-pack"><option value="all">Todos</option><option value="nestjs">NestJS</option><option value="dev-tools">Dev Tools</option><option value="extra-pack-1">Pack extra 1</option></select></div>
+              <label class="folder-toggle"><input id="open-folders" type="checkbox"><span class="switch" aria-hidden="true"></span>Carpetas abiertas</label>
+              <label class="sr-only" for="sort">Ordenar iconos</label><select id="sort"><option value="name">Nombre A–Z</option><option value="associations">Más asociaciones</option></select>
+            </div>
           </div>
         </fieldset>
       </form>

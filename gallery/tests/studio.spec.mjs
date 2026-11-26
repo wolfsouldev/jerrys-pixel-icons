@@ -59,3 +59,30 @@ test('news links open a specific icon and work as standalone URLs', async ({ pag
     await page.keyboard.press('Escape');
     await expect(page.getByRole('dialog')).toBeHidden();
 });
+
+test('NestJS is available in both selectors and Python remains available', async ({ page }) => {
+    await page.goto('/#studio');
+    const project = page.getByLabel('Proyecto', { exact: true });
+    await project.selectOption('nestjs');
+    const tree = page.locator('#sample-tree');
+    for (const [name, asset] of [['app.module.ts', 'nest'], ['app.controller.ts', 'nest-controller'], ['app.service.ts', 'nest-service']]) {
+        const row = tree.locator('.sample-row').filter({ hasText: name });
+        await expect(row).toBeVisible();
+        await expect(row.locator('img')).toHaveAttribute('src', `icons/files/${asset}.svg`);
+    }
+    await project.selectOption('python');
+    await expect(tree.getByText('uv.lock', { exact: true })).toBeVisible();
+    await expect(tree.getByText('main.py', { exact: true })).toBeVisible();
+
+    await page.getByLabel('Paquete', { exact: true }).selectOption('nestjs');
+    await expect(page.locator('.icon-card')).toHaveCount(16);
+    await expect(page).toHaveURL(/pack=nestjs/);
+    await page.reload();
+    await expect(page.getByLabel('Paquete', { exact: true })).toHaveValue('nestjs');
+    await page.getByRole('searchbox').fill('service.ts');
+    await expect(page.locator('.icon-card')).toHaveCount(1);
+    await expect(page.locator('.icon-card')).toHaveAttribute('data-key', 'file/nest-service');
+    await page.getByRole('searchbox').fill('does-not-match');
+    await page.getByRole('button', { name: 'Limpiar búsqueda y filtros' }).click();
+    await expect(page.getByLabel('Paquete', { exact: true })).toHaveValue('all');
+});

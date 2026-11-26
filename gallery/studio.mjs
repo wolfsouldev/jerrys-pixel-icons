@@ -11,6 +11,18 @@ export const projects = {
     python: [
         ['src', ['main.py']], ['tests', ['test_main.py']], 'pyproject.toml', 'uv.lock', 'ruff.toml', 'justfile',
     ],
+    nestjs: [
+        ['src', [
+            ['users', ['users.module.ts', 'users.controller.ts', 'users.service.ts', 'users.resolver.ts', 'users.repository.ts',
+                ['dto', ['create-user.dto.ts']], ['entities', ['user.entity.ts']]]],
+            ['auth', ['auth.guard.ts', 'jwt.strategy.ts', 'auth.provider.ts', 'current-user.decorator.ts']],
+            ['common', ['logging.middleware.ts', 'transform.interceptor.ts', 'http-exception.filter.ts', 'validation.pipe.ts']],
+            ['events', ['events.gateway.ts']],
+            'app.module.ts', 'app.controller.ts', 'app.service.ts', 'main.ts',
+        ]],
+        ['test', ['app.e2e-spec.ts', 'jest-e2e.json']],
+        'nest-cli.json', 'package.json', 'tsconfig.json',
+    ],
     infra: [
         ['.devcontainer', ['devcontainer.json', 'Dockerfile']],
         ['.github', ['renovate.json']], 'main.tf', 'kustomization.yaml', 'docker-compose.yml',

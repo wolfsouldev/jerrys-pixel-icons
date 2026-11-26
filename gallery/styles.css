@@ -456,10 +456,24 @@ h2 {
 }
 .view-controls {
   display:flex;
+  flex-wrap:wrap;
   gap:24px;
   align-items:center;
   font-size:11px;
   color:var(--muted)
+}
+.pack-filter {
+  display:flex;
+  align-items:center;
+  gap:6px
+}
+.pack-filter select {
+  min-height:44px;
+  border:1px solid var(--line);
+  border-radius:6px;
+  padding:4px 6px;
+  color:var(--ink);
+  background:var(--surface)
 }
 .folder-toggle {
   display:flex;

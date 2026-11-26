@@ -125,17 +125,19 @@ dialog.addEventListener('close', () => {
 $('#controls').addEventListener('submit', event => event.preventDefault());
 $('#search').value = state.query;
 $('#sort').value = state.sort;
+$('#icon-pack').value = state.pack;
 $('#open-folders').checked = state.open;
 $('#search').addEventListener('input', event => { state.query = event.target.value; render(); });
 $('#sort').addEventListener('change', event => { state.sort = event.target.value; render(); });
+$('#icon-pack').addEventListener('change', event => { state.pack = event.target.value; render(); });
 $('#open-folders').addEventListener('change', event => { state.open = event.target.checked; render(); });
 for (const button of document.querySelectorAll('[data-type]')) {
     button.addEventListener('click', () => { state.type = button.dataset.type; render(); });
 }
 $('#clear-search').addEventListener('click', () => { state.query = ''; $('#search').value = ''; render(); $('#search').focus(); });
 $('#reset-filters').addEventListener('click', () => {
-    state.query = ''; state.type = 'all'; state.sort = 'name';
-    $('#search').value = ''; $('#sort').value = 'name'; render(); $('#search').focus();
+    state.query = ''; state.type = 'all'; state.sort = 'name'; state.pack = 'all';
+    $('#search').value = ''; $('#sort').value = 'name'; $('#icon-pack').value = 'all'; render(); $('#search').focus();
 });
 $('#close-dialog').addEventListener('click', () => dialog.close());
 dialog.addEventListener('click', event => { if (event.target === dialog) { dialog.close(); } });

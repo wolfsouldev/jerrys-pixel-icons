@@ -50,6 +50,33 @@ test('development tool pack maps exact configuration names without overriding ge
     assert.equal(filterEntries(data.entries, { query: 'dev-tools' }).length, 7);
 });
 
+test('NestJS roles preserve one silhouette, distinguish colors and leave ordinary files unchanged', () => {
+    const roles = ['module', 'controller', 'service', 'guard', 'gateway', 'middleware', 'filter', 'pipe',
+        'interceptor', 'decorator', 'resolver', 'dto', 'entity', 'provider', 'strategy', 'repository'];
+    const base = readFileSync(resolve(projectRoot, 'icons/files/nest.svg'), 'utf8');
+    const silhouette = svg => svg.replace(/#[A-F0-9]{6}/g, '#COLOR');
+    const artwork = new Set();
+    for (const role of roles) {
+        const id = role === 'module' ? 'nest' : `nest-${role}`;
+        for (const extension of ['ts', 'js']) {
+            const result = resolveIcon(`src/USERS.${role.toUpperCase()}.${extension}`);
+            assert.equal(result.id, id);
+            assert.equal(result.rule, 'extension');
+        }
+        const svg = readFileSync(resolve(projectRoot, `icons/files/${id}.svg`), 'utf8');
+        assert.equal(silhouette(svg), silhouette(base), id);
+        artwork.add(svg);
+    }
+    assert.equal(artwork.size, roles.length);
+    assert.equal(resolveIcon('nest-cli.json').id, 'nest');
+    assert.equal(resolveIcon('users.controller.spec.ts').id, 'ts');
+    assert.equal(resolveIcon('users.ts').id, 'ts');
+    assert.equal(resolveIcon('users.js').id, 'js');
+    assert.equal(resolveIcon('app.service.py').id, 'py');
+    assert.equal(filterEntries(data.entries, { pack: 'nestjs' }).length, roles.length);
+    assert.deepEqual(filterEntries(data.entries, { pack: 'nestjs', query: 'service.ts' }).map(entry => entry.id), ['nest-service']);
+});
+
 test('every News item links to an existing catalog entry', () => {
     for (const group of news) {
         for (const key of group.added ?? group.updated) {
@@ -106,11 +133,11 @@ test('association sort places greater coverage first', () => {
 });
 
 test('gallery URL state roundtrips and rejects unknown control values', () => {
-    const state = { query: 'C# .cs', type: 'file', open: true, sort: 'associations' };
+    const state = { query: 'C# .cs', type: 'file', open: true, sort: 'associations', pack: 'nestjs' };
     assert.deepEqual(stateFromParams(paramsFromState(state)), state);
     assert.equal(paramsFromState({ query: '', type: 'all', open: false, sort: 'name' }).toString(), '');
-    assert.deepEqual(stateFromParams(new URLSearchParams('type=invalid&sort=invalid&folders=invalid')),
-        { query: '', type: 'all', open: false, sort: 'name' });
+    assert.deepEqual(stateFromParams(new URLSearchParams('type=invalid&sort=invalid&folders=invalid&pack=invalid')),
+        { query: '', type: 'all', open: false, sort: 'name', pack: 'all' });
 });
 
 test('static build is self-contained, current and repeatable', t => {
