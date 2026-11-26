@@ -330,6 +330,51 @@
     "nest": {
       "iconPath": "../icons/files/nest.svg"
     },
+    "nest-controller": {
+      "iconPath": "../icons/files/nest-controller.svg"
+    },
+    "nest-decorator": {
+      "iconPath": "../icons/files/nest-decorator.svg"
+    },
+    "nest-dto": {
+      "iconPath": "../icons/files/nest-dto.svg"
+    },
+    "nest-entity": {
+      "iconPath": "../icons/files/nest-entity.svg"
+    },
+    "nest-filter": {
+      "iconPath": "../icons/files/nest-filter.svg"
+    },
+    "nest-gateway": {
+      "iconPath": "../icons/files/nest-gateway.svg"
+    },
+    "nest-guard": {
+      "iconPath": "../icons/files/nest-guard.svg"
+    },
+    "nest-interceptor": {
+      "iconPath": "../icons/files/nest-interceptor.svg"
+    },
+    "nest-middleware": {
+      "iconPath": "../icons/files/nest-middleware.svg"
+    },
+    "nest-pipe": {
+      "iconPath": "../icons/files/nest-pipe.svg"
+    },
+    "nest-provider": {
+      "iconPath": "../icons/files/nest-provider.svg"
+    },
+    "nest-repository": {
+      "iconPath": "../icons/files/nest-repository.svg"
+    },
+    "nest-resolver": {
+      "iconPath": "../icons/files/nest-resolver.svg"
+    },
+    "nest-service": {
+      "iconPath": "../icons/files/nest-service.svg"
+    },
+    "nest-strategy": {
+      "iconPath": "../icons/files/nest-strategy.svg"
+    },
     "next": {
       "iconPath": "../icons/files/next.svg"
     },
@@ -616,6 +661,8 @@
     "class": "javaclass",
     "cmd": "bat",
     "conf": "conf",
+    "controller.js": "nest-controller",
+    "controller.ts": "nest-controller",
     "cpp": "cpp",
     "cs": "cs",
     "cshtml": "razor",
@@ -624,12 +671,24 @@
     "cts": "ts",
     "cxx": "cpp",
     "dart": "dart",
+    "decorator.js": "nest-decorator",
+    "decorator.ts": "nest-decorator",
     "docx": "docx",
+    "dto.js": "nest-dto",
+    "dto.ts": "nest-dto",
+    "entity.js": "nest-entity",
+    "entity.ts": "nest-entity",
     "eot": "font",
+    "filter.js": "nest-filter",
+    "filter.ts": "nest-filter",
     "fish": "shell",
+    "gateway.js": "nest-gateway",
+    "gateway.ts": "nest-gateway",
     "go": "go",
     "gql": "gql",
     "graphql": "gql",
+    "guard.js": "nest-guard",
+    "guard.ts": "nest-guard",
     "gz": "zip",
     "h": "h",
     "htm": "html",
@@ -638,6 +697,8 @@
     "ico": "svg",
     "info": "readme",
     "ini": "ini",
+    "interceptor.js": "nest-interceptor",
+    "interceptor.ts": "nest-interceptor",
     "ipynb": "jupyter",
     "java": "java",
     "jpeg": "img",
@@ -652,6 +713,8 @@
     "lua": "lua",
     "markdown": "md",
     "md": "md",
+    "middleware.js": "nest-middleware",
+    "middleware.ts": "nest-middleware",
     "mjs": "js",
     "module.js": "nest",
     "module.ts": "nest",
@@ -663,10 +726,14 @@
     "otf": "font",
     "pdf": "pdf",
     "php": "php",
+    "pipe.js": "nest-pipe",
+    "pipe.ts": "nest-pipe",
     "png": "img",
     "pptx": "pptx",
     "prisma": "prisma",
     "props": "conf",
+    "provider.js": "nest-provider",
+    "provider.ts": "nest-provider",
     "ps1": "powershell",
     "psm1": "powershell",
     "py": "py",
@@ -676,6 +743,10 @@
     "rar": "zip",
     "razor": "razor",
     "rb": "ruby",
+    "repository.js": "nest-repository",
+    "repository.ts": "nest-repository",
+    "resolver.js": "nest-resolver",
+    "resolver.ts": "nest-resolver",
     "route.js": "router",
     "route.ts": "router",
     "router.js": "router",
@@ -689,9 +760,13 @@
     "sc": "scala",
     "scala": "scala",
     "scss": "sass",
+    "service.js": "nest-service",
+    "service.ts": "nest-service",
     "sh": "shell",
     "sln": "vs",
     "sql": "sql",
+    "strategy.js": "nest-strategy",
+    "strategy.ts": "nest-strategy",
     "svelte": "svelte",
     "svg": "svg",
     "swift": "swift",
@@ -745,6 +820,8 @@
     ".gitmodules": "git",
     ".justfile": "just",
     ".kube/config": "kubernetes",
+    ".nest-cli.json": "nest",
+    ".nestconfig.json": "nest",
     ".npmrc": "npm",
     ".nuxtignore": "nuxt",
     ".prettierignore": "prettier",
@@ -792,6 +869,8 @@
     "license.txt": "license",
     "navigation.js": "router",
     "navigation.ts": "router",
+    "nest-cli.json": "nest",
+    "nestconfig.json": "nest",
     "next.config.js": "next",
     "next.config.mjs": "next",
     "next.config.ts": "next",

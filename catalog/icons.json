@@ -427,7 +427,198 @@
         "module.ts",
         "module.js"
       ],
-      "label": "NestJS"
+      "label": "NestJS",
+      "names": [
+        "nest-cli.json",
+        ".nest-cli.json",
+        "nestconfig.json",
+        ".nestconfig.json"
+      ],
+      "tags": [
+        "nestjs",
+        "backend",
+        "module"
+      ]
+    },
+    {
+      "id": "nest-controller",
+      "extensions": [
+        "controller.ts",
+        "controller.js"
+      ],
+      "label": "NestJS · Controlador",
+      "tags": [
+        "nestjs",
+        "backend"
+      ]
+    },
+    {
+      "id": "nest-service",
+      "extensions": [
+        "service.ts",
+        "service.js"
+      ],
+      "label": "NestJS · Servicio",
+      "tags": [
+        "nestjs",
+        "backend"
+      ]
+    },
+    {
+      "id": "nest-middleware",
+      "extensions": [
+        "middleware.ts",
+        "middleware.js"
+      ],
+      "label": "NestJS · Middleware",
+      "tags": [
+        "nestjs",
+        "backend"
+      ]
+    },
+    {
+      "id": "nest-decorator",
+      "extensions": [
+        "decorator.ts",
+        "decorator.js"
+      ],
+      "label": "NestJS · Decorador",
+      "tags": [
+        "nestjs",
+        "backend"
+      ]
+    },
+    {
+      "id": "nest-pipe",
+      "extensions": [
+        "pipe.ts",
+        "pipe.js"
+      ],
+      "label": "NestJS · Pipe",
+      "tags": [
+        "nestjs",
+        "backend"
+      ]
+    },
+    {
+      "id": "nest-filter",
+      "extensions": [
+        "filter.ts",
+        "filter.js"
+      ],
+      "label": "NestJS · Filtro",
+      "tags": [
+        "nestjs",
+        "backend"
+      ]
+    },
+    {
+      "id": "nest-gateway",
+      "extensions": [
+        "gateway.ts",
+        "gateway.js"
+      ],
+      "label": "NestJS · Gateway",
+      "tags": [
+        "nestjs",
+        "backend"
+      ]
+    },
+    {
+      "id": "nest-guard",
+      "extensions": [
+        "guard.ts",
+        "guard.js"
+      ],
+      "label": "NestJS · Guard",
+      "tags": [
+        "nestjs",
+        "backend"
+      ]
+    },
+    {
+      "id": "nest-resolver",
+      "extensions": [
+        "resolver.ts",
+        "resolver.js"
+      ],
+      "label": "NestJS · Resolver",
+      "tags": [
+        "nestjs",
+        "backend"
+      ]
+    },
+    {
+      "id": "nest-interceptor",
+      "extensions": [
+        "interceptor.ts",
+        "interceptor.js"
+      ],
+      "label": "NestJS · Interceptor",
+      "tags": [
+        "nestjs",
+        "backend"
+      ]
+    },
+    {
+      "id": "nest-dto",
+      "extensions": [
+        "dto.ts",
+        "dto.js"
+      ],
+      "label": "NestJS · DTO",
+      "tags": [
+        "nestjs",
+        "backend"
+      ]
+    },
+    {
+      "id": "nest-entity",
+      "extensions": [
+        "entity.ts",
+        "entity.js"
+      ],
+      "label": "NestJS · Entidad",
+      "tags": [
+        "nestjs",
+        "backend"
+      ]
+    },
+    {
+      "id": "nest-provider",
+      "extensions": [
+        "provider.ts",
+        "provider.js"
+      ],
+      "label": "NestJS · Proveedor",
+      "tags": [
+        "nestjs",
+        "backend"
+      ]
+    },
+    {
+      "id": "nest-strategy",
+      "extensions": [
+        "strategy.ts",
+        "strategy.js"
+      ],
+      "label": "NestJS · Estrategia",
+      "tags": [
+        "nestjs",
+        "backend"
+      ]
+    },
+    {
+      "id": "nest-repository",
+      "extensions": [
+        "repository.ts",
+        "repository.js"
+      ],
+      "label": "NestJS · Repositorio",
+      "tags": [
+        "nestjs",
+        "backend"
+      ]
     },
     {
       "id": "tailwind",

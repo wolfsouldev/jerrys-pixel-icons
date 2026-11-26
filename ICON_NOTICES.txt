@@ -44,6 +44,11 @@ The Development Tools pack (Biome, Ruff, uv, Just, Dev Containers and Renovate)
 uses original 16x16 illustrations, including the Dev Containers folder pair.
 These drawings are distributed under the project's MIT license (see LICENSE).
 
+The NestJS variants recolor the pixel-art `icons/files/nest.svg` already in
+this project. Role colors are based on Material Icon Theme's Nest icon pack;
+no SVGs from that theme are used. Additional roles use complementary colors.
+Reference: https://github.com/material-extensions/vscode-material-icon-theme/blob/main/src/core/icons/fileIcons.ts
+
 Names and trademarks remain with their respective owners. These custom icons
 are not official brand assets and do not imply endorsement or affiliation.
 Copyright licenses do not grant trademark rights.
