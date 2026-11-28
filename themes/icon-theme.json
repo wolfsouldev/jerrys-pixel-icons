@@ -462,6 +462,12 @@
     "robot": {
       "iconPath": "../icons/files/robot.svg"
     },
+    "root": {
+      "iconPath": "../icons/folders/root.svg"
+    },
+    "root_open": {
+      "iconPath": "../icons/folders/root-open.svg"
+    },
     "router": {
       "iconPath": "../icons/files/route.svg"
     },

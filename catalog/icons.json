@@ -1699,6 +1699,16 @@
         "contenedores",
         "vscode"
       ]
+    },
+    {
+      "id": "root",
+      "label": "Raíz del proyecto",
+      "tags": [
+        "root",
+        "workspace",
+        "project",
+        "essential-folders"
+      ]
     }
   ]
 }
