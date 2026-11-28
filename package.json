@@ -35,6 +35,7 @@
     "vscode:prepublish": "pnpm test",
     "package": "vsce package --no-dependencies --githubBranch master && pnpm run package:check",
     "package:check": "node scripts/check-package.mjs",
+    "build-art": "node scripts/build-art.mjs --catalog",
     "gallery:build": "node scripts/build-gallery.mjs",
     "gallery:preview": "pnpm run gallery:build && node scripts/serve-gallery.mjs",
     "gallery:verify": "node scripts/check-live-gallery.mjs",
