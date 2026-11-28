@@ -90,6 +90,9 @@
     "circleci_open": {
       "iconPath": "../icons/folders/circleci-open.svg"
     },
+    "clojure": {
+      "iconPath": "../icons/files/clojure.svg"
+    },
     "cmd": {
       "iconPath": "../icons/folders/cmd.svg"
     },
@@ -237,6 +240,9 @@
     "editorconfig": {
       "iconPath": "../icons/files/editorconfig.svg"
     },
+    "elixir": {
+      "iconPath": "../icons/files/elixir.svg"
+    },
     "endpoint": {
       "iconPath": "../icons/folders/endpoint.svg"
     },
@@ -354,6 +360,9 @@
     "h": {
       "iconPath": "../icons/files/h.svg"
     },
+    "haskell": {
+      "iconPath": "../icons/files/haskell.svg"
+    },
     "helper": {
       "iconPath": "../icons/folders/helper.svg"
     },
@@ -446,6 +455,9 @@
     },
     "jsx": {
       "iconPath": "../icons/files/jsx.svg"
+    },
+    "julia": {
+      "iconPath": "../icons/files/julia.svg"
     },
     "jupyter": {
       "iconPath": "../icons/files/jupyter.svg"
@@ -606,6 +618,9 @@
     "nginx": {
       "iconPath": "../icons/files/nginx.svg"
     },
+    "nix": {
+      "iconPath": "../icons/files/nix.svg"
+    },
     "node": {
       "iconPath": "../icons/files/node.svg"
     },
@@ -647,6 +662,9 @@
     },
     "pdf": {
       "iconPath": "../icons/files/pdf.svg"
+    },
+    "perl": {
+      "iconPath": "../icons/files/perl.svg"
     },
     "php": {
       "iconPath": "../icons/files/php.svg"
@@ -852,6 +870,9 @@
     "tests_open": {
       "iconPath": "../icons/folders/tests-open.svg"
     },
+    "tex": {
+      "iconPath": "../icons/files/tex.svg"
+    },
     "themes": {
       "iconPath": "../icons/folders/themes.svg"
     },
@@ -939,6 +960,9 @@
     "video_open": {
       "iconPath": "../icons/folders/video-open.svg"
     },
+    "vim": {
+      "iconPath": "../icons/files/vim.svg"
+    },
     "vite": {
       "iconPath": "../icons/files/vite.svg"
     },
@@ -962,6 +986,9 @@
     },
     "vue": {
       "iconPath": "../icons/files/vue.svg"
+    },
+    "wasm": {
+      "iconPath": "../icons/files/wasm.svg"
     },
     "webpack": {
       "iconPath": "../icons/files/webpack.svg"
@@ -999,6 +1026,7 @@
     "avi": "vid",
     "bash": "shell",
     "bat": "bat",
+    "bib": "tex",
     "bin": "binary",
     "bz2": "zip",
     "c": "c",
@@ -1006,6 +1034,9 @@
     "cer": "cert",
     "cjs": "js",
     "class": "javaclass",
+    "clj": "clojure",
+    "cljc": "clojure",
+    "cljs": "clojure",
     "cmd": "bat",
     "conf": "conf",
     "controller.js": "nest-controller",
@@ -1029,10 +1060,13 @@
     "docx": "docx",
     "dto.js": "nest-dto",
     "dto.ts": "nest-dto",
+    "edn": "clojure",
     "entity.js": "nest-entity",
     "entity.ts": "nest-entity",
     "eot": "font",
+    "ex": "elixir",
     "exe": "binary",
+    "exs": "elixir",
     "fbx": "glb",
     "filter.js": "nest-filter",
     "filter.ts": "nest-filter",
@@ -1049,6 +1083,7 @@
     "guard.ts": "nest-guard",
     "gz": "zip",
     "h": "h",
+    "hs": "haskell",
     "htm": "html",
     "html": "html",
     "http": "http",
@@ -1059,6 +1094,7 @@
     "interceptor.ts": "nest-interceptor",
     "ipynb": "jupyter",
     "java": "java",
+    "jl": "julia",
     "jpeg": "img",
     "jpg": "img",
     "js": "js",
@@ -1070,6 +1106,7 @@
     "kt": "kotlin",
     "kts": "kotlin",
     "less": "less",
+    "lhs": "haskell",
     "lock": "lock",
     "log": "log",
     "lua": "lua",
@@ -1088,6 +1125,7 @@
     "mts": "ts",
     "navigation.js": "router",
     "navigation.ts": "router",
+    "nix": "nix",
     "o": "binary",
     "obj": "glb",
     "otf": "font",
@@ -1097,6 +1135,8 @@
     "php": "php",
     "pipe.js": "nest-pipe",
     "pipe.ts": "nest-pipe",
+    "pl": "perl",
+    "pm": "perl",
     "png": "img",
     "pptx": "pptx",
     "prisma": "prisma",
@@ -1146,6 +1186,7 @@
     "stories.tsx": "storybook",
     "strategy.js": "nest-strategy",
     "strategy.ts": "nest-strategy",
+    "sty": "tex",
     "svelte": "svelte",
     "svg": "svg",
     "swift": "swift",
@@ -1155,6 +1196,7 @@
     "tar.xz": "zip",
     "tar.zst": "zip",
     "targets": "xml",
+    "tex": "tex",
     "tf": "terraform",
     "tf.json": "terraform",
     "tfvars": "terraform",
@@ -1167,8 +1209,12 @@
     "ttf": "font",
     "txt": "txt",
     "urls.py": "router",
+    "vim": "vim",
+    "vimrc": "vim",
     "vsix": "vsix",
     "vue": "vue",
+    "wasm": "wasm",
+    "wat": "wasm",
     "webm": "vid",
     "webp": "img",
     "woff": "font",
@@ -1222,6 +1268,7 @@
     ".stylelintrc": "stylelint",
     ".terraform.lock.hcl": "terraform",
     ".vercelignore": "vercel",
+    ".vimrc": "vim",
     ".vscode-test.js": "vscode",
     ".vscode-test.mjs": "vscode",
     ".vscodeignore": "vscode",
@@ -1347,6 +1394,7 @@
     "uv.lock": "uv",
     "uv.toml": "uv",
     "vercel.json": "vercel",
+    "vimrc": "vim",
     "vite.config.js": "vite",
     "vite.config.mjs": "vite",
     "vite.config.ts": "vite",
@@ -1708,14 +1756,17 @@
     "astro": "astro",
     "bat": "bat",
     "c": "c",
+    "clojure": "clojure",
     "cpp": "cpp",
     "csharp": "cs",
     "css": "css",
     "csv": "csv",
     "dart": "dart",
     "dockerfile": "docker",
+    "elixir": "elixir",
     "go": "go",
     "graphql": "gql",
+    "haskell": "haskell",
     "html": "html",
     "http": "http",
     "ini": "ini",
@@ -1725,12 +1776,15 @@
     "json": "json",
     "json5": "json5",
     "jsonc": "json",
+    "julia": "julia",
     "kotlin": "kotlin",
+    "latex": "tex",
     "less": "less",
     "log": "log",
     "lua": "lua",
     "markdown": "md",
     "mdx": "mdx",
+    "perl": "perl",
     "php": "php",
     "powershell": "powershell",
     "prisma": "prisma",
@@ -1749,10 +1803,13 @@
     "svelte": "svelte",
     "swift": "swift",
     "terraform": "terraform",
+    "tex": "tex",
     "toml": "toml",
     "typescript": "ts",
     "typescriptreact": "tsx",
+    "viml": "vim",
     "vue": "vue",
+    "wasm": "wasm",
     "xml": "xml",
     "yaml": "yaml",
     "zig": "zig"

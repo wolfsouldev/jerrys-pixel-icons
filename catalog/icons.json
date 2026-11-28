@@ -1832,6 +1832,155 @@
         "config",
         "media-langs"
       ]
+    },
+    {
+      "id": "tex",
+      "extensions": [
+        "tex",
+        "sty",
+        "bib"
+      ],
+      "languageIds": [
+        "latex",
+        "tex"
+      ],
+      "label": "LaTeX",
+      "tags": [
+        "bibtex",
+        "document",
+        "media-langs"
+      ]
+    },
+    {
+      "id": "elixir",
+      "extensions": [
+        "ex",
+        "exs"
+      ],
+      "languageIds": [
+        "elixir"
+      ],
+      "label": "Elixir",
+      "tags": [
+        "erlang",
+        "phoenix",
+        "media-langs"
+      ]
+    },
+    {
+      "id": "haskell",
+      "extensions": [
+        "hs",
+        "lhs"
+      ],
+      "languageIds": [
+        "haskell"
+      ],
+      "label": "Haskell",
+      "tags": [
+        "lambda",
+        "functional",
+        "media-langs"
+      ]
+    },
+    {
+      "id": "clojure",
+      "extensions": [
+        "clj",
+        "cljs",
+        "cljc",
+        "edn"
+      ],
+      "languageIds": [
+        "clojure"
+      ],
+      "label": "Clojure",
+      "tags": [
+        "lisp",
+        "jvm",
+        "media-langs"
+      ]
+    },
+    {
+      "id": "julia",
+      "extensions": [
+        "jl"
+      ],
+      "languageIds": [
+        "julia"
+      ],
+      "label": "Julia",
+      "tags": [
+        "scientific",
+        "language",
+        "media-langs"
+      ]
+    },
+    {
+      "id": "perl",
+      "extensions": [
+        "pl",
+        "pm"
+      ],
+      "languageIds": [
+        "perl"
+      ],
+      "label": "Perl",
+      "tags": [
+        "script",
+        "language",
+        "media-langs"
+      ]
+    },
+    {
+      "id": "nix",
+      "extensions": [
+        "nix"
+      ],
+      "label": "Nix",
+      "tags": [
+        "nixos",
+        "package",
+        "flake",
+        "media-langs"
+      ]
+    },
+    {
+      "id": "wasm",
+      "extensions": [
+        "wasm",
+        "wat"
+      ],
+      "languageIds": [
+        "wasm"
+      ],
+      "label": "WebAssembly",
+      "tags": [
+        "wat",
+        "binary",
+        "media-langs"
+      ]
+    },
+    {
+      "id": "vim",
+      "extensions": [
+        "vim",
+        "vimrc"
+      ],
+      "names": [
+        ".vimrc",
+        "vimrc"
+      ],
+      "languageIds": [
+        "viml"
+      ],
+      "label": "Vim",
+      "tags": [
+        "editor",
+        "viml",
+        "neovim",
+        "media-langs"
+      ]
     }
   ],
   "folders": [
