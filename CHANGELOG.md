@@ -8,6 +8,17 @@ Check [Keep a Changelog](http://keepachangelog.com/) for recommendations on how 
 
 ### Added
 
+- Essential folders pack: build output, coverage, tests, mocks, `.github`, `.husky`,
+  `.storybook`, modules, features, guards, pipes, migrations, images, fonts, logs,
+  vendor, packages, Docker, Kubernetes, infra, cache and more (closed and open).
+- Tooling and CI pack: Jest, Cypress, Storybook stories, Webpack, Rollup, Babel,
+  Turborepo, Nx, Stylelint, PostCSS, commitlint, Vercel, Netlify, GitHub Actions,
+  GitLab CI, Jenkins, Dependabot, CODEOWNERS, Firebase, AWS, Nginx, Makefile,
+  EditorConfig, Compose and lock files.
+- Languages and media pack: GIF, CSV, logs, MDX, Protobuf, SQLite, binaries,
+  certificates, TeX, Elixir, Haskell, Clojure, Julia, Perl, Nix, WASM, Vim, pytest,
+  Composer, Gems, Cargo, Gradle, Maven, requirements, 3D models and JSON5, plus more
+  image, audio and video extensions.
 - NestJS pixel-art icon colors for 16 file roles, Nest CLI config names, and a
   NestJS sample project and pack filter in the gallery.
 - Gallery filename and folder lookup with matching-rule explanations and a link
