@@ -88,6 +88,22 @@ antes de escribir el resultado.
 IDs históricos, como `vscode_file` / `vscode_open`; usa el convenio normal para arte nuevo.
 No escribas rutas ni extensiones en `icon`.
 
+### Idiomas, tema claro y carpeta raíz
+
+- `languageIds` (en entradas de `files`) asocia el icono a un lenguaje de VS Code como
+  respaldo; `names` y `extensions` tienen prioridad. Distingue mayúsculas.
+- `lightIcon` indica el basename del arte para temas claros (`<id>-light.svg`; en
+  carpetas, también `-open`). `node scripts/build-light.mjs` lo deriva solo para iconos
+  con contorno pálido: oscurece únicamente los píxeles del borde.
+- `defaults.rootFolder` apunta a la entrada de carpeta usada para la raíz del proyecto.
+
+### Dibujar con rejillas ASCII
+
+`scripts/art/packs/*.mjs` describe iconos como cuadrículas de texto: carpetas con un glifo
+de 8×8, baldosas (`kind: 'tile'`) con glifo de hasta 12×12 o rejillas libres de 16×16.
+`node scripts/build-art.mjs [pack] [--catalog]` escribe los SVG y, con `--catalog`, añade
+las entradas al catálogo (`extend` amplía alias de iconos existentes).
+
 ### Generar y revisar
 
 ```sh
