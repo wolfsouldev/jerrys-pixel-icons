@@ -41,6 +41,8 @@ Check [Keep a Changelog](http://keepachangelog.com/) for recommendations on how 
 
 ### Changed
 
+- `dist`, `build`, `out` and `release` folders now have their own icon instead of `bin`.
+- `docker-compose.yml` uses the Compose icon instead of the Docker one.
 - Use a live Visual Studio Marketplace version badge in the README.
 
 ## [0.4.0] - 2026-11-05
