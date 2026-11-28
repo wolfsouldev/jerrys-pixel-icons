@@ -158,3 +158,38 @@ test('malformed catalog JSON and unknown arguments fail clearly', t => {
     writeFileSync(join(root, 'catalog/icons.json'), '{');
     assert.equal(run(root).status, 1);
 });
+
+test('language ids are case-sensitive fallbacks and never lowercased', () => {
+    const catalog = minimalCatalog();
+    catalog.files[0].languageIds = ['typescriptreact', 'shellscript'];
+    const theme = buildTheme(catalog);
+    assert.deepEqual(theme.languageIds, { shellscript: 'file', typescriptreact: 'file' });
+    assert.throws(() => buildTheme({ ...catalog, files: [...catalog.files,
+        { id: 'other', languageIds: ['shellscript'] }] }), /duplicate association/);
+});
+
+test('root folder defaults reference a folder entry and derive the expanded state', () => {
+    const catalog = minimalCatalog();
+    catalog.folders.push({ id: 'root' });
+    catalog.defaults.rootFolder = 'root';
+    const theme = buildTheme(catalog);
+    assert.equal(theme.rootFolder, 'root');
+    assert.equal(theme.rootFolderExpanded, 'root_open');
+    catalog.defaults.rootFolder = 'missing';
+    assert.throws(() => buildTheme(catalog), /rootFolder must reference a folder entry/);
+});
+
+test('light artwork produces a light section mirroring associations', () => {
+    const catalog = minimalCatalog();
+    catalog.files[0].lightIcon = 'file-light';
+    catalog.folders[0].lightIcon = 'folder-light';
+    const theme = buildTheme(catalog);
+    assert.equal(theme.iconDefinitions.file_light.iconPath, '../icons/files/file-light.svg');
+    assert.equal(theme.iconDefinitions.folder_open_light.iconPath, '../icons/folders/folder-light-open.svg');
+    assert.equal(theme.light.file, 'file_light');
+    assert.equal(theme.light.folder, 'folder_light');
+    assert.equal(theme.light.folderExpanded, 'folder_open_light');
+    assert.equal(theme.light.fileExtensions.ts, 'file_light');
+    assert.equal(theme.light.folderNamesExpanded.src, 'folder_open_light');
+    assert.equal(buildTheme(minimalCatalog()).light, undefined);
+});
