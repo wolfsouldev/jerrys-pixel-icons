@@ -139,19 +139,23 @@ export function mountStudio(entries, openDetail) {
 
     function renderNews() {
         const index = new Map(entries.map(entry => [entry.key, entry]));
-        const groups = news.map(group => {
-            const article = element('article', 'news-group');
-            article.append(element('p', 'news-kind', group.added ? 'Nuevos iconos' : 'Rediseñados en v0.4.0'));
+        const newPacks = new Set(['essential-folders', 'tooling-ci', 'media-langs']);
+
+        function renderGroup(group, featured = false) {
+            const article = element('article', featured ? 'news-group news-featured' : 'news-group');
+            article.append(element('p', 'news-kind', group.kind ?? (group.added ? 'Nuevos iconos' : 'Rediseñados en v0.4.0')));
             article.append(element('h3', '', group.title));
+            if (group.summary) { article.append(element('p', 'news-summary', group.summary)); }
             const list = element('ul', 'news-icons');
             for (const key of group.added ?? group.updated) {
                 const entry = index.get(key);
                 if (!entry) { continue; }
                 const item = element('li');
-                const label = entry.type === 'folder' ? `${entry.label} (carpeta)` : entry.label;
+                const label = entry.type === 'folder' && !featured ? `${entry.label} (carpeta)` : entry.label;
                 const link = element('a', 'news-icon');
                 link.href = iconFragment(entry);
-                link.append(image(entry.icon, 24), element('span', '', label));
+                link.title = entry.type === 'folder' ? `${entry.label} (carpeta)` : entry.label;
+                link.append(image(iconSource(entry), featured ? 32 : 24), element('span', '', label));
                 link.addEventListener('click', event => {
                     if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) { return; }
                     event.preventDefault();
@@ -163,8 +167,24 @@ export function mountStudio(entries, openDetail) {
             }
             article.append(list);
             return article;
-        });
-        $('#news-list').replaceChildren(...groups);
+        }
+
+        const [latest, ...older] = news;
+        const featured = renderGroup(latest, true);
+        const stats = element('ul', 'news-stats');
+        const added = entries.filter(entry => entry.tags.some(tag => newPacks.has(tag))).length;
+        for (const text of [`${added} iconos nuevos`, '3 paquetes', 'Tema claro', 'Carpeta raíz']) {
+            stats.append(element('li', '', text));
+        }
+        featured.insertBefore(stats, featured.querySelector('.news-icons'));
+
+        // The history keeps every announcement, newest first, one tap away.
+        const historyBox = element('details', 'news-history');
+        const summary = element('summary', '', 'Historial de novedades');
+        summary.append(element('span', 'news-count', String(news.length)));
+        historyBox.append(summary, element('div', 'news-list'));
+        historyBox.lastElementChild.append(...[latest, ...older].map(group => renderGroup(group)));
+        $('#news-list').replaceChildren(featured, historyBox);
     }
 
     // Replacing handlers is safe when retrying a failed data load.
