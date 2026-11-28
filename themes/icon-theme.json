@@ -45,6 +45,9 @@
     "auth_open": {
       "iconPath": "../icons/folders/auth-open.svg"
     },
+    "babel": {
+      "iconPath": "../icons/files/babel.svg"
+    },
     "bat": {
       "iconPath": "../icons/files/bat.svg"
     },
@@ -131,6 +134,9 @@
     },
     "css": {
       "iconPath": "../icons/files/css.svg"
+    },
+    "cypress": {
+      "iconPath": "../icons/files/cypress.svg"
     },
     "dart": {
       "iconPath": "../icons/files/dart.svg"
@@ -378,6 +384,9 @@
     "javaclass": {
       "iconPath": "../icons/files/javaclass.svg"
     },
+    "jest": {
+      "iconPath": "../icons/files/jest.svg"
+    },
     "js": {
       "iconPath": "../icons/files/js.svg"
     },
@@ -552,6 +561,9 @@
     "nuxt_dir_open": {
       "iconPath": "../icons/folders/nuxt_dir-open.svg"
     },
+    "nx": {
+      "iconPath": "../icons/files/nx.svg"
+    },
     "packages": {
       "iconPath": "../icons/folders/packages.svg"
     },
@@ -636,6 +648,9 @@
     "robot": {
       "iconPath": "../icons/files/robot.svg"
     },
+    "rollup": {
+      "iconPath": "../icons/files/rollup.svg"
+    },
     "root": {
       "iconPath": "../icons/folders/root.svg"
     },
@@ -708,6 +723,9 @@
     "store_open": {
       "iconPath": "../icons/folders/store-open.svg"
     },
+    "storybook": {
+      "iconPath": "../icons/files/storybook.svg"
+    },
     "storybook_dir": {
       "iconPath": "../icons/folders/storybook.svg"
     },
@@ -776,6 +794,9 @@
     },
     "tsx": {
       "iconPath": "../icons/files/tsx.svg"
+    },
+    "turbo": {
+      "iconPath": "../icons/files/turbo.svg"
     },
     "turbo_dir": {
       "iconPath": "../icons/folders/turbo.svg"
@@ -857,6 +878,9 @@
     },
     "vue": {
       "iconPath": "../icons/files/vue.svg"
+    },
+    "webpack": {
+      "iconPath": "../icons/files/webpack.svg"
     },
     "xlsx": {
       "iconPath": "../icons/files/xlsx.svg"
@@ -1001,6 +1025,11 @@
     "sh": "shell",
     "sln": "vs",
     "sql": "sql",
+    "stories.js": "storybook",
+    "stories.jsx": "storybook",
+    "stories.mdx": "storybook",
+    "stories.ts": "storybook",
+    "stories.tsx": "storybook",
     "strategy.js": "nest-strategy",
     "strategy.ts": "nest-strategy",
     "svelte": "svelte",
@@ -1042,6 +1071,7 @@
   },
   "fileNames": {
     ".angular-cli.json": "angular",
+    ".babelrc": "babel",
     ".biome.json": "biome",
     ".biome.jsonc": "biome",
     ".devcontainer.json": "devcontainer",
@@ -1074,6 +1104,9 @@
     "angular.json": "angular",
     "astro.config.js": "astro",
     "astro.config.mjs": "astro",
+    "babel.config.cjs": "babel",
+    "babel.config.js": "babel",
+    "babel.config.json": "babel",
     "biome.json": "biome",
     "biome.jsonc": "biome",
     "bun.lock": "bun",
@@ -1081,6 +1114,9 @@
     "changelog": "changelog",
     "changelog.md": "changelog",
     "changelog.txt": "changelog",
+    "cypress.config.js": "cypress",
+    "cypress.config.ts": "cypress",
+    "cypress.json": "cypress",
     "devcontainer.json": "devcontainer",
     "docker-compose.yaml": "docker",
     "docker-compose.yml": "docker",
@@ -1092,6 +1128,12 @@
     "favicon.svg": "favicon",
     "go.mod": "go",
     "go.sum": "go",
+    "jest.config.cjs": "jest",
+    "jest.config.js": "jest",
+    "jest.config.mjs": "jest",
+    "jest.config.ts": "jest",
+    "jest.setup.js": "jest",
+    "jest.setup.ts": "jest",
     "justfile": "just",
     "k8s.yaml": "kubernetes",
     "k8s.yml": "kubernetes",
@@ -1114,6 +1156,7 @@
     "nuxt.config.js": "nuxt",
     "nuxt.config.mjs": "nuxt",
     "nuxt.config.ts": "nuxt",
+    "nx.json": "nx",
     "package-lock.json": "node2",
     "package.json": "node2",
     "playwright.config.cjs": "playwright",
@@ -1123,6 +1166,7 @@
     "playwright.config.mts": "playwright",
     "playwright.config.ts": "playwright",
     "pnpm-lock.yaml": "pnpm",
+    "project.json": "nx",
     "readme": "readme",
     "readme.md": "readme",
     "readme.txt": "readme",
@@ -1130,6 +1174,9 @@
     "renovate.json5": "renovate",
     "renovate.jsonc": "renovate",
     "robots.txt": "robot",
+    "rollup.config.js": "rollup",
+    "rollup.config.mjs": "rollup",
+    "rollup.config.ts": "rollup",
     "route.js": "router",
     "route.ts": "router",
     "router.js": "router",
@@ -1143,6 +1190,7 @@
     "tailwind.config.js": "tailwind",
     "tailwind.config.ts": "tailwind",
     "tsconfig.json": "tsconfig",
+    "turbo.json": "turbo",
     "urls.py": "router",
     "uv.lock": "uv",
     "uv.toml": "uv",
@@ -1155,6 +1203,11 @@
     "vitest.config.mjs": "vitest",
     "vitest.config.mts": "vitest",
     "vitest.config.ts": "vitest",
+    "webpack.common.js": "webpack",
+    "webpack.config.js": "webpack",
+    "webpack.config.ts": "webpack",
+    "webpack.dev.js": "webpack",
+    "webpack.prod.js": "webpack",
     "yarn.lock": "yarn"
   },
   "folderNames": {

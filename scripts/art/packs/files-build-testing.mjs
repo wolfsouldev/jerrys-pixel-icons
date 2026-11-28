@@ -1,0 +1,120 @@
+// Pack: Test runners and build tool configuration files.
+import { tile, WHITE } from '../helpers/tooling.mjs';
+
+export const pack = 'tooling-ci';
+
+export const files = {
+    jest: {
+        ...tile({ hi: '#F0646F', body: '#C21325', shade: '#7E0C19', ink: WHITE, accent: '#FFD2D6' }, [
+            '.+.+.+.',
+            '#######',
+            '...#...',
+            '...#...',
+            '...#...',
+            '#..#...',
+            '#..#...',
+            '.###...',
+        ]),
+        names: ['jest.config.js', 'jest.config.ts', 'jest.config.mjs', 'jest.config.cjs', 'jest.setup.js', 'jest.setup.ts'],
+        label: 'Jest',
+        tags: ['test', 'testing', 'unit'],
+    },
+    cypress: {
+        ...tile({ hi: '#7BE0B8', body: '#1FA67A', shade: '#0F6B4D', ink: WHITE, accent: '#0F3D2E' }, [
+            '..####..',
+            '.##..##.',
+            '##......',
+            '##......',
+            '##......',
+            '.##..##.',
+            '..####..',
+        ]),
+        names: ['cypress.config.ts', 'cypress.config.js', 'cypress.json'],
+        label: 'Cypress',
+        tags: ['test', 'e2e', 'testing'],
+    },
+    storybook: {
+        ...tile({ hi: '#FF8DB3', body: '#FF4785', shade: '#B8265B', ink: WHITE, accent: '#FFD1E1' }, [
+            '.#####.',
+            '##...##',
+            '##.....',
+            '.####..',
+            '.....##',
+            '##...##',
+            '.#####.',
+        ]),
+        extensions: ['stories.tsx', 'stories.ts', 'stories.js', 'stories.jsx', 'stories.mdx'],
+        label: 'Storybook',
+        tags: ['stories', 'components', 'ui'],
+    },
+    webpack: {
+        ...tile({ hi: '#A9E1FB', body: '#2F86CF', shade: '#14507F', ink: WHITE, accent: '#BFE6FA' }, [
+            '...##...',
+            '.######.',
+            '##+##+##',
+            '##+##+##',
+            '##+##+##',
+            '.######.',
+            '...##...',
+        ]),
+        names: ['webpack.config.js', 'webpack.config.ts', 'webpack.common.js', 'webpack.dev.js', 'webpack.prod.js'],
+        label: 'Webpack',
+        tags: ['bundler', 'build'],
+    },
+    rollup: {
+        ...tile({ hi: '#FF8076', body: '#EC4A3F', shade: '#A32A22', ink: WHITE, accent: '#FFD0CC' }, [
+            '....###',
+            '...####',
+            '..##.##',
+            '.##..##',
+            '##..##.',
+            '##.##..',
+            '.###...',
+        ]),
+        names: ['rollup.config.js', 'rollup.config.mjs', 'rollup.config.ts'],
+        label: 'Rollup',
+        tags: ['bundler', 'build'],
+    },
+    babel: {
+        ...tile({ hi: '#FFEE8F', body: '#F5DA55', shade: '#B8A21F', ink: '#3A3A3A', accent: '#6B5A00' }, [
+            '#####..',
+            '#....#.',
+            '#....#.',
+            '#####..',
+            '#....#.',
+            '#....#.',
+            '#####..',
+        ]),
+        names: ['.babelrc', 'babel.config.js', 'babel.config.json', 'babel.config.cjs'],
+        label: 'Babel',
+        tags: ['compiler', 'transpiler', 'javascript'],
+    },
+    turbo: {
+        ...tile({ hi: '#5C6B80', body: '#1F2937', shade: '#0B1017', ink: '#FF1E56', accent: '#0096FF' }, [
+            '..####..',
+            '.##++##.',
+            '##+..+##',
+            '##+..+##',
+            '.##++##.',
+            '..####..',
+        ]),
+        names: ['turbo.json'],
+        label: 'Turborepo',
+        tags: ['monorepo', 'build', 'vercel'],
+    },
+    nx: {
+        ...tile({ hi: '#3D6AA8', body: '#143055', shade: '#0A1A30', ink: WHITE, accent: '#19B0DE' }, [
+            '##....##',
+            '###...##',
+            '####..##',
+            '##+##.##',
+            '##.+####',
+            '##..####',
+            '##...###',
+            '##....##',
+        ]),
+        names: ['nx.json', 'project.json'],
+        label: 'Nx',
+        tags: ['monorepo', 'build'],
+    },
+};

@@ -1290,6 +1290,128 @@
         "automatización",
         "dependencias"
       ]
+    },
+    {
+      "id": "jest",
+      "names": [
+        "jest.config.js",
+        "jest.config.ts",
+        "jest.config.mjs",
+        "jest.config.cjs",
+        "jest.setup.js",
+        "jest.setup.ts"
+      ],
+      "label": "Jest",
+      "tags": [
+        "test",
+        "testing",
+        "unit",
+        "tooling-ci"
+      ]
+    },
+    {
+      "id": "cypress",
+      "names": [
+        "cypress.config.ts",
+        "cypress.config.js",
+        "cypress.json"
+      ],
+      "label": "Cypress",
+      "tags": [
+        "test",
+        "e2e",
+        "testing",
+        "tooling-ci"
+      ]
+    },
+    {
+      "id": "storybook",
+      "extensions": [
+        "stories.tsx",
+        "stories.ts",
+        "stories.js",
+        "stories.jsx",
+        "stories.mdx"
+      ],
+      "label": "Storybook",
+      "tags": [
+        "stories",
+        "components",
+        "ui",
+        "tooling-ci"
+      ]
+    },
+    {
+      "id": "webpack",
+      "names": [
+        "webpack.config.js",
+        "webpack.config.ts",
+        "webpack.common.js",
+        "webpack.dev.js",
+        "webpack.prod.js"
+      ],
+      "label": "Webpack",
+      "tags": [
+        "bundler",
+        "build",
+        "tooling-ci"
+      ]
+    },
+    {
+      "id": "rollup",
+      "names": [
+        "rollup.config.js",
+        "rollup.config.mjs",
+        "rollup.config.ts"
+      ],
+      "label": "Rollup",
+      "tags": [
+        "bundler",
+        "build",
+        "tooling-ci"
+      ]
+    },
+    {
+      "id": "babel",
+      "names": [
+        ".babelrc",
+        "babel.config.js",
+        "babel.config.json",
+        "babel.config.cjs"
+      ],
+      "label": "Babel",
+      "tags": [
+        "compiler",
+        "transpiler",
+        "javascript",
+        "tooling-ci"
+      ]
+    },
+    {
+      "id": "turbo",
+      "names": [
+        "turbo.json"
+      ],
+      "label": "Turborepo",
+      "tags": [
+        "monorepo",
+        "build",
+        "vercel",
+        "tooling-ci"
+      ]
+    },
+    {
+      "id": "nx",
+      "names": [
+        "nx.json",
+        "project.json"
+      ],
+      "label": "Nx",
+      "tags": [
+        "monorepo",
+        "build",
+        "tooling-ci"
+      ]
     }
   ],
   "folders": [
