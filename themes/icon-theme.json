@@ -60,6 +60,9 @@
     "bin_open": {
       "iconPath": "../icons/folders/bin-open.svg"
     },
+    "binary": {
+      "iconPath": "../icons/files/binary.svg"
+    },
     "biome": {
       "iconPath": "../icons/files/biome.svg"
     },
@@ -74,6 +77,9 @@
     },
     "cache_open": {
       "iconPath": "../icons/folders/cache-open.svg"
+    },
+    "cert": {
+      "iconPath": "../icons/files/cert.svg"
     },
     "changelog": {
       "iconPath": "../icons/files/changelog.svg"
@@ -143,6 +149,9 @@
     },
     "css": {
       "iconPath": "../icons/files/css.svg"
+    },
+    "csv": {
+      "iconPath": "../icons/files/csv.svg"
     },
     "cypress": {
       "iconPath": "../icons/files/cypress.svg"
@@ -297,6 +306,9 @@
     "form_open": {
       "iconPath": "../icons/folders/forms-open.svg"
     },
+    "gif": {
+      "iconPath": "../icons/files/gif.svg"
+    },
     "git": {
       "iconPath": "../icons/files/git.svg"
     },
@@ -323,6 +335,9 @@
     },
     "gitlab_dir_open": {
       "iconPath": "../icons/folders/gitlab-open.svg"
+    },
+    "glb": {
+      "iconPath": "../icons/files/glb.svg"
     },
     "go": {
       "iconPath": "../icons/files/go.svg"
@@ -426,6 +441,9 @@
     "json": {
       "iconPath": "../icons/files/json.svg"
     },
+    "json5": {
+      "iconPath": "../icons/files/json5.svg"
+    },
     "jsx": {
       "iconPath": "../icons/files/jsx.svg"
     },
@@ -468,6 +486,9 @@
     "lock": {
       "iconPath": "../icons/files/lock.svg"
     },
+    "log": {
+      "iconPath": "../icons/files/log.svg"
+    },
     "logs": {
       "iconPath": "../icons/folders/logs.svg"
     },
@@ -488,6 +509,9 @@
     },
     "md": {
       "iconPath": "../icons/files/md.svg"
+    },
+    "mdx": {
+      "iconPath": "../icons/files/mdx.svg"
     },
     "middleware": {
       "iconPath": "../icons/folders/middleware.svg"
@@ -666,6 +690,9 @@
     "properties_open": {
       "iconPath": "../icons/folders/properties-open.svg"
     },
+    "proto": {
+      "iconPath": "../icons/files/proto.svg"
+    },
     "public": {
       "iconPath": "../icons/folders/public.svg"
     },
@@ -758,6 +785,9 @@
     },
     "sql": {
       "iconPath": "../icons/files/sql.svg"
+    },
+    "sqlite": {
+      "iconPath": "../icons/files/sqlite.svg"
     },
     "src": {
       "iconPath": "../icons/folders/src.svg"
@@ -962,15 +992,18 @@
   "rootFolderExpanded": "root_open",
   "fileExtensions": {
     "7z": "zip",
+    "a": "binary",
     "ase": "ase",
     "aseprite": "ase",
     "astro": "astro",
     "avi": "vid",
     "bash": "shell",
     "bat": "bat",
+    "bin": "binary",
     "bz2": "zip",
     "c": "c",
     "cc": "cpp",
+    "cer": "cert",
     "cjs": "js",
     "class": "javaclass",
     "cmd": "bat",
@@ -978,26 +1011,37 @@
     "controller.js": "nest-controller",
     "controller.ts": "nest-controller",
     "cpp": "cpp",
+    "crt": "cert",
     "cs": "cs",
     "cshtml": "razor",
     "csproj": "vs",
+    "csr": "cert",
     "css": "css",
+    "csv": "csv",
     "cts": "ts",
     "cxx": "cpp",
     "dart": "dart",
+    "dat": "binary",
+    "db3": "sqlite",
     "decorator.js": "nest-decorator",
     "decorator.ts": "nest-decorator",
+    "dll": "binary",
     "docx": "docx",
     "dto.js": "nest-dto",
     "dto.ts": "nest-dto",
     "entity.js": "nest-entity",
     "entity.ts": "nest-entity",
     "eot": "font",
+    "exe": "binary",
+    "fbx": "glb",
     "filter.js": "nest-filter",
     "filter.ts": "nest-filter",
     "fish": "shell",
     "gateway.js": "nest-gateway",
     "gateway.ts": "nest-gateway",
+    "gif": "gif",
+    "glb": "glb",
+    "gltf": "glb",
     "go": "go",
     "gql": "gql",
     "graphql": "gql",
@@ -1019,15 +1063,20 @@
     "jpg": "img",
     "js": "js",
     "json": "json",
+    "json5": "json5",
     "jsonc": "json",
     "jsx": "jsx",
+    "key": "cert",
     "kt": "kotlin",
     "kts": "kotlin",
     "less": "less",
     "lock": "lock",
+    "log": "log",
     "lua": "lua",
     "markdown": "md",
     "md": "md",
+    "mdb": "sqlite",
+    "mdx": "mdx",
     "middleware.js": "nest-middleware",
     "middleware.ts": "nest-middleware",
     "mjs": "js",
@@ -1039,8 +1088,12 @@
     "mts": "ts",
     "navigation.js": "router",
     "navigation.ts": "router",
+    "o": "binary",
+    "obj": "glb",
     "otf": "font",
     "pdf": "pdf",
+    "pem": "cert",
+    "pfx": "cert",
     "php": "php",
     "pipe.js": "nest-pipe",
     "pipe.ts": "nest-pipe",
@@ -1048,6 +1101,7 @@
     "pptx": "pptx",
     "prisma": "prisma",
     "props": "conf",
+    "proto": "proto",
     "provider.js": "nest-provider",
     "provider.ts": "nest-provider",
     "ps1": "powershell",
@@ -1080,7 +1134,11 @@
     "service.ts": "nest-service",
     "sh": "shell",
     "sln": "vs",
+    "so": "binary",
     "sql": "sql",
+    "sqlite": "sqlite",
+    "sqlite3": "sqlite",
+    "stl": "glb",
     "stories.js": "storybook",
     "stories.jsx": "storybook",
     "stories.mdx": "storybook",
@@ -1104,6 +1162,7 @@
     "tgz": "zip",
     "toml": "toml",
     "ts": "ts",
+    "tsv": "csv",
     "tsx": "tsx",
     "ttf": "font",
     "txt": "txt",
@@ -1652,6 +1711,7 @@
     "cpp": "cpp",
     "csharp": "cs",
     "css": "css",
+    "csv": "csv",
     "dart": "dart",
     "dockerfile": "docker",
     "go": "go",
@@ -1663,14 +1723,19 @@
     "javascript": "js",
     "javascriptreact": "jsx",
     "json": "json",
+    "json5": "json5",
     "jsonc": "json",
     "kotlin": "kotlin",
     "less": "less",
+    "log": "log",
     "lua": "lua",
     "markdown": "md",
+    "mdx": "mdx",
     "php": "php",
     "powershell": "powershell",
     "prisma": "prisma",
+    "proto": "proto",
+    "proto3": "proto",
     "python": "py",
     "r": "r",
     "razor": "razor",

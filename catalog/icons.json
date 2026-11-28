@@ -1667,6 +1667,171 @@
         "dependencies",
         "tooling-ci"
       ]
+    },
+    {
+      "id": "gif",
+      "extensions": [
+        "gif"
+      ],
+      "label": "GIF animado",
+      "tags": [
+        "imagen",
+        "animation",
+        "image",
+        "media-langs"
+      ]
+    },
+    {
+      "id": "csv",
+      "extensions": [
+        "csv",
+        "tsv"
+      ],
+      "languageIds": [
+        "csv"
+      ],
+      "label": "CSV / TSV",
+      "tags": [
+        "datos",
+        "table",
+        "spreadsheet",
+        "media-langs"
+      ]
+    },
+    {
+      "id": "log",
+      "extensions": [
+        "log"
+      ],
+      "languageIds": [
+        "log"
+      ],
+      "label": "Registro",
+      "tags": [
+        "logs",
+        "output",
+        "registro",
+        "media-langs"
+      ]
+    },
+    {
+      "id": "mdx",
+      "extensions": [
+        "mdx"
+      ],
+      "languageIds": [
+        "mdx"
+      ],
+      "label": "MDX",
+      "tags": [
+        "markdown",
+        "jsx",
+        "docs",
+        "media-langs"
+      ]
+    },
+    {
+      "id": "proto",
+      "extensions": [
+        "proto"
+      ],
+      "languageIds": [
+        "proto3",
+        "proto"
+      ],
+      "label": "Protocol Buffers",
+      "tags": [
+        "protobuf",
+        "grpc",
+        "schema",
+        "media-langs"
+      ]
+    },
+    {
+      "id": "sqlite",
+      "extensions": [
+        "sqlite",
+        "sqlite3",
+        "db3",
+        "mdb"
+      ],
+      "label": "Base de datos SQLite",
+      "tags": [
+        "database",
+        "db",
+        "sql",
+        "media-langs"
+      ]
+    },
+    {
+      "id": "binary",
+      "extensions": [
+        "exe",
+        "dll",
+        "so",
+        "bin",
+        "dat",
+        "o",
+        "a"
+      ],
+      "label": "Binario",
+      "tags": [
+        "executable",
+        "library",
+        "ejecutable",
+        "media-langs"
+      ]
+    },
+    {
+      "id": "cert",
+      "extensions": [
+        "pem",
+        "crt",
+        "cer",
+        "key",
+        "pfx",
+        "csr"
+      ],
+      "label": "Certificado / clave",
+      "tags": [
+        "ssl",
+        "tls",
+        "key",
+        "security",
+        "media-langs"
+      ]
+    },
+    {
+      "id": "glb",
+      "extensions": [
+        "glb",
+        "gltf",
+        "obj",
+        "fbx",
+        "stl"
+      ],
+      "label": "Modelo 3D",
+      "tags": [
+        "3d",
+        "mesh",
+        "model",
+        "media-langs"
+      ]
+    },
+    {
+      "id": "json5",
+      "extensions": [
+        "json5"
+      ],
+      "languageIds": [
+        "json5"
+      ],
+      "label": "JSON5",
+      "tags": [
+        "json",
+        "config",
+        "media-langs"
+      ]
     }
   ],
   "folders": [
