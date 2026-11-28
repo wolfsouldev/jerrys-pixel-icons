@@ -766,7 +766,11 @@
         "png",
         "jpeg",
         "jpg",
-        "webp"
+        "webp",
+        "avif",
+        "bmp",
+        "tif",
+        "tiff"
       ],
       "label": "Imágenes",
       "tags": [
@@ -788,7 +792,9 @@
       "extensions": [
         "mp4",
         "avi",
-        "webm"
+        "webm",
+        "mov",
+        "mkv"
       ],
       "label": "Vídeo",
       "tags": [
@@ -799,7 +805,12 @@
       "id": "aud",
       "icon": "mp3",
       "extensions": [
-        "mp3"
+        "mp3",
+        "wav",
+        "ogg",
+        "flac",
+        "m4a",
+        "aac"
       ],
       "label": "Audio",
       "tags": [
