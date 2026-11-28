@@ -1,4 +1,4 @@
-import { createIconResolver } from './model.mjs';
+import { createIconResolver, iconSource } from './model.mjs';
 
 const $ = selector => document.querySelector(selector);
 const issueTemplate = 'https://github.com/wolfsouldev/jerrys-pixel-icons/issues/new?template=icon-request.yml';
@@ -61,6 +61,9 @@ function image(source, size) {
     return img;
 }
 
+let onTheme;
+if (typeof document !== 'undefined') { document.addEventListener('themechange', () => onTheme?.()); }
+
 export function mountStudio(entries, openDetail) {
     const resolveIcon = createIconResolver(entries);
     const lookup = $('#lookup');
@@ -81,7 +84,7 @@ export function mountStudio(entries, openDetail) {
             $('#lookup-status').textContent = 'Introduce un nombre de archivo o carpeta.';
             return;
         }
-        $('#lookup-image').src = result.icon;
+        $('#lookup-image').src = iconSource(result.entry, type.value === 'folder' && open.checked);
         $('#lookup-name').textContent = result.entry.label;
         const reason = result.rule === 'name'
             ? `Nombre exacto: ${result.alias}`
@@ -103,12 +106,12 @@ export function mountStudio(entries, openDetail) {
             const options = { type: folder ? 'folder' : 'file' };
             const entry = resolveIcon(resource, options);
             const row = element(folder ? 'summary' : 'div', 'sample-row');
-            const icon = image(entry.icon, 16);
+            const icon = image(iconSource(entry.entry), 16);
             row.append(element('span', 'sample-chevron'), icon, element('span', 'sample-name', name));
             if (folder) {
                 const details = element('details');
                 details.open = depth === 0;
-                function setIcon() { icon.src = details.open ? entry.entry.openIcon : entry.icon; }
+                function setIcon() { icon.src = iconSource(entry.entry, details.open); }
                 setIcon();
                 details.addEventListener('toggle', setIcon);
                 details.append(row, renderTree(node[1], resource, depth + 1));
@@ -163,6 +166,7 @@ export function mountStudio(entries, openDetail) {
         if (result) { openDetail(result.entry, type.value === 'folder' && open.checked); }
     };
     selector.onchange = renderProject;
+    onTheme = () => { renderLookup(); renderProject(); renderNews(); };
     renderLookup();
     renderProject();
     renderNews();

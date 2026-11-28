@@ -22,6 +22,7 @@ applyTheme(['dark', 'light'].includes(storedTheme) ? storedTheme : matchMedia('(
 $('#theme-toggle').addEventListener('click', () => {
     const theme = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
     applyTheme(theme);
+    document.dispatchEvent(new Event('themechange'));
     render();
     if (selected) { updateDetailImage(); }
     try { localStorage.setItem('jerry-gallery-theme', theme); } catch { /* Keep this session usable. */ }
