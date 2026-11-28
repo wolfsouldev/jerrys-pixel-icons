@@ -2119,6 +2119,153 @@
         "fast",
         "essential-folders"
       ]
+    },
+    {
+      "id": "github",
+      "names": [
+        ".github"
+      ],
+      "label": "GitHub",
+      "tags": [
+        "github",
+        "workflows",
+        "ci",
+        "actions",
+        "essential-folders"
+      ]
+    },
+    {
+      "id": "husky_dir",
+      "icon": "husky",
+      "names": [
+        ".husky"
+      ],
+      "label": "Husky (git hooks)",
+      "tags": [
+        "husky",
+        "git hooks",
+        "pre-commit",
+        "essential-folders"
+      ]
+    },
+    {
+      "id": "gitlab_dir",
+      "icon": "gitlab",
+      "names": [
+        ".gitlab"
+      ],
+      "label": "GitLab",
+      "tags": [
+        "gitlab",
+        "ci",
+        "pipelines",
+        "essential-folders"
+      ]
+    },
+    {
+      "id": "circleci",
+      "names": [
+        ".circleci"
+      ],
+      "label": "CircleCI",
+      "tags": [
+        "circleci",
+        "ci",
+        "pipelines",
+        "essential-folders"
+      ]
+    },
+    {
+      "id": "docker_dir",
+      "icon": "docker",
+      "names": [
+        "docker",
+        ".docker"
+      ],
+      "label": "Docker",
+      "tags": [
+        "docker",
+        "containers",
+        "compose",
+        "essential-folders"
+      ]
+    },
+    {
+      "id": "k8s",
+      "names": [
+        "k8s",
+        "kubernetes",
+        "helm",
+        "charts"
+      ],
+      "label": "Kubernetes",
+      "tags": [
+        "k8s",
+        "kubernetes",
+        "helm",
+        "essential-folders"
+      ]
+    },
+    {
+      "id": "infra",
+      "names": [
+        "infra",
+        "infrastructure",
+        "terraform",
+        ".terraform"
+      ],
+      "label": "Infraestructura",
+      "tags": [
+        "infra",
+        "terraform",
+        "servers",
+        "iac",
+        "essential-folders"
+      ]
+    },
+    {
+      "id": "next_dir",
+      "names": [
+        ".next"
+      ],
+      "label": "Next.js (salida)",
+      "tags": [
+        "next",
+        "nextjs",
+        "build",
+        "cache",
+        "essential-folders"
+      ]
+    },
+    {
+      "id": "nuxt_dir",
+      "names": [
+        ".nuxt",
+        ".output"
+      ],
+      "label": "Nuxt (salida)",
+      "tags": [
+        "nuxt",
+        "nuxtjs",
+        "build",
+        "cache",
+        "essential-folders"
+      ]
+    },
+    {
+      "id": "turbo_dir",
+      "icon": "turbo",
+      "names": [
+        ".turbo"
+      ],
+      "label": "Turborepo",
+      "tags": [
+        "turbo",
+        "turborepo",
+        "monorepo",
+        "cache",
+        "essential-folders"
+      ]
     }
   ]
 }

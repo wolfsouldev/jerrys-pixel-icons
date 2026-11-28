@@ -72,6 +72,12 @@
     "changelog": {
       "iconPath": "../icons/files/changelog.svg"
     },
+    "circleci": {
+      "iconPath": "../icons/folders/circleci.svg"
+    },
+    "circleci_open": {
+      "iconPath": "../icons/folders/circleci-open.svg"
+    },
     "cmd": {
       "iconPath": "../icons/folders/cmd.svg"
     },
@@ -171,6 +177,12 @@
     "docker": {
       "iconPath": "../icons/files/docker.svg"
     },
+    "docker_dir": {
+      "iconPath": "../icons/folders/docker.svg"
+    },
+    "docker_dir_open": {
+      "iconPath": "../icons/folders/docker-open.svg"
+    },
     "docs": {
       "iconPath": "../icons/folders/docs.svg"
     },
@@ -267,6 +279,18 @@
     "git_folder_open": {
       "iconPath": "../icons/folders/git-open.svg"
     },
+    "github": {
+      "iconPath": "../icons/folders/github.svg"
+    },
+    "github_open": {
+      "iconPath": "../icons/folders/github-open.svg"
+    },
+    "gitlab_dir": {
+      "iconPath": "../icons/folders/gitlab.svg"
+    },
+    "gitlab_dir_open": {
+      "iconPath": "../icons/folders/gitlab-open.svg"
+    },
     "go": {
       "iconPath": "../icons/files/go.svg"
     },
@@ -300,6 +324,12 @@
     "http": {
       "iconPath": "../icons/files/http.svg"
     },
+    "husky_dir": {
+      "iconPath": "../icons/folders/husky.svg"
+    },
+    "husky_dir_open": {
+      "iconPath": "../icons/folders/husky-open.svg"
+    },
     "i18n": {
       "iconPath": "../icons/folders/i18n.svg"
     },
@@ -326,6 +356,12 @@
     },
     "img": {
       "iconPath": "../icons/files/png.svg"
+    },
+    "infra": {
+      "iconPath": "../icons/folders/infra.svg"
+    },
+    "infra_open": {
+      "iconPath": "../icons/folders/infra-open.svg"
     },
     "ini": {
       "iconPath": "../icons/files/ini.svg"
@@ -356,6 +392,12 @@
     },
     "just": {
       "iconPath": "../icons/files/just.svg"
+    },
+    "k8s": {
+      "iconPath": "../icons/folders/k8s.svg"
+    },
+    "k8s_open": {
+      "iconPath": "../icons/folders/k8s-open.svg"
     },
     "kotlin": {
       "iconPath": "../icons/files/kotlin.svg"
@@ -480,6 +522,12 @@
     "next": {
       "iconPath": "../icons/files/next.svg"
     },
+    "next_dir": {
+      "iconPath": "../icons/folders/next_dir.svg"
+    },
+    "next_dir_open": {
+      "iconPath": "../icons/folders/next_dir-open.svg"
+    },
     "node": {
       "iconPath": "../icons/files/node.svg"
     },
@@ -497,6 +545,12 @@
     },
     "nuxt": {
       "iconPath": "../icons/files/nuxt.svg"
+    },
+    "nuxt_dir": {
+      "iconPath": "../icons/folders/nuxt_dir.svg"
+    },
+    "nuxt_dir_open": {
+      "iconPath": "../icons/folders/nuxt_dir-open.svg"
     },
     "packages": {
       "iconPath": "../icons/folders/packages.svg"
@@ -722,6 +776,12 @@
     },
     "tsx": {
       "iconPath": "../icons/files/tsx.svg"
+    },
+    "turbo_dir": {
+      "iconPath": "../icons/folders/turbo.svg"
+    },
+    "turbo_dir_open": {
+      "iconPath": "../icons/folders/turbo-open.svg"
     },
     "txt": {
       "iconPath": "../icons/files/txt.svg"
@@ -1099,16 +1159,26 @@
   },
   "folderNames": {
     ".cache": "cache",
+    ".circleci": "circleci",
     ".devcontainer": "devcontainer_dir",
+    ".docker": "docker_dir",
     ".env": "env_folder",
     ".eslintcache": "cache",
     ".git": "git_folder",
+    ".github": "github",
+    ".gitlab": "gitlab_dir",
+    ".husky": "husky_dir",
     ".idea": "idea",
+    ".next": "next_dir",
+    ".nuxt": "nuxt_dir",
     ".nyc_output": "coverage",
+    ".output": "nuxt_dir",
     ".parcel-cache": "cache",
     ".storybook": "storybook_dir",
     ".temp": "tmp",
+    ".terraform": "infra",
     ".tmp": "tmp",
+    ".turbo": "turbo_dir",
     ".vscode": "vscode_file",
     "__fixtures__": "fixtures",
     "__mocks__": "mocks",
@@ -1125,6 +1195,7 @@
     "bin": "bin",
     "build": "dist",
     "cache": "cache",
+    "charts": "k8s",
     "client": "user",
     "clients": "user",
     "cmd": "cmd",
@@ -1145,6 +1216,7 @@
     "decorator": "decorators",
     "decorators": "decorators",
     "dist": "dist",
+    "docker": "docker_dir",
     "docs": "docs",
     "domain": "domain",
     "domains": "domain",
@@ -1169,6 +1241,7 @@
     "forms": "form",
     "guard": "guards",
     "guards": "guards",
+    "helm": "k8s",
     "helper": "helper",
     "helpers": "helper",
     "hooks": "hooks",
@@ -1178,8 +1251,12 @@
     "images": "images",
     "img": "images",
     "imgs": "images",
+    "infra": "infra",
+    "infrastructure": "infra",
     "interface": "interfaces",
     "interfaces": "interfaces",
+    "k8s": "k8s",
+    "kubernetes": "k8s",
     "layout": "layouts",
     "layouts": "layouts",
     "lib": "lib",
@@ -1231,6 +1308,7 @@
     "temp": "tmp",
     "template": "templates",
     "templates": "templates",
+    "terraform": "infra",
     "tests": "test",
     "themes": "themes",
     "third-party": "vendor",
@@ -1251,16 +1329,26 @@
   },
   "folderNamesExpanded": {
     ".cache": "cache_open",
+    ".circleci": "circleci_open",
     ".devcontainer": "devcontainer_dir_open",
+    ".docker": "docker_dir_open",
     ".env": "env_folder_open",
     ".eslintcache": "cache_open",
     ".git": "git_folder_open",
+    ".github": "github_open",
+    ".gitlab": "gitlab_dir_open",
+    ".husky": "husky_dir_open",
     ".idea": "idea_open",
+    ".next": "next_dir_open",
+    ".nuxt": "nuxt_dir_open",
     ".nyc_output": "coverage_open",
+    ".output": "nuxt_dir_open",
     ".parcel-cache": "cache_open",
     ".storybook": "storybook_dir_open",
     ".temp": "tmp_open",
+    ".terraform": "infra_open",
     ".tmp": "tmp_open",
+    ".turbo": "turbo_dir_open",
     ".vscode": "vscode_open",
     "__fixtures__": "fixtures_open",
     "__mocks__": "mocks_open",
@@ -1277,6 +1365,7 @@
     "bin": "bin_open",
     "build": "dist_open",
     "cache": "cache_open",
+    "charts": "k8s_open",
     "client": "user_open",
     "clients": "user_open",
     "cmd": "cmd_open",
@@ -1297,6 +1386,7 @@
     "decorator": "decorators_open",
     "decorators": "decorators_open",
     "dist": "dist_open",
+    "docker": "docker_dir_open",
     "docs": "docs_open",
     "domain": "domain_open",
     "domains": "domain_open",
@@ -1321,6 +1411,7 @@
     "forms": "form_open",
     "guard": "guards_open",
     "guards": "guards_open",
+    "helm": "k8s_open",
     "helper": "helper_open",
     "helpers": "helper_open",
     "hooks": "hooks_open",
@@ -1330,8 +1421,12 @@
     "images": "images_open",
     "img": "images_open",
     "imgs": "images_open",
+    "infra": "infra_open",
+    "infrastructure": "infra_open",
     "interface": "interfaces_open",
     "interfaces": "interfaces_open",
+    "k8s": "k8s_open",
+    "kubernetes": "k8s_open",
     "layout": "layouts_open",
     "layouts": "layouts_open",
     "lib": "lib_open",
@@ -1383,6 +1478,7 @@
     "temp": "tmp_open",
     "template": "templates_open",
     "templates": "templates_open",
+    "terraform": "infra_open",
     "tests": "test_open",
     "themes": "themes_open",
     "third-party": "vendor_open",
