@@ -3,7 +3,8 @@
   "version": 1,
   "defaults": {
     "file": "_file",
-    "folder": "_folder"
+    "folder": "_folder",
+    "rootFolder": "root"
   },
   "files": [
     {

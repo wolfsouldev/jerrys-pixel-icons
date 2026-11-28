@@ -652,6 +652,8 @@
   "file": "_file",
   "folder": "_folder",
   "folderExpanded": "_folder_open",
+  "rootFolder": "root",
+  "rootFolderExpanded": "root_open",
   "fileExtensions": {
     "7z": "zip",
     "ase": "ase",
