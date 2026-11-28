@@ -87,8 +87,10 @@ function updateDetailImage() {
     const source = iconSource(selected, selectedOpen);
     $('#detail-id').textContent = selected.type === 'folder' && selectedOpen ? selected.openId : selected.id;
     $('#detail-image').src = source;
-    $('#download-icon').href = source;
-    $('#download-icon').download = source.split('/').at(-1);
+    // Downloads always carry the original artwork, even when the preview shows its light variant.
+    const original = selected.type === 'folder' && selectedOpen ? selected.openIcon : selected.icon;
+    $('#download-icon').href = original;
+    $('#download-icon').download = original.split('/').at(-1);
     for (const button of document.querySelectorAll('[data-open]')) {
         button.setAttribute('aria-pressed', String((button.dataset.open === 'true') === selectedOpen));
     }
