@@ -19,6 +19,11 @@ Check [Keep a Changelog](http://keepachangelog.com/) for recommendations on how 
   certificates, TeX, Elixir, Haskell, Clojure, Julia, Perl, Nix, WASM, Vim, pytest,
   Composer, Gems, Cargo, Gradle, Maven, requirements, 3D models and JSON5, plus more
   image, audio and video extensions.
+- Language ID fallbacks, so files without a known name or extension (for example
+  `Dockerfile.dev` or shebang scripts) get the icon of their detected language.
+- Workspace root folder icon.
+- Light-theme artwork: icons with pale outlines get a darker-outline variant that
+  VS Code uses with light colour themes. The gallery shows it in light mode.
 - NestJS pixel-art icon colors for 16 file roles, Nest CLI config names, and a
   NestJS sample project and pack filter in the gallery.
 - Gallery filename and folder lookup with matching-rule explanations and a link
