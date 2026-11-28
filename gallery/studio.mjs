@@ -23,6 +23,16 @@ export const projects = {
         ['test', ['app.e2e-spec.ts', 'jest-e2e.json']],
         'nest-cli.json', 'package.json', 'tsconfig.json',
     ],
+    tooling: [
+        ['.github', ['CODEOWNERS', 'dependabot.yml']], ['.husky', ['pre-commit']], ['.storybook', ['main.ts']],
+        ['coverage', ['lcov.info']], ['dist', ['index.js']], ['tests', ['app.test.ts']],
+        'jest.config.ts', 'webpack.config.js', 'Makefile', '.editorconfig', 'compose.yml', 'package-lock.json',
+    ],
+    media: [
+        ['images', ['logo.png', 'banner.gif']], ['fonts', ['inter.woff2']], ['audio', ['intro.wav']], ['video', ['demo.mov']],
+        ['logs', ['debug.log']], ['migrations', ['001_init.sql']], ['vendor', ['lib.so']],
+        'data.csv', 'schema.proto', 'app.sqlite', 'main.ex', 'Main.hs', 'flake.nix', 'module.wasm', 'Cargo.toml',
+    ],
     infra: [
         ['.devcontainer', ['devcontainer.json', 'Dockerfile']],
         ['.github', ['renovate.json']], 'main.tf', 'kustomization.yaml', 'docker-compose.yml',
