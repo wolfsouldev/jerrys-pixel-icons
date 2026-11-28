@@ -2,6 +2,14 @@ export const normalize = value => String(value).normalize('NFD').replace(/\p{Dia
 
 const packs = ['nestjs', 'dev-tools', 'extra-pack-1'];
 
+/** Artwork for the current colour mode: icons with pale outlines ship a "-light" variant. */
+export function iconSource(entry, open = false, light = typeof document !== 'undefined' && document.documentElement.dataset.theme === 'light') {
+    if (entry.type === 'folder' && open) {
+        return (light && entry.lightOpenIcon) || entry.openIcon;
+    }
+    return (light && entry.lightIcon) || entry.icon;
+}
+
 export function filterEntries(entries, { query = '', type = 'all', sort = 'name', pack = 'all' } = {}) {
     const words = normalize(query).trim().split(/\s+/).filter(Boolean);
     const selected = entries.filter(entry => {
