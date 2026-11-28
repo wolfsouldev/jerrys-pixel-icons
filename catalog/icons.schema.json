@@ -29,7 +29,8 @@
           "label": { "type": "string", "pattern": "\\S" },
           "tags": { "$ref": "#/$defs/tags" },
           "extensions": { "$ref": "#/$defs/aliases" },
-          "names": { "$ref": "#/$defs/aliases" }
+          "names": { "$ref": "#/$defs/aliases" },
+          "languageIds": { "$ref": "#/$defs/aliases" }
         }
       }
     },
