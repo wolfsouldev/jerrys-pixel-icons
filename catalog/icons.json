@@ -1879,6 +1879,108 @@
         "scaffold",
         "essential-folders"
       ]
+    },
+    {
+      "id": "coverage",
+      "names": [
+        "coverage",
+        ".nyc_output"
+      ],
+      "label": "Cobertura de pruebas",
+      "tags": [
+        "coverage",
+        "istanbul",
+        "nyc",
+        "tests",
+        "essential-folders"
+      ]
+    },
+    {
+      "id": "tests",
+      "names": [
+        "__tests__",
+        "e2e"
+      ],
+      "label": "Pruebas (__tests__, e2e)",
+      "tags": [
+        "tests",
+        "jest",
+        "e2e",
+        "testing",
+        "essential-folders"
+      ]
+    },
+    {
+      "id": "mocks",
+      "names": [
+        "mocks",
+        "__mocks__"
+      ],
+      "label": "Mocks",
+      "tags": [
+        "mock",
+        "test double",
+        "stub",
+        "essential-folders"
+      ]
+    },
+    {
+      "id": "fixtures",
+      "names": [
+        "fixtures",
+        "__fixtures__"
+      ],
+      "label": "Datos de prueba",
+      "tags": [
+        "fixtures",
+        "test data",
+        "sample",
+        "essential-folders"
+      ]
+    },
+    {
+      "id": "storybook_dir",
+      "icon": "storybook",
+      "names": [
+        ".storybook",
+        "stories"
+      ],
+      "label": "Storybook",
+      "tags": [
+        "storybook",
+        "stories",
+        "components",
+        "essential-folders"
+      ]
+    },
+    {
+      "id": "migrations",
+      "names": [
+        "migrations",
+        "migration"
+      ],
+      "label": "Migraciones",
+      "tags": [
+        "migrations",
+        "database",
+        "schema",
+        "essential-folders"
+      ]
+    },
+    {
+      "id": "seeds",
+      "names": [
+        "seeds",
+        "seeders",
+        "seeder"
+      ],
+      "label": "Semillas de datos",
+      "tags": [
+        "seeds",
+        "seeders",
+        "database",
+        "essential-folders"
+      ]
     }
   ]
 }

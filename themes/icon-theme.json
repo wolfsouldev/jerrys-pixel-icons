@@ -99,6 +99,12 @@
     "controller_open": {
       "iconPath": "../icons/folders/controller-open.svg"
     },
+    "coverage": {
+      "iconPath": "../icons/folders/coverage.svg"
+    },
+    "coverage_open": {
+      "iconPath": "../icons/folders/coverage-open.svg"
+    },
     "cpp": {
       "iconPath": "../icons/files/cpp.svg"
     },
@@ -218,6 +224,12 @@
     },
     "features_open": {
       "iconPath": "../icons/folders/features-open.svg"
+    },
+    "fixtures": {
+      "iconPath": "../icons/folders/fixtures.svg"
+    },
+    "fixtures_open": {
+      "iconPath": "../icons/folders/fixtures-open.svg"
     },
     "font": {
       "iconPath": "../icons/files/font.svg"
@@ -362,6 +374,18 @@
     },
     "middleware_open": {
       "iconPath": "../icons/folders/middleware-open.svg"
+    },
+    "migrations": {
+      "iconPath": "../icons/folders/migrations.svg"
+    },
+    "migrations_open": {
+      "iconPath": "../icons/folders/migrations-open.svg"
+    },
+    "mocks": {
+      "iconPath": "../icons/folders/mocks.svg"
+    },
+    "mocks_open": {
+      "iconPath": "../icons/folders/mocks-open.svg"
     },
     "models": {
       "iconPath": "../icons/folders/models.svg"
@@ -558,6 +582,12 @@
     "scripts_open": {
       "iconPath": "../icons/folders/scripts-open.svg"
     },
+    "seeds": {
+      "iconPath": "../icons/folders/seeds.svg"
+    },
+    "seeds_open": {
+      "iconPath": "../icons/folders/seeds-open.svg"
+    },
     "services": {
       "iconPath": "../icons/folders/services.svg"
     },
@@ -587,6 +617,12 @@
     },
     "store_open": {
       "iconPath": "../icons/folders/store-open.svg"
+    },
+    "storybook_dir": {
+      "iconPath": "../icons/folders/storybook.svg"
+    },
+    "storybook_dir_open": {
+      "iconPath": "../icons/folders/storybook-open.svg"
     },
     "styles": {
       "iconPath": "../icons/folders/styles.svg"
@@ -620,6 +656,12 @@
     },
     "test_open": {
       "iconPath": "../icons/folders/test-open.svg"
+    },
+    "tests": {
+      "iconPath": "../icons/folders/tests.svg"
+    },
+    "tests_open": {
+      "iconPath": "../icons/folders/tests-open.svg"
     },
     "themes": {
       "iconPath": "../icons/folders/themes.svg"
@@ -1006,7 +1048,12 @@
     ".env": "env_folder",
     ".git": "git_folder",
     ".idea": "idea",
+    ".nyc_output": "coverage",
+    ".storybook": "storybook_dir",
     ".vscode": "vscode_file",
+    "__fixtures__": "fixtures",
+    "__mocks__": "mocks",
+    "__tests__": "tests",
     "admin": "user",
     "admins": "user",
     "api": "api",
@@ -1028,6 +1075,7 @@
     "contents": "content",
     "controllers": "controller",
     "core": "shared",
+    "coverage": "coverage",
     "cypress": "test",
     "data": "data",
     "db": "db",
@@ -1040,6 +1088,7 @@
     "domains": "domain",
     "dto": "dto",
     "dtos": "dto",
+    "e2e": "tests",
     "endpoint": "endpoint",
     "endpoints": "endpoint",
     "entities": "entity",
@@ -1051,6 +1100,7 @@
     "examples": "examples",
     "feature": "features",
     "features": "features",
+    "fixtures": "fixtures",
     "form": "form",
     "forms": "form",
     "guard": "guards",
@@ -1069,6 +1119,9 @@
     "mappers": "mapper",
     "middleware": "middleware",
     "middlewares": "middleware",
+    "migration": "migrations",
+    "migrations": "migrations",
+    "mocks": "mocks",
     "models": "models",
     "module": "modules",
     "modules": "modules",
@@ -1089,12 +1142,16 @@
     "repository": "repository",
     "routes": "routes",
     "scripts": "scripts",
+    "seeder": "seeds",
+    "seeders": "seeds",
+    "seeds": "seeds",
     "services": "services",
     "shared": "shared",
     "spec": "test",
     "src": "src",
     "static": "assets",
     "store": "store",
+    "stories": "storybook_dir",
     "style": "styles",
     "styles": "styles",
     "template": "templates",
@@ -1116,7 +1173,12 @@
     ".env": "env_folder_open",
     ".git": "git_folder_open",
     ".idea": "idea_open",
+    ".nyc_output": "coverage_open",
+    ".storybook": "storybook_dir_open",
     ".vscode": "vscode_open",
+    "__fixtures__": "fixtures_open",
+    "__mocks__": "mocks_open",
+    "__tests__": "tests_open",
     "admin": "user_open",
     "admins": "user_open",
     "api": "api_open",
@@ -1138,6 +1200,7 @@
     "contents": "content_open",
     "controllers": "controller_open",
     "core": "shared_open",
+    "coverage": "coverage_open",
     "cypress": "test_open",
     "data": "data_open",
     "db": "db_open",
@@ -1150,6 +1213,7 @@
     "domains": "domain_open",
     "dto": "dto_open",
     "dtos": "dto_open",
+    "e2e": "tests_open",
     "endpoint": "endpoint_open",
     "endpoints": "endpoint_open",
     "entities": "entity_open",
@@ -1161,6 +1225,7 @@
     "examples": "examples_open",
     "feature": "features_open",
     "features": "features_open",
+    "fixtures": "fixtures_open",
     "form": "form_open",
     "forms": "form_open",
     "guard": "guards_open",
@@ -1179,6 +1244,9 @@
     "mappers": "mapper_open",
     "middleware": "middleware_open",
     "middlewares": "middleware_open",
+    "migration": "migrations_open",
+    "migrations": "migrations_open",
+    "mocks": "mocks_open",
     "models": "models_open",
     "module": "modules_open",
     "modules": "modules_open",
@@ -1199,12 +1267,16 @@
     "repository": "repository_open",
     "routes": "routes_open",
     "scripts": "scripts_open",
+    "seeder": "seeds_open",
+    "seeders": "seeds_open",
+    "seeds": "seeds_open",
     "services": "services_open",
     "shared": "shared_open",
     "spec": "test_open",
     "src": "src_open",
     "static": "assets_open",
     "store": "store_open",
+    "stories": "storybook_dir_open",
     "style": "styles_open",
     "styles": "styles_open",
     "template": "templates_open",
