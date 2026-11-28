@@ -13,7 +13,8 @@
       "required": ["file", "folder"],
       "properties": {
         "file": { "$ref": "#/$defs/id" },
-        "folder": { "$ref": "#/$defs/id" }
+        "folder": { "$ref": "#/$defs/id" },
+        "rootFolder": { "$ref": "#/$defs/id" }
       }
     },
     "files": {
