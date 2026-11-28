@@ -87,6 +87,9 @@
     "cmd_open": {
       "iconPath": "../icons/folders/cmd-open.svg"
     },
+    "commitlint": {
+      "iconPath": "../icons/files/commitlint.svg"
+    },
     "components": {
       "iconPath": "../icons/folders/components.svg"
     },
@@ -210,6 +213,9 @@
     "dto_open": {
       "iconPath": "../icons/folders/dto-open.svg"
     },
+    "editorconfig": {
+      "iconPath": "../icons/files/editorconfig.svg"
+    },
     "endpoint": {
       "iconPath": "../icons/folders/endpoint.svg"
     },
@@ -330,6 +336,9 @@
     "http": {
       "iconPath": "../icons/files/http.svg"
     },
+    "husky": {
+      "iconPath": "../icons/files/husky.svg"
+    },
     "husky_dir": {
       "iconPath": "../icons/folders/husky.svg"
     },
@@ -440,6 +449,9 @@
     },
     "lua": {
       "iconPath": "../icons/files/lua.svg"
+    },
+    "makefile": {
+      "iconPath": "../icons/files/makefile.svg"
     },
     "mapper": {
       "iconPath": "../icons/folders/mapper.svg"
@@ -600,6 +612,9 @@
     "pnpm": {
       "iconPath": "../icons/files/pnpm.svg"
     },
+    "postcss": {
+      "iconPath": "../icons/files/postcss.svg"
+    },
     "powershell": {
       "iconPath": "../icons/files/powershell.svg"
     },
@@ -731,6 +746,9 @@
     },
     "storybook_dir_open": {
       "iconPath": "../icons/folders/storybook-open.svg"
+    },
+    "stylelint": {
+      "iconPath": "../icons/files/stylelint.svg"
     },
     "styles": {
       "iconPath": "../icons/folders/styles.svg"
@@ -976,6 +994,7 @@
     "middleware.js": "nest-middleware",
     "middleware.ts": "nest-middleware",
     "mjs": "js",
+    "mk": "makefile",
     "module.js": "nest",
     "module.ts": "nest",
     "mp3": "aud",
@@ -1074,8 +1093,10 @@
     ".babelrc": "babel",
     ".biome.json": "biome",
     ".biome.jsonc": "biome",
+    ".commitlintrc": "commitlint",
     ".devcontainer.json": "devcontainer",
     ".dockerignore": "docker",
+    ".editorconfig": "editorconfig",
     ".env": "env",
     ".env.development": "env",
     ".env.local": "env",
@@ -1084,12 +1105,14 @@
     ".gitattributes": "git",
     ".gitignore": "git",
     ".gitmodules": "git",
+    ".huskyrc": "husky",
     ".justfile": "just",
     ".kube/config": "kubernetes",
     ".nest-cli.json": "nest",
     ".nestconfig.json": "nest",
     ".npmrc": "npm",
     ".nuxtignore": "nuxt",
+    ".postcssrc": "postcss",
     ".prettierignore": "prettier",
     ".prettierrc": "prettier",
     ".renovaterc": "renovate",
@@ -1097,6 +1120,8 @@
     ".renovaterc.json5": "renovate",
     ".renovaterc.jsonc": "renovate",
     ".ruff.toml": "ruff",
+    ".stylelintignore": "stylelint",
+    ".stylelintrc": "stylelint",
     ".terraform.lock.hcl": "terraform",
     ".vscode-test.js": "vscode",
     ".vscode-test.mjs": "vscode",
@@ -1114,6 +1139,8 @@
     "changelog": "changelog",
     "changelog.md": "changelog",
     "changelog.txt": "changelog",
+    "commitlint.config.js": "commitlint",
+    "commitlint.config.ts": "commitlint",
     "cypress.config.js": "cypress",
     "cypress.config.ts": "cypress",
     "cypress.json": "cypress",
@@ -1126,6 +1153,7 @@
     "favicon.ico": "favicon",
     "favicon.png": "favicon",
     "favicon.svg": "favicon",
+    "gnumakefile": "makefile",
     "go.mod": "go",
     "go.sum": "go",
     "jest.config.cjs": "jest",
@@ -1145,6 +1173,7 @@
     "license": "license",
     "license.md": "license",
     "license.txt": "license",
+    "makefile": "makefile",
     "navigation.js": "router",
     "navigation.ts": "router",
     "nest-cli.json": "nest",
@@ -1166,6 +1195,9 @@
     "playwright.config.mts": "playwright",
     "playwright.config.ts": "playwright",
     "pnpm-lock.yaml": "pnpm",
+    "postcss.config.cjs": "postcss",
+    "postcss.config.js": "postcss",
+    "postcss.config.mjs": "postcss",
     "project.json": "nx",
     "readme": "readme",
     "readme.md": "readme",
@@ -1187,6 +1219,7 @@
     "routing.ts": "router",
     "ruff.toml": "ruff",
     "schema.prisma": "prisma",
+    "stylelint.config.js": "stylelint",
     "tailwind.config.js": "tailwind",
     "tailwind.config.ts": "tailwind",
     "tsconfig.json": "tsconfig",

@@ -1412,6 +1412,91 @@
         "build",
         "tooling-ci"
       ]
+    },
+    {
+      "id": "husky",
+      "names": [
+        ".huskyrc"
+      ],
+      "label": "Husky",
+      "tags": [
+        "git hooks",
+        "hooks",
+        "tooling-ci"
+      ]
+    },
+    {
+      "id": "stylelint",
+      "names": [
+        ".stylelintrc",
+        "stylelint.config.js",
+        ".stylelintignore"
+      ],
+      "label": "Stylelint",
+      "tags": [
+        "lint",
+        "css",
+        "tooling-ci"
+      ]
+    },
+    {
+      "id": "postcss",
+      "names": [
+        "postcss.config.js",
+        "postcss.config.cjs",
+        "postcss.config.mjs",
+        ".postcssrc"
+      ],
+      "label": "PostCSS",
+      "tags": [
+        "css",
+        "plugins",
+        "tooling-ci"
+      ]
+    },
+    {
+      "id": "commitlint",
+      "names": [
+        "commitlint.config.js",
+        "commitlint.config.ts",
+        ".commitlintrc"
+      ],
+      "label": "Commitlint",
+      "tags": [
+        "git",
+        "commits",
+        "lint",
+        "tooling-ci"
+      ]
+    },
+    {
+      "id": "editorconfig",
+      "names": [
+        ".editorconfig"
+      ],
+      "label": "EditorConfig",
+      "tags": [
+        "config",
+        "style",
+        "format",
+        "tooling-ci"
+      ]
+    },
+    {
+      "id": "makefile",
+      "extensions": [
+        "mk"
+      ],
+      "names": [
+        "makefile",
+        "gnumakefile"
+      ],
+      "label": "Makefile",
+      "tags": [
+        "make",
+        "build",
+        "tooling-ci"
+      ]
     }
   ],
   "folders": [
