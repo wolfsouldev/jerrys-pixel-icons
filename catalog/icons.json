@@ -1354,11 +1354,8 @@
     {
       "id": "bin",
       "names": [
-        "dist",
-        "build",
         "bin",
-        "obj",
-        "release"
+        "obj"
       ],
       "label": "Compilación"
     },
@@ -1708,6 +1705,22 @@
         "root",
         "workspace",
         "project",
+        "essential-folders"
+      ]
+    },
+    {
+      "id": "dist",
+      "names": [
+        "dist",
+        "build",
+        "out",
+        "release"
+      ],
+      "label": "Salida de compilación",
+      "tags": [
+        "build",
+        "output",
+        "compiled",
         "essential-folders"
       ]
     }

@@ -132,6 +132,12 @@
     "devcontainer_dir_open": {
       "iconPath": "../icons/folders/devcontainer-open.svg"
     },
+    "dist": {
+      "iconPath": "../icons/folders/dist.svg"
+    },
+    "dist_open": {
+      "iconPath": "../icons/folders/dist-open.svg"
+    },
     "docker": {
       "iconPath": "../icons/files/docker.svg"
     },
@@ -940,7 +946,7 @@
     "api": "api",
     "assets": "assets",
     "bin": "bin",
-    "build": "bin",
+    "build": "dist",
     "client": "user",
     "clients": "user",
     "cmd": "cmd",
@@ -955,7 +961,7 @@
     "data": "data",
     "db": "db",
     "debug": "debug",
-    "dist": "bin",
+    "dist": "dist",
     "docs": "docs",
     "dto": "dto",
     "dtos": "dto",
@@ -985,12 +991,13 @@
     "models": "models",
     "node_modules": "node_modules",
     "obj": "bin",
+    "out": "dist",
     "pages": "pages",
     "profile": "user",
     "profiles": "user",
     "properties": "properties",
     "public": "public",
-    "release": "bin",
+    "release": "dist",
     "repositories": "repository",
     "repository": "repository",
     "routes": "routes",
@@ -1025,7 +1032,7 @@
     "api": "api_open",
     "assets": "assets_open",
     "bin": "bin_open",
-    "build": "bin_open",
+    "build": "dist_open",
     "client": "user_open",
     "clients": "user_open",
     "cmd": "cmd_open",
@@ -1040,7 +1047,7 @@
     "data": "data_open",
     "db": "db_open",
     "debug": "debug_open",
-    "dist": "bin_open",
+    "dist": "dist_open",
     "docs": "docs_open",
     "dto": "dto_open",
     "dtos": "dto_open",
@@ -1070,12 +1077,13 @@
     "models": "models_open",
     "node_modules": "node_modules_open",
     "obj": "bin_open",
+    "out": "dist_open",
     "pages": "pages_open",
     "profile": "user_open",
     "profiles": "user_open",
     "properties": "properties_open",
     "public": "public_open",
-    "release": "bin_open",
+    "release": "dist_open",
     "repositories": "repository_open",
     "repository": "repository_open",
     "routes": "routes_open",
