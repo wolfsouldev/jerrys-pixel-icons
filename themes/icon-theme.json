@@ -33,6 +33,12 @@
     "aud": {
       "iconPath": "../icons/files/mp3.svg"
     },
+    "audio": {
+      "iconPath": "../icons/folders/audio.svg"
+    },
+    "audio_open": {
+      "iconPath": "../icons/folders/audio-open.svg"
+    },
     "auth": {
       "iconPath": "../icons/folders/auth.svg"
     },
@@ -56,6 +62,12 @@
     },
     "c": {
       "iconPath": "../icons/files/c.svg"
+    },
+    "cache": {
+      "iconPath": "../icons/folders/cache.svg"
+    },
+    "cache_open": {
+      "iconPath": "../icons/folders/cache-open.svg"
     },
     "changelog": {
       "iconPath": "../icons/files/changelog.svg"
@@ -234,6 +246,12 @@
     "font": {
       "iconPath": "../icons/files/font.svg"
     },
+    "fonts": {
+      "iconPath": "../icons/folders/fonts.svg"
+    },
+    "fonts_open": {
+      "iconPath": "../icons/folders/fonts-open.svg"
+    },
     "form": {
       "iconPath": "../icons/folders/forms.svg"
     },
@@ -300,6 +318,12 @@
     "idea_open": {
       "iconPath": "../icons/folders/idea-open.svg"
     },
+    "images": {
+      "iconPath": "../icons/folders/images.svg"
+    },
+    "images_open": {
+      "iconPath": "../icons/folders/images-open.svg"
+    },
     "img": {
       "iconPath": "../icons/files/png.svg"
     },
@@ -356,6 +380,12 @@
     },
     "license": {
       "iconPath": "../icons/files/license.svg"
+    },
+    "logs": {
+      "iconPath": "../icons/folders/logs.svg"
+    },
+    "logs_open": {
+      "iconPath": "../icons/folders/logs-open.svg"
     },
     "lua": {
       "iconPath": "../icons/files/lua.svg"
@@ -467,6 +497,12 @@
     },
     "nuxt": {
       "iconPath": "../icons/files/nuxt.svg"
+    },
+    "packages": {
+      "iconPath": "../icons/folders/packages.svg"
+    },
+    "packages_open": {
+      "iconPath": "../icons/folders/packages-open.svg"
     },
     "pages": {
       "iconPath": "../icons/folders/pages.svg"
@@ -669,6 +705,12 @@
     "themes_open": {
       "iconPath": "../icons/folders/themes-open.svg"
     },
+    "tmp": {
+      "iconPath": "../icons/folders/tmp.svg"
+    },
+    "tmp_open": {
+      "iconPath": "../icons/folders/tmp-open.svg"
+    },
     "toml": {
       "iconPath": "../icons/files/toml.svg"
     },
@@ -717,8 +759,20 @@
     "uv": {
       "iconPath": "../icons/files/uv.svg"
     },
+    "vendor": {
+      "iconPath": "../icons/folders/vendor.svg"
+    },
+    "vendor_open": {
+      "iconPath": "../icons/folders/vendor-open.svg"
+    },
     "vid": {
       "iconPath": "../icons/files/mp4.svg"
+    },
+    "video": {
+      "iconPath": "../icons/folders/video.svg"
+    },
+    "video_open": {
+      "iconPath": "../icons/folders/video-open.svg"
     },
     "vite": {
       "iconPath": "../icons/files/vite.svg"
@@ -1044,12 +1098,17 @@
     "yarn.lock": "yarn"
   },
   "folderNames": {
+    ".cache": "cache",
     ".devcontainer": "devcontainer_dir",
     ".env": "env_folder",
+    ".eslintcache": "cache",
     ".git": "git_folder",
     ".idea": "idea",
     ".nyc_output": "coverage",
+    ".parcel-cache": "cache",
     ".storybook": "storybook_dir",
+    ".temp": "tmp",
+    ".tmp": "tmp",
     ".vscode": "vscode_file",
     "__fixtures__": "fixtures",
     "__mocks__": "mocks",
@@ -1057,12 +1116,15 @@
     "admin": "user",
     "admins": "user",
     "api": "api",
+    "apps": "packages",
     "assets": "assets",
+    "audio": "audio",
     "auth": "auth",
     "authentication": "auth",
     "authorization": "auth",
     "bin": "bin",
     "build": "dist",
+    "cache": "cache",
     "client": "user",
     "clients": "user",
     "cmd": "cmd",
@@ -1101,6 +1163,8 @@
     "feature": "features",
     "features": "features",
     "fixtures": "fixtures",
+    "font": "fonts",
+    "fonts": "fonts",
     "form": "form",
     "forms": "form",
     "guard": "guards",
@@ -1110,11 +1174,17 @@
     "hooks": "hooks",
     "i18n": "i18n",
     "icons": "icons",
+    "image": "images",
+    "images": "images",
+    "img": "images",
+    "imgs": "images",
     "interface": "interfaces",
     "interfaces": "interfaces",
     "layout": "layouts",
     "layouts": "layouts",
     "lib": "lib",
+    "log": "logs",
+    "logs": "logs",
     "mapper": "mapper",
     "mappers": "mapper",
     "middleware": "middleware",
@@ -1125,9 +1195,11 @@
     "models": "models",
     "module": "modules",
     "modules": "modules",
+    "music": "audio",
     "node_modules": "node_modules",
     "obj": "bin",
     "out": "dist",
+    "packages": "packages",
     "pages": "pages",
     "pipe": "pipes",
     "pipes": "pipes",
@@ -1147,6 +1219,8 @@
     "seeds": "seeds",
     "services": "services",
     "shared": "shared",
+    "sound": "audio",
+    "sounds": "audio",
     "spec": "test",
     "src": "src",
     "static": "assets",
@@ -1154,10 +1228,14 @@
     "stories": "storybook_dir",
     "style": "styles",
     "styles": "styles",
+    "temp": "tmp",
     "template": "templates",
     "templates": "templates",
     "tests": "test",
     "themes": "themes",
+    "third-party": "vendor",
+    "third_party": "vendor",
+    "tmp": "tmp",
     "types": "types",
     "ui": "ui",
     "uis": "ui",
@@ -1166,15 +1244,23 @@
     "user": "user",
     "users": "user",
     "utils": "utils",
+    "vendor": "vendor",
+    "video": "video",
+    "videos": "video",
     "views": "pages"
   },
   "folderNamesExpanded": {
+    ".cache": "cache_open",
     ".devcontainer": "devcontainer_dir_open",
     ".env": "env_folder_open",
+    ".eslintcache": "cache_open",
     ".git": "git_folder_open",
     ".idea": "idea_open",
     ".nyc_output": "coverage_open",
+    ".parcel-cache": "cache_open",
     ".storybook": "storybook_dir_open",
+    ".temp": "tmp_open",
+    ".tmp": "tmp_open",
     ".vscode": "vscode_open",
     "__fixtures__": "fixtures_open",
     "__mocks__": "mocks_open",
@@ -1182,12 +1268,15 @@
     "admin": "user_open",
     "admins": "user_open",
     "api": "api_open",
+    "apps": "packages_open",
     "assets": "assets_open",
+    "audio": "audio_open",
     "auth": "auth_open",
     "authentication": "auth_open",
     "authorization": "auth_open",
     "bin": "bin_open",
     "build": "dist_open",
+    "cache": "cache_open",
     "client": "user_open",
     "clients": "user_open",
     "cmd": "cmd_open",
@@ -1226,6 +1315,8 @@
     "feature": "features_open",
     "features": "features_open",
     "fixtures": "fixtures_open",
+    "font": "fonts_open",
+    "fonts": "fonts_open",
     "form": "form_open",
     "forms": "form_open",
     "guard": "guards_open",
@@ -1235,11 +1326,17 @@
     "hooks": "hooks_open",
     "i18n": "i18n_open",
     "icons": "icons_open",
+    "image": "images_open",
+    "images": "images_open",
+    "img": "images_open",
+    "imgs": "images_open",
     "interface": "interfaces_open",
     "interfaces": "interfaces_open",
     "layout": "layouts_open",
     "layouts": "layouts_open",
     "lib": "lib_open",
+    "log": "logs_open",
+    "logs": "logs_open",
     "mapper": "mapper_open",
     "mappers": "mapper_open",
     "middleware": "middleware_open",
@@ -1250,9 +1347,11 @@
     "models": "models_open",
     "module": "modules_open",
     "modules": "modules_open",
+    "music": "audio_open",
     "node_modules": "node_modules_open",
     "obj": "bin_open",
     "out": "dist_open",
+    "packages": "packages_open",
     "pages": "pages_open",
     "pipe": "pipes_open",
     "pipes": "pipes_open",
@@ -1272,6 +1371,8 @@
     "seeds": "seeds_open",
     "services": "services_open",
     "shared": "shared_open",
+    "sound": "audio_open",
+    "sounds": "audio_open",
     "spec": "test_open",
     "src": "src_open",
     "static": "assets_open",
@@ -1279,10 +1380,14 @@
     "stories": "storybook_dir_open",
     "style": "styles_open",
     "styles": "styles_open",
+    "temp": "tmp_open",
     "template": "templates_open",
     "templates": "templates_open",
     "tests": "test_open",
     "themes": "themes_open",
+    "third-party": "vendor_open",
+    "third_party": "vendor_open",
+    "tmp": "tmp_open",
     "types": "types_open",
     "ui": "ui_open",
     "uis": "ui_open",
@@ -1291,6 +1396,9 @@
     "user": "user_open",
     "users": "user_open",
     "utils": "utils_open",
+    "vendor": "vendor_open",
+    "video": "video_open",
+    "videos": "video_open",
     "views": "pages_open"
   },
   "languageIds": {

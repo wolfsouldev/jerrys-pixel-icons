@@ -1981,6 +1981,144 @@
         "database",
         "essential-folders"
       ]
+    },
+    {
+      "id": "images",
+      "names": [
+        "images",
+        "image",
+        "img",
+        "imgs"
+      ],
+      "label": "Imágenes",
+      "tags": [
+        "images",
+        "img",
+        "pictures",
+        "media",
+        "essential-folders"
+      ]
+    },
+    {
+      "id": "fonts",
+      "names": [
+        "fonts",
+        "font"
+      ],
+      "label": "Fuentes",
+      "tags": [
+        "fonts",
+        "typography",
+        "ttf",
+        "essential-folders"
+      ]
+    },
+    {
+      "id": "audio",
+      "names": [
+        "audio",
+        "sounds",
+        "sound",
+        "music"
+      ],
+      "label": "Audio",
+      "tags": [
+        "audio",
+        "sound",
+        "music",
+        "media",
+        "essential-folders"
+      ]
+    },
+    {
+      "id": "video",
+      "names": [
+        "video",
+        "videos"
+      ],
+      "label": "Vídeo",
+      "tags": [
+        "video",
+        "movies",
+        "media",
+        "essential-folders"
+      ]
+    },
+    {
+      "id": "tmp",
+      "names": [
+        "tmp",
+        "temp",
+        ".tmp",
+        ".temp"
+      ],
+      "label": "Temporales",
+      "tags": [
+        "tmp",
+        "temp",
+        "temporary",
+        "essential-folders"
+      ]
+    },
+    {
+      "id": "logs",
+      "names": [
+        "logs",
+        "log"
+      ],
+      "label": "Registros",
+      "tags": [
+        "logs",
+        "log",
+        "debug",
+        "essential-folders"
+      ]
+    },
+    {
+      "id": "vendor",
+      "names": [
+        "vendor",
+        "third_party",
+        "third-party"
+      ],
+      "label": "Dependencias de terceros",
+      "tags": [
+        "vendor",
+        "third party",
+        "dependencies",
+        "essential-folders"
+      ]
+    },
+    {
+      "id": "packages",
+      "names": [
+        "packages",
+        "apps"
+      ],
+      "label": "Paquetes (monorepo)",
+      "tags": [
+        "packages",
+        "apps",
+        "monorepo",
+        "workspace",
+        "essential-folders"
+      ]
+    },
+    {
+      "id": "cache",
+      "names": [
+        ".cache",
+        "cache",
+        ".parcel-cache",
+        ".eslintcache"
+      ],
+      "label": "Caché",
+      "tags": [
+        "cache",
+        "temporary",
+        "fast",
+        "essential-folders"
+      ]
     }
   ]
 }
