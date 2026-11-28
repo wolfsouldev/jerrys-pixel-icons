@@ -24,6 +24,11 @@ Check [Keep a Changelog](http://keepachangelog.com/) for recommendations on how 
 - Workspace root folder icon.
 - Light-theme artwork: icons with pale outlines get a darker-outline variant that
   VS Code uses with light colour themes. The gallery shows it in light mode.
+- Gallery news now highlights only the latest announcement, with a collapsible
+  history of the rest; new sample projects (tooling and CI, languages and media) and
+  light-mode artwork in the sample explorer, lookup and news.
+- `pnpm run build-art` / `build-light` tooling and catalog fields `languageIds`,
+  `lightIcon` and `defaults.rootFolder`.
 - NestJS pixel-art icon colors for 16 file roles, Nest CLI config names, and a
   NestJS sample project and pack filter in the gallery.
 - Gallery filename and folder lookup with matching-rule explanations and a link
