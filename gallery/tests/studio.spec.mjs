@@ -42,18 +42,23 @@ test('the sample explorer switches projects and updates closed and open folder a
     await expect(page.locator('#sample-tree').getByText('uv.lock')).toBeVisible();
 });
 
-test('news links open a specific icon and work as standalone URLs', async ({ page }) => {
+test('news shows only the latest entry and keeps the rest in an expandable history', async ({ page }) => {
     await page.goto('/#news');
     const news = page.locator('#news-list');
-    await expect(news.getByText('Nuevos iconos')).toBeVisible();
-    await expect(news.getByText('Rediseñados en v0.4.0')).toBeVisible();
-    await news.getByRole('link', { name: 'Biome' }).click();
+    await expect(news.locator('.news-featured')).toContainText('Última novedad');
+    await expect(news.locator('.news-featured')).toContainText('iconos nuevos');
+    const history = news.locator('.news-history');
+    await expect(history.locator('.news-group').first()).toBeHidden();
+    await history.locator('summary').click();
+    await expect(history.getByText('Nuevos iconos').first()).toBeVisible();
+    await expect(history.getByText('Rediseñados en v0.4.0')).toBeVisible();
+    await history.getByRole('link', { name: 'Biome' }).click();
     await expect(page.getByRole('dialog')).toBeVisible();
     await expect(page.locator('#detail-id')).toHaveText('biome');
     await expect(page).toHaveURL(/#icon-file%2Fbiome$/);
     await page.goBack();
     await expect(page.getByRole('dialog')).toBeHidden();
-    await news.getByRole('link', { name: 'Biome' }).click();
+    await history.getByRole('link', { name: 'Biome' }).click();
     await page.reload();
     await expect(page.locator('#detail-id')).toHaveText('biome');
     await page.keyboard.press('Escape');
@@ -61,6 +66,7 @@ test('news links open a specific icon and work as standalone URLs', async ({ pag
 });
 
 test('NestJS is available in both selectors and Python remains available', async ({ page }) => {
+    await page.addInitScript(() => localStorage.setItem('jerry-gallery-theme', 'dark'));
     await page.goto('/#studio');
     const project = page.getByLabel('Proyecto', { exact: true });
     await project.selectOption('nestjs');
