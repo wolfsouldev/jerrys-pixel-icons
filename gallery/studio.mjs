@@ -40,6 +40,15 @@ export const projects = {
 };
 
 export const news = [
+    {
+        id: 'v0-5', kind: 'Última novedad', title: 'Más de 90 iconos nuevos y listos para el tema claro',
+        summary: 'Carpetas esenciales, herramientas y CI, lenguajes y medios, icono de raíz del proyecto y arte con contorno oscuro para los temas claros.',
+        added: ['folder/root', 'folder/dist', 'folder/github', 'folder/guards', 'folder/images', 'folder/docker_dir', 'file/jest', 'file/cypress', 'file/webpack', 'file/github-actions', 'file/dependabot', 'file/makefile', 'file/gif', 'file/csv', 'file/proto', 'file/elixir', 'file/wasm', 'file/cargo'],
+    },
+    { id: 'essential-folders', title: 'Carpetas esenciales', added: ['folder/root', 'folder/dist', 'folder/coverage', 'folder/tests', 'folder/mocks', 'folder/github', 'folder/husky_dir', 'folder/storybook_dir', 'folder/modules', 'folder/guards', 'folder/pipes', 'folder/migrations', 'folder/images', 'folder/logs', 'folder/vendor', 'folder/packages', 'folder/docker_dir', 'folder/k8s', 'folder/auth'] },
+    { id: 'tooling-ci', title: 'Herramientas y CI', added: ['file/jest', 'file/cypress', 'file/storybook', 'file/webpack', 'file/rollup', 'file/babel', 'file/turbo', 'file/nx', 'file/github-actions', 'file/gitlab', 'file/jenkins', 'file/dependabot', 'file/codeowners', 'file/firebase', 'file/nginx', 'file/makefile', 'file/editorconfig', 'file/docker-compose', 'file/lock'] },
+    { id: 'media-langs', title: 'Lenguajes y medios', added: ['file/gif', 'file/csv', 'file/log', 'file/mdx', 'file/proto', 'file/sqlite', 'file/cert', 'file/elixir', 'file/haskell', 'file/clojure', 'file/julia', 'file/nix', 'file/wasm', 'file/cargo', 'file/gradle', 'file/maven', 'file/glb'] },
+    { id: 'light-theme', kind: 'Nueva variante clara', title: 'Listos para el tema claro', updated: ['file/yaml', 'file/xml', 'file/txt', 'file/img', 'file/js', 'file/go', 'file/pdf', 'file/astro'] },
     { id: 'dev-tools', title: 'Herramientas de desarrollo', added: ['file/biome', 'file/ruff', 'file/uv', 'file/just', 'file/devcontainer', 'folder/devcontainer_dir', 'file/renovate'] },
     { id: 'art-refresh', title: 'Un retoque para los clásicos', updated: ['file/astro', 'file/css', 'file/docker', 'file/git', 'file/go', 'file/js'] },
 ];
