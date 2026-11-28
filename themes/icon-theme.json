@@ -78,6 +78,9 @@
     "cache_open": {
       "iconPath": "../icons/folders/cache-open.svg"
     },
+    "cargo": {
+      "iconPath": "../icons/files/cargo.svg"
+    },
     "cert": {
       "iconPath": "../icons/files/cert.svg"
     },
@@ -110,6 +113,9 @@
     },
     "components_open": {
       "iconPath": "../icons/folders/components-open.svg"
+    },
+    "composer": {
+      "iconPath": "../icons/files/composer.svg"
     },
     "conf": {
       "iconPath": "../icons/files/conf.svg"
@@ -312,6 +318,9 @@
     "form_open": {
       "iconPath": "../icons/folders/forms-open.svg"
     },
+    "gem": {
+      "iconPath": "../icons/files/gem.svg"
+    },
     "gif": {
       "iconPath": "../icons/files/gif.svg"
     },
@@ -350,6 +359,9 @@
     },
     "gql": {
       "iconPath": "../icons/files/gql.svg"
+    },
+    "gradle": {
+      "iconPath": "../icons/files/gradle.svg"
     },
     "guards": {
       "iconPath": "../icons/folders/guards.svg"
@@ -518,6 +530,9 @@
     },
     "mapper_open": {
       "iconPath": "../icons/folders/mapper-open.svg"
+    },
+    "maven": {
+      "iconPath": "../icons/files/maven.svg"
     },
     "md": {
       "iconPath": "../icons/files/md.svg"
@@ -720,6 +735,9 @@
     "py": {
       "iconPath": "../icons/files/py.svg"
     },
+    "pytest": {
+      "iconPath": "../icons/files/pytest.svg"
+    },
     "r": {
       "iconPath": "../icons/files/r.svg"
     },
@@ -737,6 +755,9 @@
     },
     "repository_open": {
       "iconPath": "../icons/folders/repository-open.svg"
+    },
+    "requirements": {
+      "iconPath": "../icons/files/requirements.svg"
     },
     "robot": {
       "iconPath": "../icons/files/robot.svg"
@@ -1073,11 +1094,13 @@
     "fish": "shell",
     "gateway.js": "nest-gateway",
     "gateway.ts": "nest-gateway",
+    "gemspec": "gem",
     "gif": "gif",
     "glb": "glb",
     "gltf": "glb",
     "go": "go",
     "gql": "gql",
+    "gradle": "gradle",
     "graphql": "gql",
     "guard.js": "nest-guard",
     "guard.ts": "nest-guard",
@@ -1282,10 +1305,13 @@
     "babel.config.json": "babel",
     "biome.json": "biome",
     "biome.jsonc": "biome",
+    "build.gradle": "gradle",
+    "build.gradle.kts": "gradle",
     "buildspec.yml": "aws",
     "bun.lock": "bun",
     "bun.lockb": "bun",
     "cargo.lock": "lock",
+    "cargo.toml": "cargo",
     "cdk.json": "aws",
     "changelog": "changelog",
     "changelog.md": "changelog",
@@ -1295,7 +1321,9 @@
     "commitlint.config.ts": "commitlint",
     "compose.yaml": "docker-compose",
     "compose.yml": "docker-compose",
+    "composer.json": "composer",
     "composer.lock": "lock",
+    "conftest.py": "pytest",
     "cypress.config.js": "cypress",
     "cypress.config.ts": "cypress",
     "cypress.json": "cypress",
@@ -1311,10 +1339,12 @@
     "favicon.png": "favicon",
     "favicon.svg": "favicon",
     "firebase.json": "firebase",
+    "gemfile": "gem",
     "gemfile.lock": "lock",
     "gnumakefile": "makefile",
     "go.mod": "go",
     "go.sum": "go",
+    "gradle.properties": "gradle",
     "jenkinsfile": "jenkins",
     "jest.config.cjs": "jest",
     "jest.config.js": "jest",
@@ -1350,6 +1380,7 @@
     "nx.json": "nx",
     "package-lock.json": "node2",
     "package.json": "node2",
+    "pipfile": "requirements",
     "playwright.config.cjs": "playwright",
     "playwright.config.cts": "playwright",
     "playwright.config.js": "playwright",
@@ -1358,16 +1389,22 @@
     "playwright.config.ts": "playwright",
     "pnpm-lock.yaml": "pnpm",
     "poetry.lock": "lock",
+    "pom.xml": "maven",
     "postcss.config.cjs": "postcss",
     "postcss.config.js": "postcss",
     "postcss.config.mjs": "postcss",
     "project.json": "nx",
+    "pyproject.toml": "requirements",
+    "pytest.ini": "pytest",
+    "rakefile": "gem",
     "readme": "readme",
     "readme.md": "readme",
     "readme.txt": "readme",
     "renovate.json": "renovate",
     "renovate.json5": "renovate",
     "renovate.jsonc": "renovate",
+    "requirements-dev.txt": "requirements",
+    "requirements.txt": "requirements",
     "robots.txt": "robot",
     "rollup.config.js": "rollup",
     "rollup.config.mjs": "rollup",
@@ -1385,9 +1422,12 @@
     "schema.prisma": "prisma",
     "serverless.yaml": "aws",
     "serverless.yml": "aws",
+    "settings.gradle": "gradle",
+    "settings.gradle.kts": "gradle",
     "stylelint.config.js": "stylelint",
     "tailwind.config.js": "tailwind",
     "tailwind.config.ts": "tailwind",
+    "tox.ini": "pytest",
     "tsconfig.json": "tsconfig",
     "turbo.json": "turbo",
     "urls.py": "router",
@@ -1765,6 +1805,7 @@
     "dockerfile": "docker",
     "elixir": "elixir",
     "go": "go",
+    "gradle": "gradle",
     "graphql": "gql",
     "haskell": "haskell",
     "html": "html",
@@ -1786,6 +1827,7 @@
     "mdx": "mdx",
     "perl": "perl",
     "php": "php",
+    "pip-requirements": "requirements",
     "powershell": "powershell",
     "prisma": "prisma",
     "proto": "proto",

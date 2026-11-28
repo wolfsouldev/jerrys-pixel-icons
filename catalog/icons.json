@@ -1981,6 +1981,119 @@
         "neovim",
         "media-langs"
       ]
+    },
+    {
+      "id": "pytest",
+      "names": [
+        "pytest.ini",
+        "conftest.py",
+        "tox.ini"
+      ],
+      "label": "pytest",
+      "tags": [
+        "python",
+        "testing",
+        "tox",
+        "media-langs"
+      ]
+    },
+    {
+      "id": "composer",
+      "names": [
+        "composer.json"
+      ],
+      "label": "Composer",
+      "tags": [
+        "php",
+        "package",
+        "media-langs"
+      ]
+    },
+    {
+      "id": "gem",
+      "extensions": [
+        "gemspec"
+      ],
+      "names": [
+        "gemfile",
+        "rakefile"
+      ],
+      "label": "Ruby gem",
+      "tags": [
+        "ruby",
+        "bundler",
+        "rake",
+        "media-langs"
+      ]
+    },
+    {
+      "id": "cargo",
+      "names": [
+        "cargo.toml"
+      ],
+      "label": "Cargo",
+      "tags": [
+        "rust",
+        "crate",
+        "package",
+        "media-langs"
+      ]
+    },
+    {
+      "id": "gradle",
+      "extensions": [
+        "gradle"
+      ],
+      "names": [
+        "build.gradle",
+        "settings.gradle",
+        "build.gradle.kts",
+        "settings.gradle.kts",
+        "gradle.properties"
+      ],
+      "languageIds": [
+        "gradle"
+      ],
+      "label": "Gradle",
+      "tags": [
+        "java",
+        "kotlin",
+        "android",
+        "build",
+        "media-langs"
+      ]
+    },
+    {
+      "id": "maven",
+      "names": [
+        "pom.xml"
+      ],
+      "label": "Maven",
+      "tags": [
+        "java",
+        "build",
+        "pom",
+        "media-langs"
+      ]
+    },
+    {
+      "id": "requirements",
+      "names": [
+        "requirements.txt",
+        "requirements-dev.txt",
+        "pyproject.toml",
+        "pipfile"
+      ],
+      "languageIds": [
+        "pip-requirements"
+      ],
+      "label": "Dependencias Python",
+      "tags": [
+        "python",
+        "pip",
+        "pyproject",
+        "media-langs"
+      ]
     }
   ],
   "folders": [
