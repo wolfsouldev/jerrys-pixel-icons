@@ -1,6 +1,6 @@
 export const normalize = value => String(value).normalize('NFD').replace(/\p{Diacritic}/gu, '').toLowerCase();
 
-const packs = ['nestjs', 'dev-tools', 'extra-pack-1'];
+const packs = ['nestjs', 'dev-tools', 'extra-pack-1', 'essential-folders', 'tooling-ci', 'media-langs'];
 
 /** Artwork for the current colour mode: icons with pale outlines ship a "-light" variant. */
 export function iconSource(entry, open = false, light = typeof document !== 'undefined' && document.documentElement.dataset.theme === 'light') {
