@@ -1,4 +1,4 @@
-import { filterEntries, paramsFromState, stateFromParams } from './model.mjs';
+import { filterEntries, iconSource, paramsFromState, stateFromParams } from './model.mjs';
 import { iconFragment, mountStudio } from './studio.mjs';
 
 const $ = selector => document.querySelector(selector);
@@ -22,6 +22,8 @@ applyTheme(['dark', 'light'].includes(storedTheme) ? storedTheme : matchMedia('(
 $('#theme-toggle').addEventListener('click', () => {
     const theme = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
     applyTheme(theme);
+    render();
+    if (selected) { updateDetailImage(); }
     try { localStorage.setItem('jerry-gallery-theme', theme); } catch { /* Keep this session usable. */ }
 });
 
@@ -46,7 +48,7 @@ function render() {
         card.dataset.key = entry.key;
         card.setAttribute('aria-label', `Ver ${entry.label} (${entry.type === 'folder' ? 'carpeta' : 'archivo'})`);
         card.querySelector('.card-kind').textContent = entry.type === 'folder' ? 'Carpeta' : 'Archivo';
-        card.querySelector('img').src = entry.type === 'folder' && state.open ? entry.openIcon : entry.icon;
+        card.querySelector('img').src = iconSource(entry, state.open);
         card.querySelector('.card-label').textContent = entry.label;
         card.querySelector('.card-associations').textContent = summary(entry);
         card.addEventListener('click', () => openDetail(entry));
@@ -82,7 +84,7 @@ function showChips(selector, values, prefix = '') {
 }
 
 function updateDetailImage() {
-    const source = selected.type === 'folder' && selectedOpen ? selected.openIcon : selected.icon;
+    const source = iconSource(selected, selectedOpen);
     $('#detail-id').textContent = selected.type === 'folder' && selectedOpen ? selected.openId : selected.id;
     $('#detail-image').src = source;
     $('#download-icon').href = source;
