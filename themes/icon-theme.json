@@ -87,6 +87,9 @@
     "cmd_open": {
       "iconPath": "../icons/folders/cmd-open.svg"
     },
+    "codeowners": {
+      "iconPath": "../icons/files/codeowners.svg"
+    },
     "commitlint": {
       "iconPath": "../icons/files/commitlint.svg"
     },
@@ -168,6 +171,9 @@
     "decorators_open": {
       "iconPath": "../icons/folders/decorators-open.svg"
     },
+    "dependabot": {
+      "iconPath": "../icons/files/dependabot.svg"
+    },
     "devcontainer": {
       "iconPath": "../icons/files/devcontainer.svg"
     },
@@ -185,6 +191,9 @@
     },
     "docker": {
       "iconPath": "../icons/files/docker.svg"
+    },
+    "docker-compose": {
+      "iconPath": "../icons/files/docker-compose.svg"
     },
     "docker_dir": {
       "iconPath": "../icons/folders/docker.svg"
@@ -294,8 +303,14 @@
     "github": {
       "iconPath": "../icons/folders/github.svg"
     },
+    "github-actions": {
+      "iconPath": "../icons/files/github-actions.svg"
+    },
     "github_open": {
       "iconPath": "../icons/folders/github-open.svg"
+    },
+    "gitlab": {
+      "iconPath": "../icons/files/gitlab.svg"
     },
     "gitlab_dir": {
       "iconPath": "../icons/folders/gitlab.svg"
@@ -392,6 +407,9 @@
     },
     "javaclass": {
       "iconPath": "../icons/files/javaclass.svg"
+    },
+    "jenkins": {
+      "iconPath": "../icons/files/jenkins.svg"
     },
     "jest": {
       "iconPath": "../icons/files/jest.svg"
@@ -1104,6 +1122,7 @@
     ".env.test": "env",
     ".gitattributes": "git",
     ".gitignore": "git",
+    ".gitlab-ci.yml": "gitlab",
     ".gitmodules": "git",
     ".huskyrc": "husky",
     ".justfile": "just",
@@ -1126,6 +1145,8 @@
     ".vscode-test.js": "vscode",
     ".vscode-test.mjs": "vscode",
     ".vscodeignore": "vscode",
+    "action.yaml": "github-actions",
+    "action.yml": "github-actions",
     "angular.json": "angular",
     "astro.config.js": "astro",
     "astro.config.mjs": "astro",
@@ -1139,14 +1160,19 @@
     "changelog": "changelog",
     "changelog.md": "changelog",
     "changelog.txt": "changelog",
+    "codeowners": "codeowners",
     "commitlint.config.js": "commitlint",
     "commitlint.config.ts": "commitlint",
+    "compose.yaml": "docker-compose",
+    "compose.yml": "docker-compose",
     "cypress.config.js": "cypress",
     "cypress.config.ts": "cypress",
     "cypress.json": "cypress",
+    "dependabot.yaml": "dependabot",
+    "dependabot.yml": "dependabot",
     "devcontainer.json": "devcontainer",
-    "docker-compose.yaml": "docker",
-    "docker-compose.yml": "docker",
+    "docker-compose.yaml": "docker-compose",
+    "docker-compose.yml": "docker-compose",
     "dockerfile": "docker",
     "eslint.config.js": "eslint",
     "eslint.config.mjs": "eslint",
@@ -1156,6 +1182,7 @@
     "gnumakefile": "makefile",
     "go.mod": "go",
     "go.sum": "go",
+    "jenkinsfile": "jenkins",
     "jest.config.cjs": "jest",
     "jest.config.js": "jest",
     "jest.config.mjs": "jest",

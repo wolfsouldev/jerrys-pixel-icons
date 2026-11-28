@@ -353,8 +353,6 @@
       "id": "docker",
       "names": [
         "Dockerfile",
-        "docker-compose.yml",
-        "docker-compose.yaml",
         ".dockerignore"
       ],
       "label": "Docker",
@@ -1495,6 +1493,90 @@
       "tags": [
         "make",
         "build",
+        "tooling-ci"
+      ]
+    },
+    {
+      "id": "github-actions",
+      "names": [
+        "action.yml",
+        "action.yaml"
+      ],
+      "label": "GitHub Actions",
+      "tags": [
+        "ci",
+        "cd",
+        "workflow",
+        "github",
+        "tooling-ci"
+      ]
+    },
+    {
+      "id": "gitlab",
+      "names": [
+        ".gitlab-ci.yml"
+      ],
+      "label": "GitLab CI",
+      "tags": [
+        "ci",
+        "cd",
+        "pipeline",
+        "tooling-ci"
+      ]
+    },
+    {
+      "id": "jenkins",
+      "names": [
+        "jenkinsfile"
+      ],
+      "label": "Jenkins",
+      "tags": [
+        "ci",
+        "cd",
+        "pipeline",
+        "tooling-ci"
+      ]
+    },
+    {
+      "id": "dependabot",
+      "names": [
+        "dependabot.yml",
+        "dependabot.yaml"
+      ],
+      "label": "Dependabot",
+      "tags": [
+        "dependencies",
+        "updates",
+        "github",
+        "tooling-ci"
+      ]
+    },
+    {
+      "id": "codeowners",
+      "names": [
+        "codeowners"
+      ],
+      "label": "CODEOWNERS",
+      "tags": [
+        "github",
+        "owners",
+        "review",
+        "tooling-ci"
+      ]
+    },
+    {
+      "id": "docker-compose",
+      "names": [
+        "compose.yml",
+        "compose.yaml",
+        "docker-compose.yml",
+        "docker-compose.yaml"
+      ],
+      "label": "Docker Compose",
+      "tags": [
+        "docker",
+        "containers",
+        "compose",
         "tooling-ci"
       ]
     }
