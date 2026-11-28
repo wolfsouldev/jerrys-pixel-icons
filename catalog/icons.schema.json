@@ -27,6 +27,7 @@
         "properties": {
           "id": { "$ref": "#/$defs/id" },
           "icon": { "$ref": "#/$defs/icon" },
+          "lightIcon": { "$ref": "#/$defs/icon" },
           "label": { "type": "string", "pattern": "\\S" },
           "tags": { "$ref": "#/$defs/tags" },
           "extensions": { "$ref": "#/$defs/aliases" },
@@ -45,6 +46,7 @@
         "properties": {
           "id": { "$ref": "#/$defs/id" },
           "icon": { "$ref": "#/$defs/icon" },
+          "lightIcon": { "$ref": "#/$defs/icon" },
           "expandedId": { "$ref": "#/$defs/id" },
           "label": { "type": "string", "pattern": "\\S" },
           "tags": { "$ref": "#/$defs/tags" },
