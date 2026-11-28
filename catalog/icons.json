@@ -1723,6 +1723,162 @@
         "compiled",
         "essential-folders"
       ]
+    },
+    {
+      "id": "modules",
+      "names": [
+        "modules",
+        "module"
+      ],
+      "label": "Módulos",
+      "tags": [
+        "modules",
+        "nest",
+        "packages",
+        "essential-folders"
+      ]
+    },
+    {
+      "id": "features",
+      "names": [
+        "features",
+        "feature"
+      ],
+      "label": "Funcionalidades",
+      "tags": [
+        "features",
+        "feature",
+        "domain",
+        "essential-folders"
+      ]
+    },
+    {
+      "id": "domain",
+      "names": [
+        "domain",
+        "domains"
+      ],
+      "label": "Dominio",
+      "tags": [
+        "domain",
+        "ddd",
+        "business",
+        "essential-folders"
+      ]
+    },
+    {
+      "id": "shared",
+      "names": [
+        "shared",
+        "common",
+        "core"
+      ],
+      "label": "Compartido / núcleo",
+      "tags": [
+        "shared",
+        "common",
+        "core",
+        "essential-folders"
+      ]
+    },
+    {
+      "id": "interfaces",
+      "names": [
+        "interfaces",
+        "interface"
+      ],
+      "label": "Interfaces",
+      "tags": [
+        "interfaces",
+        "contracts",
+        "types",
+        "essential-folders"
+      ]
+    },
+    {
+      "id": "guards",
+      "names": [
+        "guards",
+        "guard"
+      ],
+      "label": "Guards",
+      "tags": [
+        "guards",
+        "nest",
+        "security",
+        "essential-folders"
+      ]
+    },
+    {
+      "id": "decorators",
+      "names": [
+        "decorators",
+        "decorator"
+      ],
+      "label": "Decoradores",
+      "tags": [
+        "decorators",
+        "annotations",
+        "nest",
+        "essential-folders"
+      ]
+    },
+    {
+      "id": "pipes",
+      "names": [
+        "pipes",
+        "pipe"
+      ],
+      "label": "Pipes",
+      "tags": [
+        "pipes",
+        "nest",
+        "transform",
+        "essential-folders"
+      ]
+    },
+    {
+      "id": "auth",
+      "names": [
+        "auth",
+        "authentication",
+        "authorization"
+      ],
+      "label": "Autenticación",
+      "tags": [
+        "auth",
+        "login",
+        "security",
+        "essential-folders"
+      ]
+    },
+    {
+      "id": "plugins",
+      "names": [
+        "plugins",
+        "plugin"
+      ],
+      "label": "Plugins",
+      "tags": [
+        "plugins",
+        "extensions",
+        "addons",
+        "essential-folders"
+      ]
+    },
+    {
+      "id": "templates",
+      "names": [
+        "templates",
+        "template"
+      ],
+      "label": "Plantillas",
+      "tags": [
+        "templates",
+        "layouts",
+        "scaffold",
+        "essential-folders"
+      ]
     }
   ]
 }

@@ -33,6 +33,12 @@
     "aud": {
       "iconPath": "../icons/files/mp3.svg"
     },
+    "auth": {
+      "iconPath": "../icons/folders/auth.svg"
+    },
+    "auth_open": {
+      "iconPath": "../icons/folders/auth-open.svg"
+    },
     "bat": {
       "iconPath": "../icons/files/bat.svg"
     },
@@ -123,6 +129,12 @@
     "debug_open": {
       "iconPath": "../icons/folders/debug-open.svg"
     },
+    "decorators": {
+      "iconPath": "../icons/folders/decorators.svg"
+    },
+    "decorators_open": {
+      "iconPath": "../icons/folders/decorators-open.svg"
+    },
     "devcontainer": {
       "iconPath": "../icons/files/devcontainer.svg"
     },
@@ -149,6 +161,12 @@
     },
     "docx": {
       "iconPath": "../icons/files/docx.svg"
+    },
+    "domain": {
+      "iconPath": "../icons/folders/domain.svg"
+    },
+    "domain_open": {
+      "iconPath": "../icons/folders/domain-open.svg"
     },
     "dto": {
       "iconPath": "../icons/folders/dto.svg"
@@ -195,6 +213,12 @@
     "favicon": {
       "iconPath": "../icons/files/favicon.svg"
     },
+    "features": {
+      "iconPath": "../icons/folders/features.svg"
+    },
+    "features_open": {
+      "iconPath": "../icons/folders/features-open.svg"
+    },
     "font": {
       "iconPath": "../icons/files/font.svg"
     },
@@ -218,6 +242,12 @@
     },
     "gql": {
       "iconPath": "../icons/files/gql.svg"
+    },
+    "guards": {
+      "iconPath": "../icons/folders/guards.svg"
+    },
+    "guards_open": {
+      "iconPath": "../icons/folders/guards-open.svg"
     },
     "h": {
       "iconPath": "../icons/files/h.svg"
@@ -263,6 +293,12 @@
     },
     "ini": {
       "iconPath": "../icons/files/ini.svg"
+    },
+    "interfaces": {
+      "iconPath": "../icons/folders/interfaces.svg"
+    },
+    "interfaces_open": {
+      "iconPath": "../icons/folders/interfaces-open.svg"
     },
     "java": {
       "iconPath": "../icons/files/java.svg"
@@ -332,6 +368,12 @@
     },
     "models_open": {
       "iconPath": "../icons/folders/models-open.svg"
+    },
+    "modules": {
+      "iconPath": "../icons/folders/modules.svg"
+    },
+    "modules_open": {
+      "iconPath": "../icons/folders/modules-open.svg"
     },
     "nest": {
       "iconPath": "../icons/files/nest.svg"
@@ -414,8 +456,20 @@
     "php": {
       "iconPath": "../icons/files/php.svg"
     },
+    "pipes": {
+      "iconPath": "../icons/folders/pipes.svg"
+    },
+    "pipes_open": {
+      "iconPath": "../icons/folders/pipes-open.svg"
+    },
     "playwright": {
       "iconPath": "../icons/files/playwright.svg"
+    },
+    "plugins": {
+      "iconPath": "../icons/folders/plugins.svg"
+    },
+    "plugins_open": {
+      "iconPath": "../icons/folders/plugins-open.svg"
     },
     "pnpm": {
       "iconPath": "../icons/files/pnpm.svg"
@@ -510,6 +564,12 @@
     "services_open": {
       "iconPath": "../icons/folders/services-open.svg"
     },
+    "shared": {
+      "iconPath": "../icons/folders/shared.svg"
+    },
+    "shared_open": {
+      "iconPath": "../icons/folders/shared-open.svg"
+    },
     "shell": {
       "iconPath": "../icons/files/shell.svg"
     },
@@ -545,6 +605,12 @@
     },
     "tailwind": {
       "iconPath": "../icons/files/tailwind.svg"
+    },
+    "templates": {
+      "iconPath": "../icons/folders/templates.svg"
+    },
+    "templates_open": {
+      "iconPath": "../icons/folders/templates-open.svg"
     },
     "terraform": {
       "iconPath": "../icons/files/terraform.svg"
@@ -945,11 +1011,15 @@
     "admins": "user",
     "api": "api",
     "assets": "assets",
+    "auth": "auth",
+    "authentication": "auth",
+    "authorization": "auth",
     "bin": "bin",
     "build": "dist",
     "client": "user",
     "clients": "user",
     "cmd": "cmd",
+    "common": "shared",
     "components": "components",
     "config": "config_folder",
     "constant": "constants",
@@ -957,12 +1027,17 @@
     "content": "content",
     "contents": "content",
     "controllers": "controller",
+    "core": "shared",
     "cypress": "test",
     "data": "data",
     "db": "db",
     "debug": "debug",
+    "decorator": "decorators",
+    "decorators": "decorators",
     "dist": "dist",
     "docs": "docs",
+    "domain": "domain",
+    "domains": "domain",
     "dto": "dto",
     "dtos": "dto",
     "endpoint": "endpoint",
@@ -974,13 +1049,19 @@
     "env": "env_folder",
     "example": "examples",
     "examples": "examples",
+    "feature": "features",
+    "features": "features",
     "form": "form",
     "forms": "form",
+    "guard": "guards",
+    "guards": "guards",
     "helper": "helper",
     "helpers": "helper",
     "hooks": "hooks",
     "i18n": "i18n",
     "icons": "icons",
+    "interface": "interfaces",
+    "interfaces": "interfaces",
     "layout": "layouts",
     "layouts": "layouts",
     "lib": "lib",
@@ -989,10 +1070,16 @@
     "middleware": "middleware",
     "middlewares": "middleware",
     "models": "models",
+    "module": "modules",
+    "modules": "modules",
     "node_modules": "node_modules",
     "obj": "bin",
     "out": "dist",
     "pages": "pages",
+    "pipe": "pipes",
+    "pipes": "pipes",
+    "plugin": "plugins",
+    "plugins": "plugins",
     "profile": "user",
     "profiles": "user",
     "properties": "properties",
@@ -1003,12 +1090,15 @@
     "routes": "routes",
     "scripts": "scripts",
     "services": "services",
+    "shared": "shared",
     "spec": "test",
     "src": "src",
     "static": "assets",
     "store": "store",
     "style": "styles",
     "styles": "styles",
+    "template": "templates",
+    "templates": "templates",
     "tests": "test",
     "themes": "themes",
     "types": "types",
@@ -1031,11 +1121,15 @@
     "admins": "user_open",
     "api": "api_open",
     "assets": "assets_open",
+    "auth": "auth_open",
+    "authentication": "auth_open",
+    "authorization": "auth_open",
     "bin": "bin_open",
     "build": "dist_open",
     "client": "user_open",
     "clients": "user_open",
     "cmd": "cmd_open",
+    "common": "shared_open",
     "components": "components_open",
     "config": "config_folder_open",
     "constant": "constants_open",
@@ -1043,12 +1137,17 @@
     "content": "content_open",
     "contents": "content_open",
     "controllers": "controller_open",
+    "core": "shared_open",
     "cypress": "test_open",
     "data": "data_open",
     "db": "db_open",
     "debug": "debug_open",
+    "decorator": "decorators_open",
+    "decorators": "decorators_open",
     "dist": "dist_open",
     "docs": "docs_open",
+    "domain": "domain_open",
+    "domains": "domain_open",
     "dto": "dto_open",
     "dtos": "dto_open",
     "endpoint": "endpoint_open",
@@ -1060,13 +1159,19 @@
     "env": "env_folder_open",
     "example": "examples_open",
     "examples": "examples_open",
+    "feature": "features_open",
+    "features": "features_open",
     "form": "form_open",
     "forms": "form_open",
+    "guard": "guards_open",
+    "guards": "guards_open",
     "helper": "helper_open",
     "helpers": "helper_open",
     "hooks": "hooks_open",
     "i18n": "i18n_open",
     "icons": "icons_open",
+    "interface": "interfaces_open",
+    "interfaces": "interfaces_open",
     "layout": "layouts_open",
     "layouts": "layouts_open",
     "lib": "lib_open",
@@ -1075,10 +1180,16 @@
     "middleware": "middleware_open",
     "middlewares": "middleware_open",
     "models": "models_open",
+    "module": "modules_open",
+    "modules": "modules_open",
     "node_modules": "node_modules_open",
     "obj": "bin_open",
     "out": "dist_open",
     "pages": "pages_open",
+    "pipe": "pipes_open",
+    "pipes": "pipes_open",
+    "plugin": "plugins_open",
+    "plugins": "plugins_open",
     "profile": "user_open",
     "profiles": "user_open",
     "properties": "properties_open",
@@ -1089,12 +1200,15 @@
     "routes": "routes_open",
     "scripts": "scripts_open",
     "services": "services_open",
+    "shared": "shared_open",
     "spec": "test_open",
     "src": "src_open",
     "static": "assets_open",
     "store": "store_open",
     "style": "styles_open",
     "styles": "styles_open",
+    "template": "templates_open",
+    "templates": "templates_open",
     "tests": "test_open",
     "themes": "themes_open",
     "types": "types_open",
