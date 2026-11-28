@@ -133,6 +133,7 @@ test('captures light, dark and collection previews', async ({ page }, testInfo) 
 });
 
 test('the extra pack is searchable, displays original SVGs and exposes its credits', async ({ page }) => {
+    await page.addInitScript(() => localStorage.setItem('jerry-gallery-theme', 'dark'));
     await page.goto('/');
     await page.getByRole('searchbox').fill('extra-pack-1');
     await expect(page.locator('.icon-card')).toHaveCount(10);
