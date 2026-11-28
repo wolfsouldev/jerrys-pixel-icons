@@ -20,7 +20,10 @@
         "astro.config.js",
         "astro.config.mjs"
       ],
-      "label": "Astro"
+      "label": "Astro",
+      "languageIds": [
+        "astro"
+      ]
     },
     {
       "id": "js",
@@ -29,7 +32,10 @@
         "mjs",
         "cjs"
       ],
-      "label": "JavaScript"
+      "label": "JavaScript",
+      "languageIds": [
+        "javascript"
+      ]
     },
     {
       "id": "ts",
@@ -38,7 +44,10 @@
         "mts",
         "cts"
       ],
-      "label": "TypeScript"
+      "label": "TypeScript",
+      "languageIds": [
+        "typescript"
+      ]
     },
     {
       "id": "tsconfig",
@@ -53,14 +62,20 @@
         "html",
         "htm"
       ],
-      "label": "HTML"
+      "label": "HTML",
+      "languageIds": [
+        "html"
+      ]
     },
     {
       "id": "css",
       "extensions": [
         "css"
       ],
-      "label": "CSS"
+      "label": "CSS",
+      "languageIds": [
+        "css"
+      ]
     },
     {
       "id": "sass",
@@ -68,14 +83,21 @@
         "scss",
         "sass"
       ],
-      "label": "Sass"
+      "label": "Sass",
+      "languageIds": [
+        "scss",
+        "sass"
+      ]
     },
     {
       "id": "less",
       "extensions": [
         "less"
       ],
-      "label": "Less"
+      "label": "Less",
+      "languageIds": [
+        "less"
+      ]
     },
     {
       "id": "json",
@@ -83,7 +105,11 @@
         "json",
         "jsonc"
       ],
-      "label": "JSON"
+      "label": "JSON",
+      "languageIds": [
+        "json",
+        "jsonc"
+      ]
     },
     {
       "id": "md",
@@ -91,7 +117,10 @@
         "md",
         "markdown"
       ],
-      "label": "Markdown"
+      "label": "Markdown",
+      "languageIds": [
+        "markdown"
+      ]
     },
     {
       "id": "py",
@@ -100,14 +129,20 @@
         "pyw",
         "pyi"
       ],
-      "label": "Python"
+      "label": "Python",
+      "languageIds": [
+        "python"
+      ]
     },
     {
       "id": "java",
       "extensions": [
         "java"
       ],
-      "label": "Java"
+      "label": "Java",
+      "languageIds": [
+        "java"
+      ]
     },
     {
       "id": "javaclass",
@@ -123,21 +158,30 @@
         "cxx",
         "cc"
       ],
-      "label": "C++"
+      "label": "C++",
+      "languageIds": [
+        "cpp"
+      ]
     },
     {
       "id": "c",
       "extensions": [
         "c"
       ],
-      "label": "C"
+      "label": "C",
+      "languageIds": [
+        "c"
+      ]
     },
     {
       "id": "cs",
       "extensions": [
         "cs"
       ],
-      "label": "C#"
+      "label": "C#",
+      "languageIds": [
+        "csharp"
+      ]
     },
     {
       "id": "h",
@@ -151,7 +195,10 @@
       "extensions": [
         "php"
       ],
-      "label": "PHP"
+      "label": "PHP",
+      "languageIds": [
+        "php"
+      ]
     },
     {
       "id": "go",
@@ -165,6 +212,9 @@
       "label": "Go",
       "tags": [
         "golang"
+      ],
+      "languageIds": [
+        "go"
       ]
     },
     {
@@ -172,14 +222,20 @@
       "extensions": [
         "rs"
       ],
-      "label": "Rust"
+      "label": "Rust",
+      "languageIds": [
+        "rust"
+      ]
     },
     {
       "id": "swift",
       "extensions": [
         "swift"
       ],
-      "label": "Swift"
+      "label": "Swift",
+      "languageIds": [
+        "swift"
+      ]
     },
     {
       "id": "kotlin",
@@ -187,28 +243,40 @@
         "kt",
         "kts"
       ],
-      "label": "Kotlin"
+      "label": "Kotlin",
+      "languageIds": [
+        "kotlin"
+      ]
     },
     {
       "id": "dart",
       "extensions": [
         "dart"
       ],
-      "label": "Dart"
+      "label": "Dart",
+      "languageIds": [
+        "dart"
+      ]
     },
     {
       "id": "vue",
       "extensions": [
         "vue"
       ],
-      "label": "Vue"
+      "label": "Vue",
+      "languageIds": [
+        "vue"
+      ]
     },
     {
       "id": "svelte",
       "extensions": [
         "svelte"
       ],
-      "label": "Svelte"
+      "label": "Svelte",
+      "languageIds": [
+        "svelte"
+      ]
     },
     {
       "id": "jsx",
@@ -219,6 +287,9 @@
       "tags": [
         "react",
         "javascript"
+      ],
+      "languageIds": [
+        "javascriptreact"
       ]
     },
     {
@@ -230,6 +301,9 @@
       "tags": [
         "react",
         "typescript"
+      ],
+      "languageIds": [
+        "typescriptreact"
       ]
     },
     {
@@ -238,7 +312,10 @@
         "xml",
         "targets"
       ],
-      "label": "XML"
+      "label": "XML",
+      "languageIds": [
+        "xml"
+      ]
     },
     {
       "id": "yaml",
@@ -246,21 +323,30 @@
         "yaml",
         "yml"
       ],
-      "label": "YAML"
+      "label": "YAML",
+      "languageIds": [
+        "yaml"
+      ]
     },
     {
       "id": "toml",
       "extensions": [
         "toml"
       ],
-      "label": "TOML"
+      "label": "TOML",
+      "languageIds": [
+        "toml"
+      ]
     },
     {
       "id": "sql",
       "extensions": [
         "sql"
       ],
-      "label": "SQL"
+      "label": "SQL",
+      "languageIds": [
+        "sql"
+      ]
     },
     {
       "id": "docker",
@@ -270,7 +356,10 @@
         "docker-compose.yaml",
         ".dockerignore"
       ],
-      "label": "Docker"
+      "label": "Docker",
+      "languageIds": [
+        "dockerfile"
+      ]
     },
     {
       "id": "git",
@@ -347,7 +436,10 @@
         "ps1",
         "psm1"
       ],
-      "label": "PowerShell"
+      "label": "PowerShell",
+      "languageIds": [
+        "powershell"
+      ]
     },
     {
       "id": "shell",
@@ -361,6 +453,9 @@
       "tags": [
         "terminal",
         "bash"
+      ],
+      "languageIds": [
+        "shellscript"
       ]
     },
     {
@@ -369,21 +464,30 @@
         "bat",
         "cmd"
       ],
-      "label": "Batch"
+      "label": "Batch",
+      "languageIds": [
+        "bat"
+      ]
     },
     {
       "id": "lua",
       "extensions": [
         "lua"
       ],
-      "label": "Lua"
+      "label": "Lua",
+      "languageIds": [
+        "lua"
+      ]
     },
     {
       "id": "r",
       "extensions": [
         "r"
       ],
-      "label": "R"
+      "label": "R",
+      "languageIds": [
+        "r"
+      ]
     },
     {
       "id": "scala",
@@ -391,7 +495,10 @@
         "scala",
         "sc"
       ],
-      "label": "Scala"
+      "label": "Scala",
+      "languageIds": [
+        "scala"
+      ]
     },
     {
       "id": "prisma",
@@ -401,7 +508,10 @@
       "names": [
         "schema.prisma"
       ],
-      "label": "Prisma"
+      "label": "Prisma",
+      "languageIds": [
+        "prisma"
+      ]
     },
     {
       "id": "vite",
@@ -645,6 +755,9 @@
       "label": "GraphQL",
       "tags": [
         "graphql"
+      ],
+      "languageIds": [
+        "graphql"
       ]
     },
     {
@@ -801,7 +914,10 @@
         "zig",
         "zon"
       ],
-      "label": "Zig"
+      "label": "Zig",
+      "languageIds": [
+        "zig"
+      ]
     },
     {
       "id": "vsix",
@@ -815,7 +931,10 @@
       "extensions": [
         "http"
       ],
-      "label": "HTTP"
+      "label": "HTTP",
+      "languageIds": [
+        "http"
+      ]
     },
     {
       "id": "vs",
@@ -852,7 +971,10 @@
       "extensions": [
         "rb"
       ],
-      "label": "Ruby"
+      "label": "Ruby",
+      "languageIds": [
+        "ruby"
+      ]
     },
     {
       "id": "pptx",
@@ -866,7 +988,10 @@
       "extensions": [
         "ini"
       ],
-      "label": "INI"
+      "label": "INI",
+      "languageIds": [
+        "ini"
+      ]
     },
     {
       "id": "razor",
@@ -874,7 +999,11 @@
         "razor",
         "cshtml"
       ],
-      "label": "Razor"
+      "label": "Razor",
+      "languageIds": [
+        "razor",
+        "aspnetcorerazor"
+      ]
     },
     {
       "id": "ase",
@@ -1067,6 +1196,9 @@
       ],
       "names": [
         ".terraform.lock.hcl"
+      ],
+      "languageIds": [
+        "terraform"
       ]
     },
     {
