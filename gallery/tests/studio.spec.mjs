@@ -92,3 +92,33 @@ test('NestJS is available in both selectors and Python remains available', async
     await page.getByRole('button', { name: 'Limpiar búsqueda y filtros' }).click();
     await expect(page.getByLabel('Paquete', { exact: true })).toHaveValue('all');
 });
+
+test('the new packs are filterable and listed in the history', async ({ page }) => {
+    await page.goto('/#news');
+    const history = page.locator('#news-list .news-history');
+    await history.locator('summary').click();
+    for (const title of ['Carpetas esenciales', 'Herramientas y CI', 'Lenguajes y medios', 'Listos para el tema claro']) {
+        await expect(history.getByText(title, { exact: true })).toBeVisible();
+    }
+    await page.goto('/#studio');
+    const project = page.getByLabel('Proyecto', { exact: true });
+    await project.selectOption('tooling');
+    await expect(page.locator('#sample-tree').getByText('jest.config.ts', { exact: true })).toBeVisible();
+    await project.selectOption('media');
+    await expect(page.locator('#sample-tree').getByText('schema.proto', { exact: true })).toBeVisible();
+    await page.getByLabel('Paquete', { exact: true }).selectOption('tooling-ci');
+    await expect(page).toHaveURL(/pack=tooling-ci/);
+    expect(await page.locator('.icon-card').count()).toBeGreaterThan(20);
+});
+
+test('light mode swaps pale-outline icons for their light artwork and back', async ({ page }) => {
+    await page.addInitScript(() => localStorage.setItem('jerry-gallery-theme', 'light'));
+    await page.goto('/#studio');
+    await page.locator('#lookup-path').fill('config.yaml');
+    await page.locator('#lookup').evaluate(form => form.requestSubmit());
+    await expect(page.locator('#lookup-image')).toHaveAttribute('src', /icons\/files\/yaml-light\.svg$/);
+    await expect(page.locator('#sample-tree img').first()).toBeVisible();
+    await page.locator('#theme-toggle').click();
+    await expect(page.locator('html')).toHaveAttribute('data-theme', 'dark');
+    await expect(page.locator('#lookup-image')).toHaveAttribute('src', /icons\/files\/yaml\.svg$/);
+});
