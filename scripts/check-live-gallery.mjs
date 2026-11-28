@@ -4,7 +4,7 @@ import { resolve } from 'node:path';
 import { setTimeout as sleep } from 'node:timers/promises';
 import { parseArgs } from 'node:util';
 import { fileURLToPath } from 'node:url';
-import { buildGalleryData, gallerySources } from './build-gallery.mjs';
+import { buildGalleryData, galleryAssetPaths, gallerySources } from './build-gallery.mjs';
 import { projectRoot } from './validate-theme.mjs';
 
 export function normalizeGalleryUrl(value) {
@@ -31,7 +31,7 @@ export function expectedGalleryFiles(root = projectRoot) {
     files.set('assets/logo.png', readFileSync(resolve(root, 'assets/logo.png')));
     files.set('LICENSE.txt', readFileSync(resolve(root, 'LICENSE')));
     files.set('ICON_NOTICES.txt', readFileSync(resolve(root, 'ICON_NOTICES.txt')));
-    for (const path of new Set(data.entries.flatMap(entry => [entry.icon, entry.openIcon].filter(Boolean)))) {
+    for (const path of galleryAssetPaths(data)) {
         files.set(path, readFileSync(resolve(root, path)));
     }
     return { files, entries: data.entries.length, assets: data.assetCount };

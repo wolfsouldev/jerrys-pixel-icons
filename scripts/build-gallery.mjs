@@ -6,6 +6,10 @@ import { projectRoot, validateTheme } from './validate-theme.mjs';
 
 export const gallerySources = ['index.html', 'styles.css', 'app.mjs', 'model.mjs', 'studio.mjs'];
 
+/** Every SVG the gallery publishes: closed, open and light artwork of each entry. */
+export const galleryAssetPaths = data => new Set(data.entries.flatMap(entry =>
+    [entry.icon, entry.openIcon, entry.lightIcon, entry.lightOpenIcon].filter(Boolean)));
+
 export function buildGalleryData(catalog, manifest) {
     const theme = buildTheme(catalog);
     const entries = [];
@@ -20,6 +24,9 @@ export function buildGalleryData(catalog, manifest) {
                 icon: iconPath(entry.id),
                 ...(type === 'folder' ? { openIcon: iconPath(entry.expandedId ?? `${entry.id}_open`),
                     openId: entry.expandedId ?? `${entry.id}_open` } : {}),
+                ...(entry.lightIcon ? { lightIcon: iconPath(`${entry.id}_light`) } : {}),
+                ...(type === 'folder' && entry.lightIcon ?
+                    { lightOpenIcon: iconPath(`${entry.expandedId ?? `${entry.id}_open`}_light`) } : {}),
                 names: [...(entry.names ?? [])],
                 extensions: [...(entry.extensions ?? [])],
                 tags: [...(entry.tags ?? [])],
@@ -61,7 +68,7 @@ export function buildGallery(root = projectRoot) {
     copy('assets/logo.png', 'assets/logo.png');
     copy('LICENSE', 'LICENSE.txt');
     copy('ICON_NOTICES.txt');
-    for (const path of new Set(data.entries.flatMap(entry => [entry.icon, entry.openIcon].filter(Boolean)))) {
+    for (const path of galleryAssetPaths(data)) {
         copy(path);
     }
     writeFileSync(resolve(output, 'data.json'), `${JSON.stringify(data, null, 2)}\n`);
