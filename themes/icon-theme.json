@@ -3,6 +3,9 @@
     "_file": {
       "iconPath": "../icons/files/txt.svg"
     },
+    "_file_light": {
+      "iconPath": "../icons/files/txt-light.svg"
+    },
     "_folder": {
       "iconPath": "../icons/folders/folder.svg"
     },
@@ -30,6 +33,9 @@
     "astro": {
       "iconPath": "../icons/files/astro.svg"
     },
+    "astro_light": {
+      "iconPath": "../icons/files/astro-light.svg"
+    },
     "aud": {
       "iconPath": "../icons/files/mp3.svg"
     },
@@ -42,14 +48,23 @@
     "auth": {
       "iconPath": "../icons/folders/auth.svg"
     },
+    "auth_light": {
+      "iconPath": "../icons/folders/auth-light.svg"
+    },
     "auth_open": {
       "iconPath": "../icons/folders/auth-open.svg"
+    },
+    "auth_open_light": {
+      "iconPath": "../icons/folders/auth-light-open.svg"
     },
     "aws": {
       "iconPath": "../icons/files/aws.svg"
     },
     "babel": {
       "iconPath": "../icons/files/babel.svg"
+    },
+    "babel_light": {
+      "iconPath": "../icons/files/babel-light.svg"
     },
     "bat": {
       "iconPath": "../icons/files/bat.svg"
@@ -75,14 +90,26 @@
     "cache": {
       "iconPath": "../icons/folders/cache.svg"
     },
+    "cache_light": {
+      "iconPath": "../icons/folders/cache-light.svg"
+    },
     "cache_open": {
       "iconPath": "../icons/folders/cache-open.svg"
+    },
+    "cache_open_light": {
+      "iconPath": "../icons/folders/cache-light-open.svg"
     },
     "cargo": {
       "iconPath": "../icons/files/cargo.svg"
     },
+    "cargo_light": {
+      "iconPath": "../icons/files/cargo-light.svg"
+    },
     "cert": {
       "iconPath": "../icons/files/cert.svg"
+    },
+    "cert_light": {
+      "iconPath": "../icons/files/cert-light.svg"
     },
     "changelog": {
       "iconPath": "../icons/files/changelog.svg"
@@ -95,6 +122,9 @@
     },
     "clojure": {
       "iconPath": "../icons/files/clojure.svg"
+    },
+    "clojure_light": {
+      "iconPath": "../icons/files/clojure-light.svg"
     },
     "cmd": {
       "iconPath": "../icons/folders/cmd.svg"
@@ -162,8 +192,14 @@
     "csv": {
       "iconPath": "../icons/files/csv.svg"
     },
+    "csv_light": {
+      "iconPath": "../icons/files/csv-light.svg"
+    },
     "cypress": {
       "iconPath": "../icons/files/cypress.svg"
+    },
+    "cypress_light": {
+      "iconPath": "../icons/files/cypress-light.svg"
     },
     "dart": {
       "iconPath": "../icons/files/dart.svg"
@@ -246,6 +282,9 @@
     "editorconfig": {
       "iconPath": "../icons/files/editorconfig.svg"
     },
+    "editorconfig_light": {
+      "iconPath": "../icons/files/editorconfig-light.svg"
+    },
     "elixir": {
       "iconPath": "../icons/files/elixir.svg"
     },
@@ -276,17 +315,29 @@
     "env_folder_open": {
       "iconPath": "../icons/folders/env-open.svg"
     },
+    "env_light": {
+      "iconPath": "../icons/files/env-light.svg"
+    },
     "eslint": {
       "iconPath": "../icons/files/eslint.svg"
     },
     "examples": {
       "iconPath": "../icons/folders/examples.svg"
     },
+    "examples_light": {
+      "iconPath": "../icons/folders/examples-light.svg"
+    },
     "examples_open": {
       "iconPath": "../icons/folders/examples-open.svg"
     },
+    "examples_open_light": {
+      "iconPath": "../icons/folders/examples-light-open.svg"
+    },
     "favicon": {
       "iconPath": "../icons/files/favicon.svg"
+    },
+    "favicon_light": {
+      "iconPath": "../icons/files/favicon-light.svg"
     },
     "features": {
       "iconPath": "../icons/folders/features.svg"
@@ -296,6 +347,9 @@
     },
     "firebase": {
       "iconPath": "../icons/files/firebase.svg"
+    },
+    "firebase_light": {
+      "iconPath": "../icons/files/firebase-light.svg"
     },
     "fixtures": {
       "iconPath": "../icons/folders/fixtures.svg"
@@ -323,6 +377,9 @@
     },
     "gif": {
       "iconPath": "../icons/files/gif.svg"
+    },
+    "gif_light": {
+      "iconPath": "../icons/files/gif-light.svg"
     },
     "git": {
       "iconPath": "../icons/files/git.svg"
@@ -354,8 +411,14 @@
     "glb": {
       "iconPath": "../icons/files/glb.svg"
     },
+    "glb_light": {
+      "iconPath": "../icons/files/glb-light.svg"
+    },
     "go": {
       "iconPath": "../icons/files/go.svg"
+    },
+    "go_light": {
+      "iconPath": "../icons/files/go-light.svg"
     },
     "gql": {
       "iconPath": "../icons/files/gql.svg"
@@ -411,8 +474,14 @@
     "icons": {
       "iconPath": "../icons/folders/icons.svg"
     },
+    "icons_light": {
+      "iconPath": "../icons/folders/icons-light.svg"
+    },
     "icons_open": {
       "iconPath": "../icons/folders/icons-open.svg"
+    },
+    "icons_open_light": {
+      "iconPath": "../icons/folders/icons-light-open.svg"
     },
     "idea": {
       "iconPath": "../icons/folders/idea.svg"
@@ -428,6 +497,9 @@
     },
     "img": {
       "iconPath": "../icons/files/png.svg"
+    },
+    "img_light": {
+      "iconPath": "../icons/files/png-light.svg"
     },
     "infra": {
       "iconPath": "../icons/folders/infra.svg"
@@ -459,11 +531,17 @@
     "js": {
       "iconPath": "../icons/files/js.svg"
     },
+    "js_light": {
+      "iconPath": "../icons/files/js-light.svg"
+    },
     "json": {
       "iconPath": "../icons/files/json.svg"
     },
     "json5": {
       "iconPath": "../icons/files/json5.svg"
+    },
+    "json5_light": {
+      "iconPath": "../icons/files/json5-light.svg"
     },
     "jsx": {
       "iconPath": "../icons/files/jsx.svg"
@@ -513,11 +591,20 @@
     "log": {
       "iconPath": "../icons/files/log.svg"
     },
+    "log_light": {
+      "iconPath": "../icons/files/log-light.svg"
+    },
     "logs": {
       "iconPath": "../icons/folders/logs.svg"
     },
+    "logs_light": {
+      "iconPath": "../icons/folders/logs-light.svg"
+    },
     "logs_open": {
       "iconPath": "../icons/folders/logs-open.svg"
+    },
+    "logs_open_light": {
+      "iconPath": "../icons/folders/logs-light-open.svg"
     },
     "lua": {
       "iconPath": "../icons/files/lua.svg"
@@ -539,6 +626,9 @@
     },
     "mdx": {
       "iconPath": "../icons/files/mdx.svg"
+    },
+    "mdx_light": {
+      "iconPath": "../icons/files/mdx-light.svg"
     },
     "middleware": {
       "iconPath": "../icons/folders/middleware.svg"
@@ -615,11 +705,17 @@
     "nest-service": {
       "iconPath": "../icons/files/nest-service.svg"
     },
+    "nest-service_light": {
+      "iconPath": "../icons/files/nest-service-light.svg"
+    },
     "nest-strategy": {
       "iconPath": "../icons/files/nest-strategy.svg"
     },
     "netlify": {
       "iconPath": "../icons/files/netlify.svg"
+    },
+    "netlify_light": {
+      "iconPath": "../icons/files/netlify-light.svg"
     },
     "next": {
       "iconPath": "../icons/files/next.svg"
@@ -678,6 +774,9 @@
     "pdf": {
       "iconPath": "../icons/files/pdf.svg"
     },
+    "pdf_light": {
+      "iconPath": "../icons/files/pdf-light.svg"
+    },
     "perl": {
       "iconPath": "../icons/files/perl.svg"
     },
@@ -701,6 +800,9 @@
     },
     "pnpm": {
       "iconPath": "../icons/files/pnpm.svg"
+    },
+    "pnpm_light": {
+      "iconPath": "../icons/files/pnpm-light.svg"
     },
     "postcss": {
       "iconPath": "../icons/files/postcss.svg"
@@ -737,6 +839,9 @@
     },
     "pytest": {
       "iconPath": "../icons/files/pytest.svg"
+    },
+    "pytest_light": {
+      "iconPath": "../icons/files/pytest-light.svg"
     },
     "r": {
       "iconPath": "../icons/files/r.svg"
@@ -837,8 +942,14 @@
     "store": {
       "iconPath": "../icons/folders/store.svg"
     },
+    "store_light": {
+      "iconPath": "../icons/folders/store-light.svg"
+    },
     "store_open": {
       "iconPath": "../icons/folders/store-open.svg"
+    },
+    "store_open_light": {
+      "iconPath": "../icons/folders/store-light-open.svg"
     },
     "storybook": {
       "iconPath": "../icons/files/storybook.svg"
@@ -894,6 +1005,9 @@
     "tex": {
       "iconPath": "../icons/files/tex.svg"
     },
+    "tex_light": {
+      "iconPath": "../icons/files/tex-light.svg"
+    },
     "themes": {
       "iconPath": "../icons/folders/themes.svg"
     },
@@ -929,6 +1043,9 @@
     },
     "txt": {
       "iconPath": "../icons/files/txt.svg"
+    },
+    "txt_light": {
+      "iconPath": "../icons/files/txt-light.svg"
     },
     "types": {
       "iconPath": "../icons/folders/types.svg"
@@ -1005,6 +1122,9 @@
     "vsix": {
       "iconPath": "../icons/files/vsix.svg"
     },
+    "vsix_light": {
+      "iconPath": "../icons/files/vsix-light.svg"
+    },
     "vue": {
       "iconPath": "../icons/files/vue.svg"
     },
@@ -1014,14 +1134,23 @@
     "webpack": {
       "iconPath": "../icons/files/webpack.svg"
     },
+    "webpack_light": {
+      "iconPath": "../icons/files/webpack-light.svg"
+    },
     "xlsx": {
       "iconPath": "../icons/files/xlsx.svg"
     },
     "xml": {
       "iconPath": "../icons/files/xml.svg"
     },
+    "xml_light": {
+      "iconPath": "../icons/files/xml-light.svg"
+    },
     "yaml": {
       "iconPath": "../icons/files/yaml.svg"
+    },
+    "yaml_light": {
+      "iconPath": "../icons/files/yaml-light.svg"
     },
     "yarn": {
       "iconPath": "../icons/files/yarn.svg"
@@ -1866,5 +1995,135 @@
     "xml": "xml",
     "yaml": "yaml",
     "zig": "zig"
+  },
+  "light": {
+    "file": "_file_light",
+    "fileExtensions": {
+      "astro": "astro_light",
+      "avif": "img_light",
+      "bib": "tex_light",
+      "bmp": "img_light",
+      "cer": "cert_light",
+      "cjs": "js_light",
+      "clj": "clojure_light",
+      "cljc": "clojure_light",
+      "cljs": "clojure_light",
+      "crt": "cert_light",
+      "csr": "cert_light",
+      "csv": "csv_light",
+      "edn": "clojure_light",
+      "fbx": "glb_light",
+      "gif": "gif_light",
+      "glb": "glb_light",
+      "gltf": "glb_light",
+      "go": "go_light",
+      "jpeg": "img_light",
+      "jpg": "img_light",
+      "js": "js_light",
+      "json5": "json5_light",
+      "key": "cert_light",
+      "log": "log_light",
+      "mdx": "mdx_light",
+      "mjs": "js_light",
+      "obj": "glb_light",
+      "pdf": "pdf_light",
+      "pem": "cert_light",
+      "pfx": "cert_light",
+      "png": "img_light",
+      "service.js": "nest-service_light",
+      "service.ts": "nest-service_light",
+      "stl": "glb_light",
+      "sty": "tex_light",
+      "targets": "xml_light",
+      "tex": "tex_light",
+      "tif": "img_light",
+      "tiff": "img_light",
+      "tsv": "csv_light",
+      "txt": "txt_light",
+      "vsix": "vsix_light",
+      "webp": "img_light",
+      "xml": "xml_light",
+      "yaml": "yaml_light",
+      "yml": "yaml_light"
+    },
+    "fileNames": {
+      ".babelrc": "babel_light",
+      ".editorconfig": "editorconfig_light",
+      ".env": "env_light",
+      ".env.development": "env_light",
+      ".env.local": "env_light",
+      ".env.production": "env_light",
+      ".env.test": "env_light",
+      ".firebaserc": "firebase_light",
+      "astro.config.js": "astro_light",
+      "astro.config.mjs": "astro_light",
+      "babel.config.cjs": "babel_light",
+      "babel.config.js": "babel_light",
+      "babel.config.json": "babel_light",
+      "cargo.toml": "cargo_light",
+      "conftest.py": "pytest_light",
+      "cypress.config.js": "cypress_light",
+      "cypress.config.ts": "cypress_light",
+      "cypress.json": "cypress_light",
+      "favicon.ico": "favicon_light",
+      "favicon.png": "favicon_light",
+      "favicon.svg": "favicon_light",
+      "firebase.json": "firebase_light",
+      "go.mod": "go_light",
+      "go.sum": "go_light",
+      "netlify.toml": "netlify_light",
+      "pnpm-lock.yaml": "pnpm_light",
+      "pytest.ini": "pytest_light",
+      "tox.ini": "pytest_light",
+      "webpack.common.js": "webpack_light",
+      "webpack.config.js": "webpack_light",
+      "webpack.config.ts": "webpack_light",
+      "webpack.dev.js": "webpack_light",
+      "webpack.prod.js": "webpack_light"
+    },
+    "languageIds": {
+      "astro": "astro_light",
+      "clojure": "clojure_light",
+      "csv": "csv_light",
+      "go": "go_light",
+      "javascript": "js_light",
+      "json5": "json5_light",
+      "latex": "tex_light",
+      "log": "log_light",
+      "mdx": "mdx_light",
+      "tex": "tex_light",
+      "xml": "xml_light",
+      "yaml": "yaml_light"
+    },
+    "folderNames": {
+      ".cache": "cache_light",
+      ".eslintcache": "cache_light",
+      ".parcel-cache": "cache_light",
+      "auth": "auth_light",
+      "authentication": "auth_light",
+      "authorization": "auth_light",
+      "cache": "cache_light",
+      "example": "examples_light",
+      "examples": "examples_light",
+      "icons": "icons_light",
+      "log": "logs_light",
+      "logs": "logs_light",
+      "store": "store_light"
+    },
+    "folderNamesExpanded": {
+      ".cache": "cache_open_light",
+      ".eslintcache": "cache_open_light",
+      ".parcel-cache": "cache_open_light",
+      "auth": "auth_open_light",
+      "authentication": "auth_open_light",
+      "authorization": "auth_open_light",
+      "cache": "cache_open_light",
+      "example": "examples_open_light",
+      "examples": "examples_open_light",
+      "icons": "icons_open_light",
+      "log": "logs_open_light",
+      "logs": "logs_open_light",
+      "store": "store_open_light"
+    }
   }
 }

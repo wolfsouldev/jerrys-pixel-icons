@@ -10,7 +10,8 @@
     {
       "id": "_file",
       "icon": "txt",
-      "label": "Archivo genérico"
+      "label": "Archivo genérico",
+      "lightIcon": "txt-light"
     },
     {
       "id": "astro",
@@ -24,7 +25,8 @@
       "label": "Astro",
       "languageIds": [
         "astro"
-      ]
+      ],
+      "lightIcon": "astro-light"
     },
     {
       "id": "js",
@@ -36,7 +38,8 @@
       "label": "JavaScript",
       "languageIds": [
         "javascript"
-      ]
+      ],
+      "lightIcon": "js-light"
     },
     {
       "id": "ts",
@@ -216,7 +219,8 @@
       ],
       "languageIds": [
         "go"
-      ]
+      ],
+      "lightIcon": "go-light"
     },
     {
       "id": "rust",
@@ -316,7 +320,8 @@
       "label": "XML",
       "languageIds": [
         "xml"
-      ]
+      ],
+      "lightIcon": "xml-light"
     },
     {
       "id": "yaml",
@@ -327,7 +332,8 @@
       "label": "YAML",
       "languageIds": [
         "yaml"
-      ]
+      ],
+      "lightIcon": "yaml-light"
     },
     {
       "id": "toml",
@@ -381,7 +387,8 @@
       "names": [
         "pnpm-lock.yaml"
       ],
-      "label": "pnpm"
+      "label": "pnpm",
+      "lightIcon": "pnpm-light"
     },
     {
       "id": "node",
@@ -399,14 +406,16 @@
       "label": "Variables de entorno",
       "tags": [
         "configuración"
-      ]
+      ],
+      "lightIcon": "env-light"
     },
     {
       "id": "txt",
       "extensions": [
         "txt"
       ],
-      "label": "Texto"
+      "label": "Texto",
+      "lightIcon": "txt-light"
     },
     {
       "id": "license",
@@ -571,7 +580,8 @@
       "tags": [
         "nestjs",
         "backend"
-      ]
+      ],
+      "lightIcon": "nest-service-light"
     },
     {
       "id": "nest-middleware",
@@ -776,7 +786,8 @@
       "tags": [
         "imagen",
         "images"
-      ]
+      ],
+      "lightIcon": "png-light"
     },
     {
       "id": "svg",
@@ -865,7 +876,8 @@
         "favicon.png",
         "favicon.svg"
       ],
-      "label": "Favicon"
+      "label": "Favicon",
+      "lightIcon": "favicon-light"
     },
     {
       "id": "robot",
@@ -934,7 +946,8 @@
       "extensions": [
         "vsix"
       ],
-      "label": "Extensión VS Code"
+      "label": "Extensión VS Code",
+      "lightIcon": "vsix-light"
     },
     {
       "id": "http",
@@ -1036,7 +1049,8 @@
       ],
       "extensions": [
         "pdf"
-      ]
+      ],
+      "lightIcon": "pdf-light"
     },
     {
       "id": "zip",
@@ -1331,7 +1345,8 @@
         "e2e",
         "testing",
         "tooling-ci"
-      ]
+      ],
+      "lightIcon": "cypress-light"
     },
     {
       "id": "storybook",
@@ -1364,7 +1379,8 @@
         "bundler",
         "build",
         "tooling-ci"
-      ]
+      ],
+      "lightIcon": "webpack-light"
     },
     {
       "id": "rollup",
@@ -1394,7 +1410,8 @@
         "transpiler",
         "javascript",
         "tooling-ci"
-      ]
+      ],
+      "lightIcon": "babel-light"
     },
     {
       "id": "turbo",
@@ -1489,7 +1506,8 @@
         "style",
         "format",
         "tooling-ci"
-      ]
+      ],
+      "lightIcon": "editorconfig-light"
     },
     {
       "id": "makefile",
@@ -1614,7 +1632,8 @@
         "deploy",
         "hosting",
         "tooling-ci"
-      ]
+      ],
+      "lightIcon": "netlify-light"
     },
     {
       "id": "firebase",
@@ -1628,7 +1647,8 @@
         "backend",
         "hosting",
         "tooling-ci"
-      ]
+      ],
+      "lightIcon": "firebase-light"
     },
     {
       "id": "aws",
@@ -1690,7 +1710,8 @@
         "animation",
         "image",
         "media-langs"
-      ]
+      ],
+      "lightIcon": "gif-light"
     },
     {
       "id": "csv",
@@ -1707,7 +1728,8 @@
         "table",
         "spreadsheet",
         "media-langs"
-      ]
+      ],
+      "lightIcon": "csv-light"
     },
     {
       "id": "log",
@@ -1723,7 +1745,8 @@
         "output",
         "registro",
         "media-langs"
-      ]
+      ],
+      "lightIcon": "log-light"
     },
     {
       "id": "mdx",
@@ -1739,7 +1762,8 @@
         "jsx",
         "docs",
         "media-langs"
-      ]
+      ],
+      "lightIcon": "mdx-light"
     },
     {
       "id": "proto",
@@ -1810,7 +1834,8 @@
         "key",
         "security",
         "media-langs"
-      ]
+      ],
+      "lightIcon": "cert-light"
     },
     {
       "id": "glb",
@@ -1827,7 +1852,8 @@
         "mesh",
         "model",
         "media-langs"
-      ]
+      ],
+      "lightIcon": "glb-light"
     },
     {
       "id": "json5",
@@ -1842,7 +1868,8 @@
         "json",
         "config",
         "media-langs"
-      ]
+      ],
+      "lightIcon": "json5-light"
     },
     {
       "id": "tex",
@@ -1860,7 +1887,8 @@
         "bibtex",
         "document",
         "media-langs"
-      ]
+      ],
+      "lightIcon": "tex-light"
     },
     {
       "id": "elixir",
@@ -1910,7 +1938,8 @@
         "lisp",
         "jvm",
         "media-langs"
-      ]
+      ],
+      "lightIcon": "clojure-light"
     },
     {
       "id": "julia",
@@ -2006,7 +2035,8 @@
         "testing",
         "tox",
         "media-langs"
-      ]
+      ],
+      "lightIcon": "pytest-light"
     },
     {
       "id": "composer",
@@ -2048,7 +2078,8 @@
         "crate",
         "package",
         "media-langs"
-      ]
+      ],
+      "lightIcon": "cargo-light"
     },
     {
       "id": "gradle",
@@ -2210,7 +2241,8 @@
       "names": [
         "icons"
       ],
-      "label": "Iconos"
+      "label": "Iconos",
+      "lightIcon": "icons-light"
     },
     {
       "id": "themes",
@@ -2338,7 +2370,8 @@
         "examples",
         "example"
       ],
-      "label": "Ejemplos"
+      "label": "Ejemplos",
+      "lightIcon": "examples-light"
     },
     {
       "id": "hooks",
@@ -2460,7 +2493,8 @@
       "names": [
         "store"
       ],
-      "label": "Estado"
+      "label": "Estado",
+      "lightIcon": "store-light"
     },
     {
       "id": "types",
@@ -2665,7 +2699,8 @@
         "login",
         "security",
         "essential-folders"
-      ]
+      ],
+      "lightIcon": "auth-light"
     },
     {
       "id": "plugins",
@@ -2887,7 +2922,8 @@
         "log",
         "debug",
         "essential-folders"
-      ]
+      ],
+      "lightIcon": "logs-light"
     },
     {
       "id": "vendor",
@@ -2933,7 +2969,8 @@
         "temporary",
         "fast",
         "essential-folders"
-      ]
+      ],
+      "lightIcon": "cache-light"
     },
     {
       "id": "github",
