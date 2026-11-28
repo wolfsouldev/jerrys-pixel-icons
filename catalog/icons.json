@@ -1579,6 +1579,94 @@
         "compose",
         "tooling-ci"
       ]
+    },
+    {
+      "id": "vercel",
+      "names": [
+        "vercel.json",
+        ".vercelignore"
+      ],
+      "label": "Vercel",
+      "tags": [
+        "deploy",
+        "hosting",
+        "tooling-ci"
+      ]
+    },
+    {
+      "id": "netlify",
+      "names": [
+        "netlify.toml"
+      ],
+      "label": "Netlify",
+      "tags": [
+        "deploy",
+        "hosting",
+        "tooling-ci"
+      ]
+    },
+    {
+      "id": "firebase",
+      "names": [
+        "firebase.json",
+        ".firebaserc"
+      ],
+      "label": "Firebase",
+      "tags": [
+        "google",
+        "backend",
+        "hosting",
+        "tooling-ci"
+      ]
+    },
+    {
+      "id": "aws",
+      "names": [
+        "buildspec.yml",
+        "serverless.yml",
+        "serverless.yaml",
+        "cdk.json",
+        "samconfig.toml"
+      ],
+      "label": "AWS",
+      "tags": [
+        "amazon",
+        "cloud",
+        "serverless",
+        "cdk",
+        "tooling-ci"
+      ]
+    },
+    {
+      "id": "nginx",
+      "names": [
+        "nginx.conf"
+      ],
+      "label": "Nginx",
+      "tags": [
+        "server",
+        "proxy",
+        "config",
+        "tooling-ci"
+      ]
+    },
+    {
+      "id": "lock",
+      "extensions": [
+        "lock"
+      ],
+      "names": [
+        "cargo.lock",
+        "composer.lock",
+        "gemfile.lock",
+        "poetry.lock"
+      ],
+      "label": "Archivo de bloqueo",
+      "tags": [
+        "lockfile",
+        "dependencies",
+        "tooling-ci"
+      ]
     }
   ],
   "folders": [

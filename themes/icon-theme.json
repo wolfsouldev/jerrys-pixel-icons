@@ -45,6 +45,9 @@
     "auth_open": {
       "iconPath": "../icons/folders/auth-open.svg"
     },
+    "aws": {
+      "iconPath": "../icons/files/aws.svg"
+    },
     "babel": {
       "iconPath": "../icons/files/babel.svg"
     },
@@ -270,6 +273,9 @@
     "features_open": {
       "iconPath": "../icons/folders/features-open.svg"
     },
+    "firebase": {
+      "iconPath": "../icons/files/firebase.svg"
+    },
     "fixtures": {
       "iconPath": "../icons/folders/fixtures.svg"
     },
@@ -459,6 +465,9 @@
     "license": {
       "iconPath": "../icons/files/license.svg"
     },
+    "lock": {
+      "iconPath": "../icons/files/lock.svg"
+    },
     "logs": {
       "iconPath": "../icons/folders/logs.svg"
     },
@@ -558,6 +567,9 @@
     "nest-strategy": {
       "iconPath": "../icons/files/nest-strategy.svg"
     },
+    "netlify": {
+      "iconPath": "../icons/files/netlify.svg"
+    },
     "next": {
       "iconPath": "../icons/files/next.svg"
     },
@@ -566,6 +578,9 @@
     },
     "next_dir_open": {
       "iconPath": "../icons/folders/next_dir-open.svg"
+    },
+    "nginx": {
+      "iconPath": "../icons/files/nginx.svg"
     },
     "node": {
       "iconPath": "../icons/files/node.svg"
@@ -882,6 +897,9 @@
     "vendor_open": {
       "iconPath": "../icons/folders/vendor-open.svg"
     },
+    "vercel": {
+      "iconPath": "../icons/files/vercel.svg"
+    },
     "vid": {
       "iconPath": "../icons/files/mp4.svg"
     },
@@ -1006,6 +1024,7 @@
     "kt": "kotlin",
     "kts": "kotlin",
     "less": "less",
+    "lock": "lock",
     "lua": "lua",
     "markdown": "md",
     "md": "md",
@@ -1120,6 +1139,7 @@
     ".env.local": "env",
     ".env.production": "env",
     ".env.test": "env",
+    ".firebaserc": "firebase",
     ".gitattributes": "git",
     ".gitignore": "git",
     ".gitlab-ci.yml": "gitlab",
@@ -1142,6 +1162,7 @@
     ".stylelintignore": "stylelint",
     ".stylelintrc": "stylelint",
     ".terraform.lock.hcl": "terraform",
+    ".vercelignore": "vercel",
     ".vscode-test.js": "vscode",
     ".vscode-test.mjs": "vscode",
     ".vscodeignore": "vscode",
@@ -1155,8 +1176,11 @@
     "babel.config.json": "babel",
     "biome.json": "biome",
     "biome.jsonc": "biome",
+    "buildspec.yml": "aws",
     "bun.lock": "bun",
     "bun.lockb": "bun",
+    "cargo.lock": "lock",
+    "cdk.json": "aws",
     "changelog": "changelog",
     "changelog.md": "changelog",
     "changelog.txt": "changelog",
@@ -1165,6 +1189,7 @@
     "commitlint.config.ts": "commitlint",
     "compose.yaml": "docker-compose",
     "compose.yml": "docker-compose",
+    "composer.lock": "lock",
     "cypress.config.js": "cypress",
     "cypress.config.ts": "cypress",
     "cypress.json": "cypress",
@@ -1179,6 +1204,8 @@
     "favicon.ico": "favicon",
     "favicon.png": "favicon",
     "favicon.svg": "favicon",
+    "firebase.json": "firebase",
+    "gemfile.lock": "lock",
     "gnumakefile": "makefile",
     "go.mod": "go",
     "go.sum": "go",
@@ -1205,9 +1232,11 @@
     "navigation.ts": "router",
     "nest-cli.json": "nest",
     "nestconfig.json": "nest",
+    "netlify.toml": "netlify",
     "next.config.js": "next",
     "next.config.mjs": "next",
     "next.config.ts": "next",
+    "nginx.conf": "nginx",
     "ngsw-config.json": "angular",
     "nuxt.config.js": "nuxt",
     "nuxt.config.mjs": "nuxt",
@@ -1222,6 +1251,7 @@
     "playwright.config.mts": "playwright",
     "playwright.config.ts": "playwright",
     "pnpm-lock.yaml": "pnpm",
+    "poetry.lock": "lock",
     "postcss.config.cjs": "postcss",
     "postcss.config.js": "postcss",
     "postcss.config.mjs": "postcss",
@@ -1245,7 +1275,10 @@
     "routing.js": "router",
     "routing.ts": "router",
     "ruff.toml": "ruff",
+    "samconfig.toml": "aws",
     "schema.prisma": "prisma",
+    "serverless.yaml": "aws",
+    "serverless.yml": "aws",
     "stylelint.config.js": "stylelint",
     "tailwind.config.js": "tailwind",
     "tailwind.config.ts": "tailwind",
@@ -1254,6 +1287,7 @@
     "urls.py": "router",
     "uv.lock": "uv",
     "uv.toml": "uv",
+    "vercel.json": "vercel",
     "vite.config.js": "vite",
     "vite.config.mjs": "vite",
     "vite.config.ts": "vite",
